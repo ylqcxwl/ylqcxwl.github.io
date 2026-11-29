@@ -16,3 +16,19 @@
   ```
 
 以 `_` 开头的 HTML 文件、以及自动跳转页不会被收录。
+
+## 修改导航页面内容
+
+五个导航页面的内容分别放在：
+
+- `nav/home/index.html`
+- `nav/resources/index.html`
+- `nav/tools/index.html`
+- `nav/gallery/index.html`
+- `nav/contact/index.html`
+
+改完推送到 `main`，GitHub Actions 会用 `scripts/build_nav.py` 自动写回 `index.html`。不要直接改 `index.html` 里 `<!-- NAV:页面名:START/END -->` 标记之间的内容，那里会被覆盖。本地手动构建可运行：
+
+```bash
+python3 scripts/build_nav.py
+```
