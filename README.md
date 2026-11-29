@@ -2,24 +2,9 @@
 
 个人静态主页。
 
-## 添加工具
+## 导航页面结构
 
-- **本地 HTML 工具**：把 `.html` 文件放进 `tools/` 目录，推送到 `main` 后 GitHub Actions 会自动扫描并更新工具页。
-- **外部网站**：在 `tools/sites.json` 的 `sites` 数组里添加一项：
-  ```json
-  { "name": "网站名称", "url": "https://example.com", "desc": "一句话说明（可选）" }
-  ```
-  推送后自动更新，图标自动取自该站点的 `favicon.ico`（取不到时显示名称首字）。
-- 自动生成结果写在 `JS/tools-data.js`，本地手动生成可运行：
-  ```bash
-  python3 scripts/generate_tools.py
-  ```
-
-以 `_` 开头的 HTML 文件、以及自动跳转页不会被收录。
-
-## 修改导航页面内容
-
-五个导航页面的内容分别放在：
+根目录 `nav/` 下五个文件夹对应五个导航页，文件夹里的 `index.html` 存该栏目的显示内容：
 
 - `nav/home/index.html`
 - `nav/resources/index.html`
@@ -27,8 +12,24 @@
 - `nav/gallery/index.html`
 - `nav/contact/index.html`
 
-改完推送到 `main`，GitHub Actions 会用 `scripts/build_nav.py` 自动写回 `index.html`。不要直接改 `index.html` 里 `<!-- NAV:页面名:START/END -->` 标记之间的内容，那里会被覆盖。本地手动构建可运行：
+## 添加卡片（五个页面统一方式）
+
+每个导航文件夹里都有 `sites.json`，在 `sites` 数组里加一项即可新增卡片：
+
+```json
+{ "name": "网站名称", "url": "https://example.com", "desc": "说明（可选）", "icon": "图标路径（可选）" }
+```
+
+- `home` 另支持 `badge` 字段作为图标文字。
+- `gallery` 另支持 `img` 字段作为图片路径。
+- `icon` 写 `icons/xxx.png` 会按当前导航文件夹解析；写 `imgs/xxx.png` 等根目录路径则原样使用。
+- `tools` 页面还会自动扫描 `nav/tools/*.html`，把本地工具页收进卡片。
+
+推送到 `main` 后，GitHub Actions 会自动生成 `JS/nav-cards.js`、`JS/tools-data.js`，并把导航内容写回 `index.html`。本地手动生成：
 
 ```bash
+python3 scripts/generate_tools.py
 python3 scripts/build_nav.py
 ```
+
+不要直接改 `index.html` 里 `<!-- NAV:页面名:START/END -->` 标记之间的内容，那里会被覆盖。以 `_` 开头的 HTML 文件、以及自动跳转页不会被收录为工具。

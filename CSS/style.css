@@ -495,6 +495,12 @@ h2 {
   font-weight: 700;
 }
 
+.app-icon img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
 .app-card > span:nth-child(2) {
   display: flex;
   flex-direction: column;
@@ -517,7 +523,9 @@ h2 {
   font-size: 20px;
 }
 
-.tools-grid {
+.tools-grid,
+.gallery-grid,
+.contact-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 12px;
@@ -912,7 +920,9 @@ h2 {
 
   .tiles,
   .link-list,
-  .tools-grid {
+  .tools-grid,
+  .gallery-grid,
+  .contact-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 

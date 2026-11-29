@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="stylesheet" href="CSS/style.css">
+  <script src="JS/nav-cards.js" defer></script>
   <script src="JS/tools-data.js" defer></script>
   <script src="JS/script.js" defer></script>
   <title>雨落倾城夏微凉 · 个人主页</title>
@@ -98,7 +99,7 @@
         <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
         <div class="search-results" id="search-results" hidden></div>
 
-        <div class="tiles">
+        <div class="tiles" id="home-tiles">
           <a class="tile" href="#resources" data-keywords="资源 仓库 GitHub 项目">
             <span class="tile-icon">R</span>
             <strong>资源</strong>
@@ -130,7 +131,7 @@
           <h2 id="resources-title">资源</h2>
           <p>常用项目与链接，来自我的 GitHub。</p>
         </header>
-        <ul class="link-list">
+        <ul class="link-list" id="resources-links">
           <li><a href="https://github.com/ylqcxwl" target="_blank" rel="noopener noreferrer"><strong>GitHub 主页</strong><span>ylqcxwl</span></a></li>
           <li><a href="https://github.com/ylqcxwl/box-label-printer" target="_blank" rel="noopener noreferrer"><strong>外箱标签打印程序</strong><span>PyQt5 + BarTender</span></a></li>
           <li><a href="https://github.com/ylqcxwl/question-bank" target="_blank" rel="noopener noreferrer"><strong>题库</strong><span>五年级上册 · 4000 题</span></a></li>
@@ -146,10 +147,12 @@
           <h2 id="gallery-title">相册</h2>
           <p>相册内容整理中，先放一张站点背景图。</p>
         </header>
-        <figure class="photo">
-          <img src="bg.webp" alt="站点背景图" loading="lazy" decoding="async" width="1920" height="1200">
-          <figcaption>站点背景图 · 1920 × 1200</figcaption>
-        </figure>
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="photo">
+            <img src="bg.webp" alt="站点背景图" loading="lazy" decoding="async" width="1920" height="1200">
+            <figcaption>站点背景图 · 1920 × 1200</figcaption>
+          </figure>
+        </div>
         <!-- NAV:gallery:END -->
       </section>
 
@@ -161,7 +164,7 @@
           <p>一些可以直接在浏览器里打开的小工具。</p>
         </header>
         <div class="tools-grid" id="tools-grid"></div>
-        <p class="tools-empty" id="tools-empty" hidden>工具清单为空。把 HTML 放进 tools/ 文件夹，或在 tools/sites.json 里添加网址。</p>
+        <p class="tools-empty" id="tools-empty" hidden>工具清单为空。把 HTML 放进 nav/tools/ 文件夹，或在 nav/tools/sites.json 里添加网址。</p>
         <noscript><p class="tools-empty">请启用 JavaScript 查看工具清单。</p></noscript>
         <!-- NAV:tools:END -->
       </section>
@@ -173,11 +176,13 @@
           <h2 id="contact-title">名片</h2>
           <p>名片内容。想看更多项目，去 GitHub 找我。</p>
         </header>
-        <a class="app-card" href="https://github.com/ylqcxwl" target="_blank" rel="noopener noreferrer">
-          <span class="app-icon">GH</span>
-          <span><strong>GitHub · ylqcxwl</strong><small>github.com/ylqcxwl</small></span>
-          <span class="app-arrow" aria-hidden="true">↗</span>
-        </a>
+        <div class="contact-cards" id="contact-cards">
+          <a class="app-card" href="https://github.com/ylqcxwl" target="_blank" rel="noopener noreferrer">
+            <span class="app-icon">GH</span>
+            <span><strong>GitHub · ylqcxwl</strong><small>github.com/ylqcxwl</small></span>
+            <span class="app-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
         <!-- NAV:contact:END -->
       </section>
     </main>

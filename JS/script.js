@@ -284,6 +284,115 @@
     runSiteSearch();
   });
 
+  function cardIcon(item, fallback) {
+    const wrap = document.createElement("span");
+    if (item.icon) {
+      const img = document.createElement("img");
+      img.src = item.icon;
+      img.alt = "";
+      img.loading = "lazy";
+      img.addEventListener("error", () => {
+        img.remove();
+        wrap.textContent = item.badge || fallback;
+      });
+      wrap.appendChild(img);
+    } else {
+      wrap.textContent = item.badge || fallback;
+    }
+    return wrap;
+  }
+
+  function renderNavCards() {
+    const data = window.NAV_CARDS || {};
+
+    const home = document.getElementById("home-tiles");
+    if (home && Array.isArray(data.home)) {
+      home.textContent = "";
+      data.home.forEach((item) => {
+        const a = document.createElement("a");
+        a.className = "tile";
+        a.href = item.url || "#home";
+        a.dataset.keywords = `${item.name} ${item.desc || ""}`;
+        const icon = cardIcon(item, item.name.charAt(0));
+        icon.className = "tile-icon";
+        const strong = document.createElement("strong");
+        strong.textContent = item.name;
+        const small = document.createElement("small");
+        small.textContent = item.desc || "";
+        a.append(icon, strong, small);
+        home.appendChild(a);
+      });
+    }
+
+    const resources = document.getElementById("resources-links");
+    if (resources && Array.isArray(data.resources)) {
+      resources.textContent = "";
+      data.resources.forEach((item) => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = item.url || "#resources";
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        const strong = document.createElement("strong");
+        strong.textContent = item.name;
+        const span = document.createElement("span");
+        span.textContent = item.desc || "";
+        a.append(strong, span);
+        li.appendChild(a);
+        resources.appendChild(li);
+      });
+    }
+
+    const gallery = document.getElementById("gallery-grid");
+    if (gallery && Array.isArray(data.gallery)) {
+      gallery.textContent = "";
+      data.gallery.forEach((item) => {
+        const figure = document.createElement("figure");
+        figure.className = "photo";
+        if (item.img) {
+          const img = document.createElement("img");
+          img.src = item.img;
+          img.alt = item.name;
+          img.loading = "lazy";
+          img.decoding = "async";
+          figure.appendChild(img);
+        }
+        const caption = document.createElement("figcaption");
+        caption.textContent = [item.name, item.desc].filter(Boolean).join(" · ");
+        figure.appendChild(caption);
+        gallery.appendChild(figure);
+      });
+    }
+
+    const contact = document.getElementById("contact-cards");
+    if (contact && Array.isArray(data.contact)) {
+      contact.textContent = "";
+      data.contact.forEach((item) => {
+        const a = document.createElement("a");
+        a.className = "app-card";
+        a.href = item.url || "#contact";
+        if (/^https?:\/\//i.test(a.href)) {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
+        const icon = cardIcon(item, item.name.charAt(0));
+        icon.className = "app-icon";
+        const text = document.createElement("span");
+        const strong = document.createElement("strong");
+        strong.textContent = item.name;
+        const small = document.createElement("small");
+        small.textContent = item.desc || "";
+        text.append(strong, small);
+        const arrow = document.createElement("span");
+        arrow.className = "app-arrow";
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.textContent = "↗";
+        a.append(icon, text, arrow);
+        contact.appendChild(a);
+      });
+    }
+  }
+
   function faviconFor(url) {
     try {
       const parsed = new URL(url, location.href);
@@ -348,6 +457,7 @@
     });
   }
 
+  renderNavCards();
   renderTools();
   showView(location.hash.slice(1) || activeView);
 })();

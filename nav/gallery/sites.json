@@ -1,0 +1,6 @@
+{
+  "_说明": "相册页图片卡片。name 名称，img 图片路径，desc 说明，url 可选点击地址。",
+  "sites": [
+    { "name": "站点背景图", "img": "bg.webp", "desc": "1920 × 1200", "url": "#gallery" }
+  ]
+}

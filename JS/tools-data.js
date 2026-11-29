@@ -1,7 +1,7 @@
 window.TOOLS_DATA = [
   {
     "name": "螺旋文字生成",
-    "url": "tools/螺旋文字.html",
+    "url": "nav/tools/螺旋文字.html",
     "desc": "竖排文字中线盘绕 · 实时预览",
     "icon": ""
   },
@@ -21,12 +21,12 @@ window.TOOLS_DATA = [
     "name": "图片转ICO",
     "url": "https://webfem.com/tools/ico/",
     "desc": "免费制作 favicon.ico 图标",
-    "icon": "tools/icons/webfem.png"
+    "icon": "nav/tools/icons/webfem.png"
   },
   {
     "name": "抠抠图AI抠图",
     "url": "https://www.koukoutu.com/removebgtool/all",
     "desc": "在线批量 AI 自动去背景",
-    "icon": "tools/icons/koukoutu.png"
+    "icon": "nav/tools/icons/koukoutu.png"
   }
 ];

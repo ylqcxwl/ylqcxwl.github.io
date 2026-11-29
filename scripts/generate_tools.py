@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""扫描 tools/ 目录并合并配置文件，生成前端使用的工具清单。"""
+"""扫描 nav/ 下的配置，生成工具清单和各导航页卡片数据。"""
 
 import html
 import json
@@ -7,9 +7,11 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOOLS_DIR = ROOT / "tools"
-CONFIG = TOOLS_DIR / "sites.json"
-OUTPUT = ROOT / "JS" / "tools-data.js"
+NAV_DIR = ROOT / "nav"
+TOOLS_DIR = NAV_DIR / "tools"
+PAGES = ["home", "resources", "gallery", "tools", "contact"]
+OUTPUT_TOOLS = ROOT / "JS" / "tools-data.js"
+OUTPUT_CARDS = ROOT / "JS" / "nav-cards.js"
 
 
 def clean(value):
@@ -44,7 +46,7 @@ def is_redirect(text):
 def local_tools():
     items = []
     for path in sorted(TOOLS_DIR.glob("*.html")):
-        if path.name.startswith("_"):
+        if path.name.startswith("_") or path.name == "index.html":
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
         if is_redirect(text):
@@ -52,7 +54,7 @@ def local_tools():
         items.append(
             {
                 "name": extract_title(text, path),
-                "url": f"tools/{path.name}",
+                "url": f"nav/tools/{path.name}",
                 "desc": extract_desc(text),
                 "icon": "",
             }
@@ -60,51 +62,72 @@ def local_tools():
     return items
 
 
-def configured_sites():
-    if not CONFIG.exists():
+def page_config(page):
+    path = NAV_DIR / page / "sites.json"
+    if not path.exists():
         return []
-    data = json.loads(CONFIG.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8"))
     sites = data.get("sites", []) if isinstance(data, dict) else data
     result = []
     for site in sites:
         if not isinstance(site, dict):
             continue
         name = clean(site.get("name", ""))
-        url = clean(site.get("url", ""))
-        if not name or not url:
+        url = clean(site.get("url", "")) or f"#{page}"
+        if not name:
             continue
-        if not url.startswith(("http://", "https://", "/")):
-            url = f"tools/{url}"
-        result.append(
-            {
-                "name": name,
-                "url": url,
-                "desc": clean(site.get("desc", "")),
-                "icon": clean(site.get("icon", "")),
-            }
-        )
+        if not url.startswith(("http://", "https://", "/", "#")):
+            url = f"nav/{page}/{url}"
+        icon = clean(site.get("icon", ""))
+        root_assets = ("imgs/", "CSS/", "JS/", "favicon", "avatar", "bg")
+        if icon and not icon.startswith(("http://", "https://", "/", "#", "nav/") + root_assets):
+            icon = f"nav/{page}/{icon}"
+        item = {
+            "name": name,
+            "url": url,
+            "desc": clean(site.get("desc", "")),
+            "icon": icon,
+        }
+        img = clean(site.get("img", ""))
+        if img:
+            item["img"] = img
+        badge = clean(site.get("badge", ""))
+        if badge:
+            item["badge"] = badge
+        result.append(item)
     return result
 
 
 def main():
-    items = local_tools()
-    seen = {item["url"] for item in items}
-    for item in configured_sites():
+    tools = local_tools()
+    seen = {item["url"] for item in tools}
+    for item in page_config("tools"):
         if item["url"] in seen:
             continue
         seen.add(item["url"])
-        items.append(item)
+        tools.append(item)
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(
+    cards = {}
+    for page in PAGES:
+        cards[page] = tools if page == "tools" else page_config(page)
+
+    OUTPUT_TOOLS.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_TOOLS.write_text(
         "window.TOOLS_DATA = "
-        + json.dumps(items, ensure_ascii=False, indent=2)
+        + json.dumps(tools, ensure_ascii=False, indent=2)
         + ";\n",
         encoding="utf-8",
     )
-    print(f"生成 {OUTPUT.relative_to(ROOT)}：{len(items)} 项")
-    for item in items:
-        print(f"  - {item['name']} -> {item['url']}")
+    OUTPUT_CARDS.write_text(
+        "window.NAV_CARDS = "
+        + json.dumps(cards, ensure_ascii=False, indent=2)
+        + ";\n",
+        encoding="utf-8",
+    )
+    print(f"生成 {OUTPUT_TOOLS.relative_to(ROOT)}：{len(tools)} 项")
+    print(f"生成 {OUTPUT_CARDS.relative_to(ROOT)}：{len(cards)} 个导航页")
+    for page, items in cards.items():
+        print(f"  - {page}: {len(items)} 项")
 
 
 if __name__ == "__main__":
