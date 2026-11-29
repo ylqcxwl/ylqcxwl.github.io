@@ -879,6 +879,19 @@ h2 {
   transform: translate(-50%, 0);
 }
 
+.tile:hover,
+.tile:focus-visible,
+.link-list a:hover,
+.link-list a:focus-visible,
+.app-card:hover,
+.app-card:focus-visible,
+.tool-card:hover,
+.tool-card:focus-visible,
+.search-results .result-card:hover,
+.search-results .result-card:focus-visible {
+  z-index: 30;
+}
+
 @media (max-width: 760px) {
   .app {
     display: block;
