@@ -284,6 +284,58 @@
     runSiteSearch();
   });
 
+  function setupGalleryLightbox() {
+    const overlay = document.createElement("div");
+    overlay.className = "lightbox";
+    overlay.hidden = true;
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-label", "图片预览");
+
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "lightbox-close";
+    close.setAttribute("aria-label", "关闭图片预览");
+    close.textContent = "×";
+
+    const figure = document.createElement("figure");
+    const img = document.createElement("img");
+    const caption = document.createElement("figcaption");
+    figure.append(img, caption);
+    overlay.append(close, figure);
+    document.body.appendChild(overlay);
+
+    const open = (source) => {
+      img.src = source.getAttribute("src");
+      img.alt = source.alt || "";
+      const text = source.closest("figure")?.querySelector("figcaption")?.textContent.trim();
+      caption.textContent = text || source.alt || "";
+      overlay.hidden = false;
+      close.focus();
+    };
+
+    const hide = () => {
+      overlay.hidden = true;
+      img.removeAttribute("src");
+    };
+
+    document.addEventListener("click", (event) => {
+      const source = event.target.closest(".gallery-grid .photo > img");
+      if (source) {
+        event.preventDefault();
+        open(source);
+        return;
+      }
+      if (!overlay.hidden && (event.target === overlay || event.target.closest(".lightbox-close"))) {
+        hide();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !overlay.hidden) hide();
+    });
+  }
+
   function cardIcon(item, fallback) {
     const wrap = document.createElement("span");
     if (item.icon) {
@@ -457,6 +509,7 @@
   }
 
   renderNavCards();
+  setupGalleryLightbox();
   renderTools();
   showView(location.hash.slice(1) || activeView);
 })();
