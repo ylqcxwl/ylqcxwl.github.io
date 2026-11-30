@@ -355,7 +355,7 @@ h2 {
 .tile {
   display: flex;
   flex-direction: row;
-  align-items: flex-start;
+  align-items: center;
   gap: 12px;
   padding: 18px;
   border: 1px solid var(--line);
@@ -467,7 +467,7 @@ h2 {
 .link-list a {
   display: flex;
   flex-direction: row;
-  align-items: flex-start;
+  align-items: center;
   gap: 12px;
   padding: 16px 18px;
   border: 1px solid var(--line);
