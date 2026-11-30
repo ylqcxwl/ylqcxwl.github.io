@@ -4,8 +4,8 @@ window.NAV_CARDS = {
       "name": "资源",
       "url": "#resources",
       "desc": "项目与常用链接",
-      "icon": "imgs/engines/github.png",
-      "badge": "R",
+      "icon": "",
+      "badge": "资",
       "navIcon": "resources",
       "category": "导航"
     },
@@ -13,8 +13,8 @@ window.NAV_CARDS = {
       "name": "相册",
       "url": "#gallery",
       "desc": "图片整理中",
-      "icon": "favicon.ico",
-      "badge": "P",
+      "icon": "",
+      "badge": "相",
       "navIcon": "gallery",
       "category": "导航"
     },
@@ -22,8 +22,8 @@ window.NAV_CARDS = {
       "name": "工具",
       "url": "#tools",
       "desc": "螺旋文字生成",
-      "icon": "favicon.ico",
-      "badge": "A",
+      "icon": "",
+      "badge": "工",
       "navIcon": "tools",
       "category": "导航"
     },
@@ -31,8 +31,8 @@ window.NAV_CARDS = {
       "name": "名片",
       "url": "#contact",
       "desc": "找到我",
-      "icon": "imgs/engines/github.png",
-      "badge": "C",
+      "icon": "",
+      "badge": "名",
       "navIcon": "contact",
       "category": "导航"
     },
@@ -40,7 +40,7 @@ window.NAV_CARDS = {
       "name": "GitHub",
       "url": "#github",
       "desc": "仓库 · 星标 · Release",
-      "icon": "imgs/engines/github.png",
+      "icon": "",
       "badge": "G",
       "navIcon": "github",
       "category": "导航"

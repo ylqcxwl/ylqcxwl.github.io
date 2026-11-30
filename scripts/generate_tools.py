@@ -107,6 +107,16 @@ def page_config(page):
 
 
 def main():
+    nav_items_path = NAV_DIR / "items.json"
+    nav_items = []
+    if nav_items_path.exists():
+        raw = json.loads(nav_items_path.read_text(encoding="utf-8"))
+        nav_items = raw.get("items", []) if isinstance(raw, dict) else raw
+    enabled_items = [
+        item for item in nav_items
+        if isinstance(item, dict) and item.get("enabled", True) and item.get("view")
+    ]
+
     tools = local_tools()
     seen = {item["url"] for item in tools}
     for item in page_config("tools"):
@@ -118,6 +128,35 @@ def main():
     cards = {}
     for page in PAGES:
         cards[page] = tools if page == "tools" else page_config(page)
+    for item in enabled_items:
+        view = item["view"]
+        if view not in cards:
+            cards[view] = page_config(view)
+
+    home_cards = []
+    nav_urls = set()
+    for item in enabled_items:
+        view = item["view"]
+        if view == "home":
+            continue
+        label = clean(item.get("label", "")) or view
+        home_cards.append(
+            {
+                "name": label,
+                "url": f"#{view}",
+                "desc": clean(item.get("desc", "")),
+                "icon": "",
+                "badge": clean(item.get("badge", "")) or label.strip()[:1],
+                "navIcon": view,
+                "category": "导航",
+            }
+        )
+        nav_urls.add(f"#{view}")
+    for item in cards.get("home", []):
+        if item.get("url") in nav_urls:
+            continue
+        home_cards.append(item)
+    cards["home"] = home_cards
 
     OUTPUT_TOOLS.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_TOOLS.write_text(
@@ -133,11 +172,6 @@ def main():
         encoding="utf-8",
     )
 
-    nav_items_path = NAV_DIR / "items.json"
-    nav_items = []
-    if nav_items_path.exists():
-        raw = json.loads(nav_items_path.read_text(encoding="utf-8"))
-        nav_items = raw.get("items", []) if isinstance(raw, dict) else raw
     OUTPUT_NAV_ITEMS.write_text(
         "window.NAV_ITEMS = "
         + json.dumps(nav_items, ensure_ascii=False, indent=2)

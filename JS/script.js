@@ -342,7 +342,14 @@
 
   const GH_USER = "ylqcxwl";
   const GH_CACHE_KEY = "ylqcxwl-github-cache";
-  const githubState = { repos: null, starred: [], filter: "all", loading: false };
+  const githubState = {
+    repos: null,
+    starred: [],
+    starredReleases: {},
+    filter: "all",
+    loading: false,
+    starredLoading: false,
+  };
 
   async function ghFetch(path) {
     const response = await fetch(`https://api.github.com${path}`, {
@@ -367,9 +374,10 @@
     if (githubState.filter === "starred") {
       repos = repos.filter((repo) => repo.stargazers_count > 0);
     } else if (githubState.filter === "my-stars") {
-      repos = repos.filter(
-        (repo) => githubState.starred.includes(repo.full_name) || githubState.starred.includes(repo.name)
-      );
+      repos = githubState.starred.map((repo) => ({
+        ...repo,
+        latest: githubState.starredReleases[repo.full_name] || null,
+      }));
     }
 
     grid.textContent = "";
@@ -456,21 +464,31 @@
 
     githubState.loading = true;
     status.textContent = "正在加载仓库…";
+    let cached = null;
     try {
-      let cached = null;
-      try {
-        cached = JSON.parse(localStorage.getItem(GH_CACHE_KEY) || "null");
-      } catch (_) {
-        cached = null;
-      }
+      cached = JSON.parse(localStorage.getItem(GH_CACHE_KEY) || "null");
+    } catch (_) {
+      cached = null;
+    }
+
+    try {
       if (!force && cached && cached.repos && Date.now() - cached.time < 30 * 60 * 1000) {
         githubState.repos = cached.repos;
         githubState.starred = cached.starred || [];
+        githubState.starredReleases = cached.starredReleases || {};
       } else {
-        const [repos, starred] = await Promise.all([
+        const [reposRes, starredRes] = await Promise.allSettled([
           ghFetch(`/users/${GH_USER}/repos?per_page=100&sort=updated&type=owner`),
           ghFetch(`/users/${GH_USER}/starred?per_page=100`),
         ]);
+        if (reposRes.status !== "fulfilled" && starredRes.status !== "fulfilled") {
+          throw reposRes.reason || starredRes.reason;
+        }
+        const repos = reposRes.status === "fulfilled" ? reposRes.value : cached?.repos || [];
+        const starred = starredRes.status === "fulfilled" ? starredRes.value : cached?.starred || [];
+        githubState.starred = starred;
+        githubState.starredReleases = cached?.starredReleases || {};
+
         const releases = {};
         await Promise.all(
           repos.map(async (repo) => {
@@ -482,11 +500,15 @@
           })
         );
         githubState.repos = repos.map((repo) => ({ ...repo, latest: releases[repo.name] }));
-        githubState.starred = starred.map((repo) => repo.full_name);
         try {
           localStorage.setItem(
             GH_CACHE_KEY,
-            JSON.stringify({ time: Date.now(), repos: githubState.repos, starred: githubState.starred })
+            JSON.stringify({
+              time: Date.now(),
+              repos: githubState.repos,
+              starred: githubState.starred,
+              starredReleases: githubState.starredReleases,
+            })
           );
         } catch (_) {
           /* 忽略存储配额错误 */
@@ -494,11 +516,55 @@
       }
       renderGitHub();
     } catch (error) {
-      status.textContent = "加载失败，请稍后重试。";
+      if (cached?.repos) {
+        githubState.repos = cached.repos;
+        githubState.starred = cached.starred || [];
+        githubState.starredReleases = cached.starredReleases || {};
+        renderGitHub();
+        status.textContent = "接口暂时不可用，显示缓存数据";
+      } else {
+        status.textContent = "加载失败，请稍后重试。";
+      }
       console.error(error);
     } finally {
       githubState.loading = false;
     }
+  }
+
+  async function loadStarredReleases() {
+    if (githubState.starredLoading || !githubState.starred.length) return;
+    const missing = githubState.starred.filter((repo) => !(repo.full_name in githubState.starredReleases));
+    if (!missing.length) return;
+
+    githubState.starredLoading = true;
+    const status = document.getElementById("github-status");
+    if (status) status.textContent = "正在加载星标仓库的 Release…";
+    await Promise.all(
+      missing.slice(0, 20).map(async (repo) => {
+        try {
+          githubState.starredReleases[repo.full_name] = await ghFetch(
+            `/repos/${repo.full_name}/releases/latest`
+          );
+        } catch (_) {
+          githubState.starredReleases[repo.full_name] = null;
+        }
+      })
+    );
+    try {
+      localStorage.setItem(
+        GH_CACHE_KEY,
+        JSON.stringify({
+          time: Date.now(),
+          repos: githubState.repos,
+          starred: githubState.starred,
+          starredReleases: githubState.starredReleases,
+        })
+      );
+    } catch (_) {
+      /* 忽略存储配额错误 */
+    }
+    githubState.starredLoading = false;
+    renderGitHub();
   }
 
   function setupCardFilters() {
@@ -574,6 +640,7 @@
           item.classList.toggle("is-active", item === button);
         });
         renderGitHub();
+        if (githubState.filter === "my-stars") loadStarredReleases();
       });
     });
   }

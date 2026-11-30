@@ -36,9 +36,10 @@
 { "view": "home", "label": "首页", "svg": "<path d=\"...\"/>" }
 ```
 
-- `view` 对应 `nav/<view>` 文件夹和页面；`label` 是显示名；`svg` 是导航图标的内部 SVG 内容。
-- 加 `"enabled": false` 可隐藏该项。
-- 首页卡片的 `navIcon` 填对应的 `view`，就会复用侧栏同一个 SVG 图标。
+- `view` 对应 `nav/<view>` 文件夹和页面；`label` 是显示名；`desc` 是首页卡片说明；`svg` 是导航图标的内部 SVG 内容。
+- 数组顺序就是侧栏和首页卡片的顺序；加 `"enabled": false` 可隐藏该项。
+- 首页卡片由导航项自动生成：新增/删除/改名/排序导航项后，首页同步变化，图标复用侧栏 SVG。
+- 新的 `view` 第一次构建时会自动生成 `nav/<view>/` 文件夹和页面骨架，之后再编辑 `index.html` 填内容。
 
 推送到 `main` 后，GitHub Actions 会自动生成 `JS/nav-items.js`、`JS/nav-cards.js`、`JS/tools-data.js`，并把导航内容写回 `index.html`。本地手动生成：
 
