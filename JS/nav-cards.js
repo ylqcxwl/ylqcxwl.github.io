@@ -37,6 +37,12 @@ window.NAV_CARDS = {
       "icon": "imgs/engines/github.png"
     },
     {
+      "name": "图片转ICO",
+      "url": "https://webfem.com/tools/ico/",
+      "desc": "免费制作 favicon.ico 图标",
+      "icon": "nav/resources/icons/webfem.png"
+    },
+    {
       "name": "外箱标签打印程序",
       "url": "https://github.com/ylqcxwl/box-label-printer",
       "desc": "PyQt5 + BarTender",
