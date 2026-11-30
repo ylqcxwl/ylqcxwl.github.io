@@ -1,35 +1,40 @@
 {
-  "_说明": "资源页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径（优先使用仓库内图片）。",
+  "_说明": "资源页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径（优先使用仓库内图片）。 category 可选，用于在页面上按分类筛选。",
   "sites": [
     {
       "name": "GitHub 主页",
       "url": "https://github.com/ylqcxwl",
       "desc": "ylqcxwl",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "链接"
     },
     {
       "name": "图片转ICO",
       "url": "https://webfem.com/tools/ico/",
       "desc": "免费制作 favicon.ico 图标",
-      "icon": "icons/webfem.png"
+      "icon": "icons/webfem.png",
+      "category": "工具"
     },
     {
       "name": "外箱标签打印程序",
       "url": "https://github.com/ylqcxwl/box-label-printer",
       "desc": "PyQt5 + BarTender",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "项目"
     },
     {
       "name": "题库",
       "url": "https://github.com/ylqcxwl/question-bank",
       "desc": "五年级上册 · 4000 题",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "项目"
     },
     {
       "name": "YouTube 更新通知",
       "url": "https://github.com/ylqcxwl/youtube-notifier",
       "desc": "视频更新提醒",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "项目"
     }
   ]
 }

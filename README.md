@@ -26,8 +26,21 @@
 - `icon` 写 `icons/xxx.png` 会按当前导航文件夹解析；写 `imgs/xxx.png` 等根目录路径则原样使用。
 - `tools` 页面还会自动扫描 `nav/tools/*.html`，把本地工具页收进卡片。
 - `github` 页不需要手动加卡片，仓库、星标和 Release 由 GitHub 公开接口自动获取。
+- `category` 可选：同一页面出现两个以上分类时，会自动在卡片上方生成分类筛选按钮。
 
-推送到 `main` 后，GitHub Actions 会自动生成 `JS/nav-cards.js`、`JS/tools-data.js`，并把导航内容写回 `index.html`。本地手动生成：
+## 编辑侧栏导航项
+
+侧栏导航由 `nav/items.json` 生成，每一项：
+
+```json
+{ "view": "home", "label": "首页", "svg": "<path d=\"...\"/>" }
+```
+
+- `view` 对应 `nav/<view>` 文件夹和页面；`label` 是显示名；`svg` 是导航图标的内部 SVG 内容。
+- 加 `"enabled": false` 可隐藏该项。
+- 首页卡片的 `navIcon` 填对应的 `view`，就会复用侧栏同一个 SVG 图标。
+
+推送到 `main` 后，GitHub Actions 会自动生成 `JS/nav-items.js`、`JS/nav-cards.js`、`JS/tools-data.js`，并把导航内容写回 `index.html`。本地手动生成：
 
 ```bash
 python3 scripts/generate_tools.py

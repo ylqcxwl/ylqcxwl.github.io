@@ -1,29 +1,33 @@
 {
-  "_说明": "在这里添加外部网站：name 是显示名称，url 是完整地址，desc 可选，icon 可选（优先使用仓库内图片路径）。保存后 GitHub Actions 会自动更新工具页。",
+  "_说明": "在这里添加外部网站：name 是显示名称，url 是完整地址，desc 可选，icon 可选（优先使用仓库内图片路径）。保存后 GitHub Actions 会自动更新工具页。 category 可选，用于在页面上按分类筛选。",
   "sites": [
     {
       "name": "GitHub",
       "url": "https://github.com/ylqcxwl",
       "desc": "我的代码仓库",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "网站"
     },
     {
       "name": "拷贝漫画",
       "url": "https://www.2026copy.com/",
       "desc": "拷贝漫画",
-      "icon": "icons/copy.png"
+      "icon": "icons/copy.png",
+      "category": "网站"
     },
     {
       "name": "图片转ICO",
       "url": "https://webfem.com/tools/ico/",
       "desc": "免费制作 favicon.ico 图标",
-      "icon": "icons/webfem.png"
+      "icon": "icons/webfem.png",
+      "category": "网站"
     },
     {
       "name": "抠抠图AI抠图",
       "url": "https://www.koukoutu.com/removebgtool/all",
       "desc": "在线批量 AI 自动去背景",
-      "icon": "icons/koukoutu.png"
+      "icon": "icons/koukoutu.png",
+      "category": "网站"
     }
   ]
 }

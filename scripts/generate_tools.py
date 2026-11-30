@@ -12,6 +12,7 @@ TOOLS_DIR = NAV_DIR / "tools"
 PAGES = ["home", "resources", "gallery", "tools", "contact", "github"]
 OUTPUT_TOOLS = ROOT / "JS" / "tools-data.js"
 OUTPUT_CARDS = ROOT / "JS" / "nav-cards.js"
+OUTPUT_NAV_ITEMS = ROOT / "JS" / "nav-items.js"
 
 
 def clean(value):
@@ -57,6 +58,7 @@ def local_tools():
                 "url": f"nav/tools/{path.name}",
                 "desc": extract_desc(text),
                 "icon": "favicon.ico",
+                "category": "本地",
             }
         )
     return items
@@ -97,6 +99,9 @@ def page_config(page):
         nav_icon = clean(site.get("navIcon", ""))
         if nav_icon:
             item["navIcon"] = nav_icon
+        category = clean(site.get("category", ""))
+        if category:
+            item["category"] = category
         result.append(item)
     return result
 
@@ -127,6 +132,19 @@ def main():
         + ";\n",
         encoding="utf-8",
     )
+
+    nav_items_path = NAV_DIR / "items.json"
+    nav_items = []
+    if nav_items_path.exists():
+        raw = json.loads(nav_items_path.read_text(encoding="utf-8"))
+        nav_items = raw.get("items", []) if isinstance(raw, dict) else raw
+    OUTPUT_NAV_ITEMS.write_text(
+        "window.NAV_ITEMS = "
+        + json.dumps(nav_items, ensure_ascii=False, indent=2)
+        + ";\n",
+        encoding="utf-8",
+    )
+
     print(f"生成 {OUTPUT_TOOLS.relative_to(ROOT)}：{len(tools)} 项")
     print(f"生成 {OUTPUT_CARDS.relative_to(ROOT)}：{len(cards)} 个导航页")
     for page, items in cards.items():

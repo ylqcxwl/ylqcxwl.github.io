@@ -2,7 +2,7 @@
   "use strict";
 
   const views = Array.from(document.querySelectorAll(".view"));
-  const navItems = Array.from(document.querySelectorAll(".nav-item"));
+  let navItems = Array.from(document.querySelectorAll(".nav-item"));
   const validViews = views.map((view) => view.dataset.view);
   let activeView = "home";
 
@@ -62,6 +62,8 @@
       showView(name, true);
     }
   }
+
+  setupNavItems();
 
   navItems.forEach((item) => {
     item.addEventListener("click", () => goTo(item.dataset.view));
@@ -365,7 +367,9 @@
     if (githubState.filter === "starred") {
       repos = repos.filter((repo) => repo.stargazers_count > 0);
     } else if (githubState.filter === "my-stars") {
-      repos = repos.filter((repo) => githubState.starred.includes(repo.full_name));
+      repos = repos.filter(
+        (repo) => githubState.starred.includes(repo.full_name) || githubState.starred.includes(repo.name)
+      );
     }
 
     grid.textContent = "";
@@ -497,6 +501,71 @@
     }
   }
 
+  function setupCardFilters() {
+    const selectors = {
+      home: "#home-tiles .tile",
+      resources: "#resources-links li",
+      gallery: "#gallery-grid .photo",
+      tools: "#tools-grid .tool-card",
+      contact: "#contact-cards .app-card",
+    };
+    const cards = window.NAV_CARDS || {};
+    if (Array.isArray(window.TOOLS_DATA)) cards.tools = window.TOOLS_DATA;
+
+    Object.entries(selectors).forEach(([view, selector]) => {
+      const container = document.querySelector(`.card-filters[data-filter-for="${view}"]`);
+      const items = cards[view] || [];
+      if (!container || !items.length) return;
+
+      const categories = [...new Set(items.map((item) => item.category || "默认"))];
+      if (categories.length < 2) return;
+
+      const all = ["全部", ...categories];
+      container.textContent = "";
+      all.forEach((category) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "card-filter" + (category === "全部" ? " is-active" : "");
+        button.textContent = category;
+        button.addEventListener("click", () => {
+          container.querySelectorAll(".card-filter").forEach((item) => {
+            item.classList.toggle("is-active", item === button);
+          });
+          document.querySelectorAll(selector).forEach((card) => {
+            card.hidden = category !== "全部" && card.dataset.category !== category;
+          });
+        });
+        container.appendChild(button);
+      });
+    });
+  }
+
+  function setupNavItems() {
+    const container = document.querySelector(".nav");
+    const items = Array.isArray(window.NAV_ITEMS) ? window.NAV_ITEMS : [];
+    if (!container || !items.length) return;
+
+    const usable = items.filter((item) => item && item.enabled !== false && validViews.includes(item.view));
+    if (!usable.length) return;
+
+    container.textContent = "";
+    usable.forEach((item) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "nav-item";
+      button.dataset.view = item.view;
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24");
+      svg.setAttribute("aria-hidden", "true");
+      svg.innerHTML = item.svg || "";
+      const label = document.createElement("span");
+      label.textContent = item.label || item.view;
+      button.append(svg, label);
+      container.appendChild(button);
+    });
+    navItems = Array.from(container.querySelectorAll(".nav-item"));
+  }
+
   function setupGitHubFilters() {
     document.querySelectorAll(".github-filter").forEach((button) => {
       button.addEventListener("click", () => {
@@ -536,6 +605,7 @@
       data.home.forEach((item) => {
         const a = document.createElement("a");
         a.className = "tile";
+        a.dataset.category = item.category || "默认";
         a.href = item.url || "#home";
         a.dataset.keywords = `${item.name} ${item.desc || ""}`;
         let icon;
@@ -564,6 +634,7 @@
       resources.textContent = "";
       data.resources.forEach((item) => {
         const li = document.createElement("li");
+        li.dataset.category = item.category || "默认";
         const a = document.createElement("a");
         a.href = item.url || "#resources";
         a.target = "_blank";
@@ -590,6 +661,7 @@
       data.gallery.forEach((item) => {
         const figure = document.createElement("figure");
         figure.className = "photo";
+        figure.dataset.category = item.category || "默认";
         if (item.img) {
           const img = document.createElement("img");
           img.src = item.img;
@@ -615,6 +687,7 @@
       data.contact.forEach((item) => {
         const a = document.createElement("a");
         a.className = "app-card";
+        a.dataset.category = item.category || "默认";
         a.href = item.url || "#contact";
         if (/^https?:\/\//i.test(a.href)) {
           a.target = "_blank";
@@ -648,6 +721,7 @@
       const external = /^https?:\/\//i.test(item.url);
       const card = document.createElement("a");
       card.className = "tool-card";
+      card.dataset.category = item.category || "默认";
       card.href = item.url;
       card.target = "_blank";
       card.rel = "noopener noreferrer";
@@ -692,5 +766,6 @@
   setupGitHubFilters();
   setupGalleryLightbox();
   renderTools();
+  setupCardFilters();
   showView(location.hash.slice(1) || activeView);
 })();

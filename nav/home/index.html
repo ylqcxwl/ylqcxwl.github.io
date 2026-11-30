@@ -3,51 +3,58 @@
   <h1 id="home-title">欢迎来到雨落倾城夏微凉。</h1>
   <p class="lead">这里放着我的资源、相册、小工具和名片。慢慢看，随取随用。</p>
 </header>
+<div class="view-body">
 
-<form class="search" id="site-search" role="search">
-  <label class="sr-only" for="search-query">搜索内容</label>
-  <div class="search-bar">
-    <span class="search-engine-wrap" id="engine-toggle" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="选择搜索引擎">
-      <span class="search-engine-badge" id="search-engine-badge" aria-hidden="true">站</span>
-      <span class="search-caret" aria-hidden="true">▾</span>
-      <select id="search-engine" aria-label="搜索引擎" hidden>
-        <option value="site">本站搜索</option>
-        <option value="baidu">百度搜索</option>
-        <option value="bing">必应搜索</option>
-        <option value="google">Google 搜索</option>
-        <option value="github">GitHub 搜索</option>
-        <option value="bilibili">哔哩哔哩搜索</option>
-      </select>
-    </span>
-    <input id="search-query" type="search" placeholder="输入搜索内容" autocomplete="off">
-  </div>
-  <div class="engine-menu" id="engine-menu" role="listbox" aria-label="选择搜索引擎" hidden>
-    <button type="button" class="engine-chip is-active" data-engine="site"><span class="engine-ico" style="--chip:#256b57">站</span><span>本站</span></button>
-    <button type="button" class="engine-chip" data-engine="baidu"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/baidu.png" alt=""></span><span>百度</span></button>
-    <button type="button" class="engine-chip" data-engine="bing"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/bing.png" alt=""></span><span>必应</span></button>
-    <button type="button" class="engine-chip" data-engine="google"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/google.png" alt=""></span><span>Google</span></button>
-    <button type="button" class="engine-chip" data-engine="github"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/github.png" alt=""></span><span>GitHub</span></button>
-    <button type="button" class="engine-chip" data-engine="bilibili"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/bilibili.png" alt=""></span><span>哔哩哔哩</span></button>
-  </div>
-</form>
-<p class="search-status" id="search-status" role="status" aria-live="polite"></p>
-<div class="search-results" id="search-results" hidden></div>
+  <form class="search" id="site-search" role="search">
+    <label class="sr-only" for="search-query">搜索内容</label>
+    <div class="search-bar">
+      <span class="search-engine-wrap" id="engine-toggle" role="button" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-label="选择搜索引擎">
+        <span class="search-engine-badge" id="search-engine-badge" aria-hidden="true">站</span>
+        <span class="search-caret" aria-hidden="true">▾</span>
+        <select id="search-engine" aria-label="搜索引擎" hidden>
+          <option value="site">本站搜索</option>
+          <option value="baidu">百度搜索</option>
+          <option value="bing">必应搜索</option>
+          <option value="google">Google 搜索</option>
+          <option value="github">GitHub 搜索</option>
+          <option value="bilibili">哔哩哔哩搜索</option>
+        </select>
+      </span>
+      <input id="search-query" type="search" placeholder="输入搜索内容" autocomplete="off">
+    </div>
+    <div class="engine-menu" id="engine-menu" role="listbox" aria-label="选择搜索引擎" hidden>
+      <button type="button" class="engine-chip is-active" data-engine="site"><span class="engine-ico" style="--chip:#256b57">站</span><span>本站</span></button>
+      <button type="button" class="engine-chip" data-engine="baidu"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/baidu.png" alt=""></span><span>百度</span></button>
+      <button type="button" class="engine-chip" data-engine="bing"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/bing.png" alt=""></span><span>必应</span></button>
+      <button type="button" class="engine-chip" data-engine="google"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/google.png" alt=""></span><span>Google</span></button>
+      <button type="button" class="engine-chip" data-engine="github"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/github.png" alt=""></span><span>GitHub</span></button>
+      <button type="button" class="engine-chip" data-engine="bilibili"><span class="engine-ico"><img class="engine-ico-img" src="imgs/engines/bilibili.png" alt=""></span><span>哔哩哔哩</span></button>
+    </div>
+  </form>
+  <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+  <div class="search-results" id="search-results" hidden></div>
 
+    <div class="card-filters" data-filter-for="home"></div>
 <div class="tiles" id="home-tiles">
-  <a class="tile" href="#resources" data-keywords="资源 仓库 GitHub 项目">
-    <span class="tile-icon">R</span>
-    <span class="tile-text"><strong>资源</strong><small>项目与常用链接</small></span>
-  </a>
-  <a class="tile" href="#gallery" data-keywords="相册 图片 照片">
-    <span class="tile-icon">P</span>
-    <span class="tile-text"><strong>相册</strong><small>图片整理中</small></span>
-  </a>
-  <a class="tile" href="#tools" data-keywords="工具 螺旋文字生成 小工具">
-    <span class="tile-icon">A</span>
-    <span class="tile-text"><strong>工具</strong><small>螺旋文字生成</small></span>
-  </a>
-  <a class="tile" href="#contact" data-keywords="名片 联系 GitHub 关于">
-    <span class="tile-icon">C</span>
-    <span class="tile-text"><strong>名片</strong><small>找到我</small></span>
-  </a>
+    <a class="tile" href="#resources" data-keywords="资源 仓库 GitHub 项目">
+      <span class="tile-icon">R</span>
+      <span class="tile-text"><strong>资源</strong><small>项目与常用链接</small></span>
+    </a>
+    <a class="tile" href="#gallery" data-keywords="相册 图片 照片">
+      <span class="tile-icon">P</span>
+      <span class="tile-text"><strong>相册</strong><small>图片整理中</small></span>
+    </a>
+    <a class="tile" href="#tools" data-keywords="工具 螺旋文字生成 小工具">
+      <span class="tile-icon">A</span>
+      <span class="tile-text"><strong>工具</strong><small>螺旋文字生成</small></span>
+    </a>
+    <a class="tile" href="#contact" data-keywords="名片 联系 GitHub 关于">
+      <span class="tile-icon">C</span>
+      <span class="tile-text"><strong>名片</strong><small>找到我</small></span>
+    </a>
+    <a class="tile" href="#github" data-keywords="GitHub 仓库 星标 Release">
+      <span class="tile-icon">G</span>
+      <span class="tile-text"><strong>GitHub</strong><small>仓库 · 星标 · Release</small></span>
+    </a>
+  </div>
 </div>

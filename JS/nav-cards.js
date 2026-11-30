@@ -6,7 +6,8 @@ window.NAV_CARDS = {
       "desc": "项目与常用链接",
       "icon": "imgs/engines/github.png",
       "badge": "R",
-      "navIcon": "resources"
+      "navIcon": "resources",
+      "category": "导航"
     },
     {
       "name": "相册",
@@ -14,7 +15,8 @@ window.NAV_CARDS = {
       "desc": "图片整理中",
       "icon": "favicon.ico",
       "badge": "P",
-      "navIcon": "gallery"
+      "navIcon": "gallery",
+      "category": "导航"
     },
     {
       "name": "工具",
@@ -22,7 +24,8 @@ window.NAV_CARDS = {
       "desc": "螺旋文字生成",
       "icon": "favicon.ico",
       "badge": "A",
-      "navIcon": "tools"
+      "navIcon": "tools",
+      "category": "导航"
     },
     {
       "name": "名片",
@@ -30,7 +33,17 @@ window.NAV_CARDS = {
       "desc": "找到我",
       "icon": "imgs/engines/github.png",
       "badge": "C",
-      "navIcon": "contact"
+      "navIcon": "contact",
+      "category": "导航"
+    },
+    {
+      "name": "GitHub",
+      "url": "#github",
+      "desc": "仓库 · 星标 · Release",
+      "icon": "imgs/engines/github.png",
+      "badge": "G",
+      "navIcon": "github",
+      "category": "导航"
     }
   ],
   "resources": [
@@ -38,31 +51,36 @@ window.NAV_CARDS = {
       "name": "GitHub 主页",
       "url": "https://github.com/ylqcxwl",
       "desc": "ylqcxwl",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "链接"
     },
     {
       "name": "图片转ICO",
       "url": "https://webfem.com/tools/ico/",
       "desc": "免费制作 favicon.ico 图标",
-      "icon": "nav/resources/icons/webfem.png"
+      "icon": "nav/resources/icons/webfem.png",
+      "category": "工具"
     },
     {
       "name": "外箱标签打印程序",
       "url": "https://github.com/ylqcxwl/box-label-printer",
       "desc": "PyQt5 + BarTender",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "项目"
     },
     {
       "name": "题库",
       "url": "https://github.com/ylqcxwl/question-bank",
       "desc": "五年级上册 · 4000 题",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "项目"
     },
     {
       "name": "YouTube 更新通知",
       "url": "https://github.com/ylqcxwl/youtube-notifier",
       "desc": "视频更新提醒",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "项目"
     }
   ],
   "gallery": [
@@ -71,14 +89,16 @@ window.NAV_CARDS = {
       "url": "#gallery",
       "desc": "1920 × 1200",
       "icon": "favicon.ico",
-      "img": "bg.webp"
+      "img": "bg.webp",
+      "category": "图片"
     },
     {
       "name": "红包",
       "url": "#gallery",
       "desc": "扫码领红包 · 支付宝活动",
       "icon": "favicon.ico",
-      "img": "nav/gallery/红包.png"
+      "img": "nav/gallery/红包.png",
+      "category": "图片"
     }
   ],
   "tools": [
@@ -86,31 +106,36 @@ window.NAV_CARDS = {
       "name": "螺旋文字生成",
       "url": "nav/tools/螺旋文字.html",
       "desc": "竖排文字中线盘绕 · 实时预览",
-      "icon": "favicon.ico"
+      "icon": "favicon.ico",
+      "category": "本地"
     },
     {
       "name": "GitHub",
       "url": "https://github.com/ylqcxwl",
       "desc": "我的代码仓库",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "网站"
     },
     {
       "name": "拷贝漫画",
       "url": "https://www.2026copy.com/",
       "desc": "拷贝漫画",
-      "icon": "nav/tools/icons/copy.png"
+      "icon": "nav/tools/icons/copy.png",
+      "category": "网站"
     },
     {
       "name": "图片转ICO",
       "url": "https://webfem.com/tools/ico/",
       "desc": "免费制作 favicon.ico 图标",
-      "icon": "nav/tools/icons/webfem.png"
+      "icon": "nav/tools/icons/webfem.png",
+      "category": "网站"
     },
     {
       "name": "抠抠图AI抠图",
       "url": "https://www.koukoutu.com/removebgtool/all",
       "desc": "在线批量 AI 自动去背景",
-      "icon": "nav/tools/icons/koukoutu.png"
+      "icon": "nav/tools/icons/koukoutu.png",
+      "category": "网站"
     }
   ],
   "contact": [
@@ -118,7 +143,8 @@ window.NAV_CARDS = {
       "name": "GitHub · ylqcxwl",
       "url": "https://github.com/ylqcxwl",
       "desc": "github.com/ylqcxwl",
-      "icon": "imgs/engines/github.png"
+      "icon": "imgs/engines/github.png",
+      "category": "联系"
     }
   ],
   "github": []

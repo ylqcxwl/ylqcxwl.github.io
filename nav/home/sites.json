@@ -1,5 +1,5 @@
 {
-  "_说明": "首页四张导航卡片。name 显示名称，url 点击地址，desc 说明，navIcon 指定复用侧栏同名导航的 SVG 图标，badge/icon 作为后备。",
+  "_说明": "首页四张导航卡片。name 显示名称，url 点击地址，desc 说明，navIcon 指定复用侧栏同名导航的 SVG 图标，badge/icon 作为后备。 category 可选，用于在页面上按分类筛选。",
   "sites": [
     {
       "name": "资源",
@@ -7,7 +7,8 @@
       "desc": "项目与常用链接",
       "badge": "R",
       "icon": "imgs/engines/github.png",
-      "navIcon": "resources"
+      "navIcon": "resources",
+      "category": "导航"
     },
     {
       "name": "相册",
@@ -15,7 +16,8 @@
       "desc": "图片整理中",
       "badge": "P",
       "icon": "favicon.ico",
-      "navIcon": "gallery"
+      "navIcon": "gallery",
+      "category": "导航"
     },
     {
       "name": "工具",
@@ -23,7 +25,8 @@
       "desc": "螺旋文字生成",
       "badge": "A",
       "icon": "favicon.ico",
-      "navIcon": "tools"
+      "navIcon": "tools",
+      "category": "导航"
     },
     {
       "name": "名片",
@@ -31,7 +34,17 @@
       "desc": "找到我",
       "badge": "C",
       "icon": "imgs/engines/github.png",
-      "navIcon": "contact"
+      "navIcon": "contact",
+      "category": "导航"
+    },
+    {
+      "name": "GitHub",
+      "url": "#github",
+      "desc": "仓库 · 星标 · Release",
+      "badge": "G",
+      "icon": "imgs/engines/github.png",
+      "navIcon": "github",
+      "category": "导航"
     }
   ]
 }
