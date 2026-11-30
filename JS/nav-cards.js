@@ -5,28 +5,32 @@ window.NAV_CARDS = {
       "url": "#resources",
       "desc": "项目与常用链接",
       "icon": "imgs/engines/github.png",
-      "badge": "R"
+      "badge": "R",
+      "navIcon": "resources"
     },
     {
       "name": "相册",
       "url": "#gallery",
       "desc": "图片整理中",
       "icon": "favicon.ico",
-      "badge": "P"
+      "badge": "P",
+      "navIcon": "gallery"
     },
     {
       "name": "工具",
       "url": "#tools",
       "desc": "螺旋文字生成",
       "icon": "favicon.ico",
-      "badge": "A"
+      "badge": "A",
+      "navIcon": "tools"
     },
     {
       "name": "名片",
       "url": "#contact",
       "desc": "找到我",
       "icon": "imgs/engines/github.png",
-      "badge": "C"
+      "badge": "C",
+      "navIcon": "contact"
     }
   ],
   "resources": [
@@ -116,5 +120,6 @@ window.NAV_CARDS = {
       "desc": "github.com/ylqcxwl",
       "icon": "imgs/engines/github.png"
     }
-  ]
+  ],
+  "github": []
 };

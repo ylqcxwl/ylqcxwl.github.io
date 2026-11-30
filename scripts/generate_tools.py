@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NAV_DIR = ROOT / "nav"
 TOOLS_DIR = NAV_DIR / "tools"
-PAGES = ["home", "resources", "gallery", "tools", "contact"]
+PAGES = ["home", "resources", "gallery", "tools", "contact", "github"]
 OUTPUT_TOOLS = ROOT / "JS" / "tools-data.js"
 OUTPUT_CARDS = ROOT / "JS" / "nav-cards.js"
 
@@ -94,6 +94,9 @@ def page_config(page):
         badge = clean(site.get("badge", ""))
         if badge:
             item["badge"] = badge
+        nav_icon = clean(site.get("navIcon", ""))
+        if nav_icon:
+            item["navIcon"] = nav_icon
         result.append(item)
     return result
 

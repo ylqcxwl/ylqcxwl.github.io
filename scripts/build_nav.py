@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
-VIEWS = ["home", "resources", "gallery", "tools", "contact"]
+VIEWS = ["home", "resources", "gallery", "tools", "contact", "github"]
 
 
 def main():

@@ -4,15 +4,16 @@
 
 ## 导航页面结构
 
-根目录 `nav/` 下五个文件夹对应五个导航页，文件夹里的 `index.html` 存该栏目的显示内容：
+根目录 `nav/` 下六个文件夹对应六个导航页，文件夹里的 `index.html` 存该栏目的显示内容：
 
 - `nav/home/index.html`
 - `nav/resources/index.html`
 - `nav/tools/index.html`
 - `nav/gallery/index.html`
 - `nav/contact/index.html`
+- `nav/github/index.html`
 
-## 添加卡片（五个页面统一方式）
+## 添加卡片（各页面统一方式）
 
 每个导航文件夹里都有 `sites.json`，在 `sites` 数组里加一项即可新增卡片：
 
@@ -20,10 +21,11 @@
 { "name": "网站名称", "url": "https://example.com", "desc": "说明（可选）", "icon": "图标路径（可选）" }
 ```
 
-- `home` 另支持 `badge` 字段作为图标文字。
+- `home` 另支持 `badge` 作为后备图标文字，`navIcon` 指定复用侧栏同名导航的 SVG 图标。
 - `gallery` 另支持 `img` 字段作为图片路径。
 - `icon` 写 `icons/xxx.png` 会按当前导航文件夹解析；写 `imgs/xxx.png` 等根目录路径则原样使用。
 - `tools` 页面还会自动扫描 `nav/tools/*.html`，把本地工具页收进卡片。
+- `github` 页不需要手动加卡片，仓库、星标和 Release 由 GitHub 公开接口自动获取。
 
 推送到 `main` 后，GitHub Actions 会自动生成 `JS/nav-cards.js`、`JS/tools-data.js`，并把导航内容写回 `index.html`。本地手动生成：
 

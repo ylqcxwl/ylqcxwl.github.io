@@ -44,6 +44,8 @@
     if (updateHash && location.hash !== `#${name}`) {
       history.pushState(null, "", `#${name}`);
     }
+
+    if (name === "github") loadGitHub();
   }
 
   function clearSearch() {
@@ -336,6 +338,177 @@
     });
   }
 
+  const GH_USER = "ylqcxwl";
+  const GH_CACHE_KEY = "ylqcxwl-github-cache";
+  const githubState = { repos: null, starred: [], filter: "all", loading: false };
+
+  async function ghFetch(path) {
+    const response = await fetch(`https://api.github.com${path}`, {
+      headers: { Accept: "application/vnd.github+json" },
+    });
+    if (!response.ok) throw new Error(`GitHub API ${response.status}`);
+    return response.json();
+  }
+
+  function releaseDownload(release) {
+    const assets = release?.assets || [];
+    const preferred = assets.find((asset) => /\.(zip|exe|apk|msi|dmg|tar\.gz)$/i.test(asset.name)) || assets[0];
+    return preferred?.browser_download_url || release?.html_url || "";
+  }
+
+  function renderGitHub() {
+    const grid = document.getElementById("github-grid");
+    const status = document.getElementById("github-status");
+    if (!grid || !status) return;
+
+    let repos = githubState.repos || [];
+    if (githubState.filter === "starred") {
+      repos = repos.filter((repo) => repo.stargazers_count > 0);
+    } else if (githubState.filter === "my-stars") {
+      repos = repos.filter((repo) => githubState.starred.includes(repo.full_name));
+    }
+
+    grid.textContent = "";
+    repos.forEach((repo) => {
+      const card = document.createElement("article");
+      card.className = "github-card";
+
+      const head = document.createElement("div");
+      head.className = "github-card-head";
+      const icon = document.createElement("img");
+      icon.className = "github-card-icon";
+      icon.src = "imgs/engines/github.png";
+      icon.alt = "";
+      const title = document.createElement("a");
+      title.className = "github-card-title";
+      title.href = repo.html_url;
+      title.target = "_blank";
+      title.rel = "noopener noreferrer";
+      title.textContent = repo.name;
+      if (repo.private) {
+        const badge = document.createElement("span");
+        badge.className = "github-private";
+        badge.textContent = "私有";
+        head.append(icon, title, badge);
+      } else {
+        head.append(icon, title);
+      }
+
+      const desc = document.createElement("p");
+      desc.className = "github-card-desc";
+      desc.textContent = repo.description || "暂无描述";
+
+      const meta = document.createElement("div");
+      meta.className = "github-card-meta";
+      const star = document.createElement("span");
+      star.textContent = `★ ${repo.stargazers_count}`;
+      meta.appendChild(star);
+      if (repo.language) {
+        const lang = document.createElement("span");
+        lang.textContent = repo.language;
+        meta.appendChild(lang);
+      }
+      const updated = document.createElement("span");
+      updated.textContent = `更新 ${repo.updated_at.slice(0, 10)}`;
+      meta.appendChild(updated);
+
+      const release = document.createElement("div");
+      release.className = "github-card-release";
+      if (repo.latest) {
+        const tag = document.createElement("span");
+        tag.textContent = repo.latest.tag_name || "Release";
+        release.appendChild(tag);
+        const url = releaseDownload(repo.latest);
+        if (url) {
+          const link = document.createElement("a");
+          link.href = url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "下载";
+          release.appendChild(link);
+        }
+      } else {
+        const none = document.createElement("span");
+        none.className = "github-no-release";
+        none.textContent = "暂无 Release";
+        release.appendChild(none);
+      }
+
+      card.append(head, desc, meta, release);
+      grid.appendChild(card);
+    });
+
+    status.textContent = `共 ${repos.length} 个仓库`;
+  }
+
+  async function loadGitHub(force = false) {
+    if (githubState.loading) return;
+    const status = document.getElementById("github-status");
+    if (!status) return;
+    if (githubState.repos && !force) {
+      renderGitHub();
+      return;
+    }
+
+    githubState.loading = true;
+    status.textContent = "正在加载仓库…";
+    try {
+      let cached = null;
+      try {
+        cached = JSON.parse(localStorage.getItem(GH_CACHE_KEY) || "null");
+      } catch (_) {
+        cached = null;
+      }
+      if (!force && cached && cached.repos && Date.now() - cached.time < 30 * 60 * 1000) {
+        githubState.repos = cached.repos;
+        githubState.starred = cached.starred || [];
+      } else {
+        const [repos, starred] = await Promise.all([
+          ghFetch(`/users/${GH_USER}/repos?per_page=100&sort=updated&type=owner`),
+          ghFetch(`/users/${GH_USER}/starred?per_page=100`),
+        ]);
+        const releases = {};
+        await Promise.all(
+          repos.map(async (repo) => {
+            try {
+              releases[repo.name] = await ghFetch(`/repos/${GH_USER}/${repo.name}/releases/latest`);
+            } catch (_) {
+              releases[repo.name] = null;
+            }
+          })
+        );
+        githubState.repos = repos.map((repo) => ({ ...repo, latest: releases[repo.name] }));
+        githubState.starred = starred.map((repo) => repo.full_name);
+        try {
+          localStorage.setItem(
+            GH_CACHE_KEY,
+            JSON.stringify({ time: Date.now(), repos: githubState.repos, starred: githubState.starred })
+          );
+        } catch (_) {
+          /* 忽略存储配额错误 */
+        }
+      }
+      renderGitHub();
+    } catch (error) {
+      status.textContent = "加载失败，请稍后重试。";
+      console.error(error);
+    } finally {
+      githubState.loading = false;
+    }
+  }
+
+  function setupGitHubFilters() {
+    document.querySelectorAll(".github-filter").forEach((button) => {
+      button.addEventListener("click", () => {
+        githubState.filter = button.dataset.filter;
+        document.querySelectorAll(".github-filter").forEach((item) => {
+          item.classList.toggle("is-active", item === button);
+        });
+        renderGitHub();
+      });
+    });
+  }
+
   function cardIcon(item, fallback) {
     const wrap = document.createElement("span");
     if (item.icon) {
@@ -365,7 +538,14 @@
         a.className = "tile";
         a.href = item.url || "#home";
         a.dataset.keywords = `${item.name} ${item.desc || ""}`;
-        const icon = cardIcon(item, item.name.charAt(0));
+        let icon;
+        const navIcon = item.navIcon && document.querySelector(`.nav-item[data-view="${item.navIcon}"] svg`);
+        if (navIcon) {
+          icon = document.createElement("span");
+          icon.appendChild(navIcon.cloneNode(true));
+        } else {
+          icon = cardIcon(item, item.badge || item.name.charAt(0));
+        }
         icon.className = "tile-icon";
         const text = document.createElement("span");
         text.className = "tile-text";
@@ -509,6 +689,7 @@
   }
 
   renderNavCards();
+  setupGitHubFilters();
   setupGalleryLightbox();
   renderTools();
   showView(location.hash.slice(1) || activeView);
