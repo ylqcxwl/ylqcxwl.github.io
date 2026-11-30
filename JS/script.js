@@ -396,11 +396,7 @@
         const small = document.createElement("small");
         small.textContent = item.desc || "";
         text.append(strong, small);
-        const arrow = document.createElement("span");
-        arrow.className = "app-arrow";
-        arrow.setAttribute("aria-hidden", "true");
-        arrow.textContent = "↗";
-        a.append(icon, text, arrow);
+        a.append(icon, text);
         contact.appendChild(a);
       });
     }

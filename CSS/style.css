@@ -565,12 +565,6 @@ h2 {
   white-space: nowrap;
 }
 
-.app-arrow {
-  margin-left: auto;
-  color: var(--accent);
-  font-size: 20px;
-}
-
 .tools-grid,
 .gallery-grid,
 .contact-cards {
