@@ -1,10 +1,10 @@
 {
   "_说明": "资源页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径（优先使用仓库内图片）。",
   "sites": [
-    { "name": "GitHub 主页", "url": "https://github.com/ylqcxwl", "desc": "ylqcxwl", "icon": "imgs/engines/github.png" },
-    { "name": "图片转ICO", "url": "https://webfem.com/tools/ico/", "desc": "免费制作 favicon.ico 图标", "icon": "icons/webfem.png" },
-    { "name": "外箱标签打印程序", "url": "https://github.com/ylqcxwl/box-label-printer", "desc": "PyQt5 + BarTender", "icon": "imgs/engines/github.png" },
-    { "name": "题库", "url": "https://github.com/ylqcxwl/question-bank", "desc": "五年级上册 · 4000 题", "icon": "imgs/engines/github.png" },
-    { "name": "YouTube 更新通知", "url": "https://github.com/ylqcxwl/youtube-notifier", "desc": "视频更新提醒", "icon": "imgs/engines/github.png" }
+    {"name": "GitHub 主页", "url": "https://github.com/ylqcxwl", "desc": "ylqcxwl", "icon": "imgs/engines/github.png"},
+    {"name": "图片转ICO", "url": "https://webfem.com/tools/ico/", "desc": "免费制作 favicon.ico 图标", "icon": "icons/webfem.png"},
+    {"name": "外箱标签打印程序", "url": "https://github.com/ylqcxwl/box-label-printer", "desc": "PyQt5 + BarTender", "icon": "imgs/engines/github.png"},
+    {"name": "题库", "url": "https://github.com/ylqcxwl/question-bank", "desc": "五年级上册 · 4000 题", "icon": "imgs/engines/github.png"},
+    {"name": "YouTube 更新通知", "url": "https://github.com/ylqcxwl/youtube-notifier", "desc": "视频更新提醒", "icon": "imgs/engines/github.png"}
   ]
 }

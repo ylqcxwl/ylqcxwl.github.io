@@ -1,9 +1,9 @@
 {
   "_说明": "首页四张导航卡片。name 显示名称，url 点击地址（# 开头为站内栏目），desc 说明，badge 为图标文字，icon 可选图片路径。",
   "sites": [
-    { "name": "资源", "url": "#resources", "desc": "项目与常用链接", "badge": "R", "icon": "imgs/engines/github.png" },
-    { "name": "相册", "url": "#gallery", "desc": "图片整理中", "badge": "P", "icon": "favicon.ico" },
-    { "name": "工具", "url": "#tools", "desc": "螺旋文字生成", "badge": "A", "icon": "favicon.ico" },
-    { "name": "名片", "url": "#contact", "desc": "找到我", "badge": "C", "icon": "imgs/engines/github.png" }
+    {"name": "资源", "url": "#resources", "desc": "项目与常用链接", "badge": "R", "icon": "imgs/engines/github.png"},
+    {"name": "相册", "url": "#gallery", "desc": "图片整理中", "badge": "P", "icon": "favicon.ico"},
+    {"name": "工具", "url": "#tools", "desc": "螺旋文字生成", "badge": "A", "icon": "favicon.ico"},
+    {"name": "名片", "url": "#contact", "desc": "找到我", "badge": "C", "icon": "imgs/engines/github.png"}
   ]
 }

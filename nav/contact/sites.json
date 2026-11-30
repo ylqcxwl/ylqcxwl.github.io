@@ -1,6 +1,6 @@
 {
   "_说明": "名片页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径。",
   "sites": [
-    { "name": "GitHub · ylqcxwl", "url": "https://github.com/ylqcxwl", "desc": "github.com/ylqcxwl", "icon": "imgs/engines/github.png" }
+    {"name": "GitHub · ylqcxwl", "url": "https://github.com/ylqcxwl", "desc": "github.com/ylqcxwl", "icon": "imgs/engines/github.png"}
   ]
 }
