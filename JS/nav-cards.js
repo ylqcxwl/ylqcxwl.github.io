@@ -68,6 +68,13 @@ window.NAV_CARDS = {
       "desc": "1920 × 1200",
       "icon": "favicon.ico",
       "img": "bg.webp"
+    },
+    {
+      "name": "红包",
+      "url": "#gallery",
+      "desc": "扫码领红包 · 支付宝活动",
+      "icon": "favicon.ico",
+      "img": "nav/gallery/红包.png"
     }
   ],
   "tools": [
