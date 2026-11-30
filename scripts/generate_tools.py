@@ -56,7 +56,7 @@ def local_tools():
                 "name": extract_title(text, path),
                 "url": f"nav/tools/{path.name}",
                 "desc": extract_desc(text),
-                "icon": "",
+                "icon": "favicon.ico",
             }
         )
     return items

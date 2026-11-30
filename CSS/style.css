@@ -388,6 +388,43 @@ h2 {
   font-weight: 700;
 }
 
+.tile-icon img,
+.link-icon img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+}
+
+.link-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.gallery-card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+  vertical-align: -5px;
+  border-radius: 5px;
+  background: var(--accent-soft);
+}
+
+.gallery-card-icon img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
 .tile strong {
   font-size: 16px;
   white-space: nowrap;
@@ -845,7 +882,7 @@ h2 {
 }
 
 .tile small,
-.link-list span,
+.link-list .link-desc,
 .app-card small,
 .tool-card small,
 .search-results .result-card small {
@@ -874,8 +911,8 @@ h2 {
 
 .tile:hover small,
 .tile:focus-visible small,
-.link-list a:hover span,
-.link-list a:focus-visible span,
+.link-list a:hover .link-desc,
+.link-list a:focus-visible .link-desc,
 .app-card:hover small,
 .app-card:focus-visible small,
 .tool-card:hover small,

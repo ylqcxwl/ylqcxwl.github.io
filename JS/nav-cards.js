@@ -4,28 +4,28 @@ window.NAV_CARDS = {
       "name": "资源",
       "url": "#resources",
       "desc": "项目与常用链接",
-      "icon": "",
+      "icon": "imgs/engines/github.png",
       "badge": "R"
     },
     {
       "name": "相册",
       "url": "#gallery",
       "desc": "图片整理中",
-      "icon": "",
+      "icon": "favicon.ico",
       "badge": "P"
     },
     {
       "name": "工具",
       "url": "#tools",
       "desc": "螺旋文字生成",
-      "icon": "",
+      "icon": "favicon.ico",
       "badge": "A"
     },
     {
       "name": "名片",
       "url": "#contact",
       "desc": "找到我",
-      "icon": "",
+      "icon": "imgs/engines/github.png",
       "badge": "C"
     }
   ],
@@ -66,7 +66,7 @@ window.NAV_CARDS = {
       "name": "站点背景图",
       "url": "#gallery",
       "desc": "1920 × 1200",
-      "icon": "",
+      "icon": "favicon.ico",
       "img": "bg.webp"
     }
   ],
@@ -75,19 +75,19 @@ window.NAV_CARDS = {
       "name": "螺旋文字生成",
       "url": "nav/tools/螺旋文字.html",
       "desc": "竖排文字中线盘绕 · 实时预览",
-      "icon": ""
+      "icon": "favicon.ico"
     },
     {
       "name": "GitHub",
       "url": "https://github.com/ylqcxwl",
       "desc": "我的代码仓库",
-      "icon": ""
+      "icon": "imgs/engines/github.png"
     },
     {
       "name": "拷贝漫画",
       "url": "https://www.2026copy.com/",
       "desc": "拷贝漫画",
-      "icon": ""
+      "icon": "nav/tools/icons/copy.png"
     },
     {
       "name": "图片转ICO",

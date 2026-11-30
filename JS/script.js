@@ -217,15 +217,15 @@
       const icon = document.createElement("span");
       icon.className = "result-icon";
       const initial = title.charAt(0) || "结";
-      const sourceIcon = card.querySelector(".tool-icon") || card.querySelector(".engine-ico-img");
+      const sourceIcon = card.querySelector(".tool-icon")
+        || card.querySelector(".engine-ico-img")
+        || card.querySelector(".link-icon img")
+        || card.querySelector(".app-icon img");
       let iconSrc = "";
       if (href && /github\.com/i.test(href)) {
         iconSrc = "imgs/engines/github.png";
       } else {
         iconSrc = sourceIcon?.getAttribute("src") || "";
-      }
-      if (!iconSrc && href && /^https?:\/\//i.test(href)) {
-        iconSrc = faviconFor(href);
       }
       if (!iconSrc) iconSrc = "favicon.ico";
       if (iconSrc) {
@@ -333,11 +333,14 @@
         a.href = item.url || "#resources";
         a.target = "_blank";
         a.rel = "noopener noreferrer";
+        const icon = cardIcon(item, item.name.charAt(0));
+        icon.className = "link-icon";
         const strong = document.createElement("strong");
         strong.textContent = item.name;
         const span = document.createElement("span");
+        span.className = "link-desc";
         span.textContent = item.desc || "";
-        a.append(strong, span);
+        a.append(icon, strong, span);
         li.appendChild(a);
         resources.appendChild(li);
       });
@@ -358,7 +361,11 @@
           figure.appendChild(img);
         }
         const caption = document.createElement("figcaption");
-        caption.textContent = [item.name, item.desc].filter(Boolean).join(" · ");
+        const captionIcon = cardIcon(item, "图");
+        captionIcon.className = "gallery-card-icon";
+        caption.appendChild(captionIcon);
+        const captionText = document.createTextNode([item.name, item.desc].filter(Boolean).join(" · "));
+        caption.appendChild(captionText);
         figure.appendChild(caption);
         gallery.appendChild(figure);
       });
@@ -393,16 +400,6 @@
     }
   }
 
-  function faviconFor(url) {
-    try {
-      const parsed = new URL(url, location.href);
-      if (parsed.host === location.host) return "";
-      return `${parsed.origin}/favicon.ico`;
-    } catch (_) {
-      return "";
-    }
-  }
-
   function renderTools() {
     const grid = document.getElementById("tools-grid");
     const empty = document.getElementById("tools-empty");
@@ -429,7 +426,7 @@
       fallback.textContent = item.name.trim().charAt(0) || "工";
       wrap.appendChild(fallback);
 
-      const iconUrl = item.icon || faviconFor(item.url);
+      const iconUrl = item.icon || "favicon.ico";
       if (iconUrl) {
         const img = document.createElement("img");
         img.className = "tool-icon";

@@ -3,19 +3,19 @@ window.TOOLS_DATA = [
     "name": "螺旋文字生成",
     "url": "nav/tools/螺旋文字.html",
     "desc": "竖排文字中线盘绕 · 实时预览",
-    "icon": ""
+    "icon": "favicon.ico"
   },
   {
     "name": "GitHub",
     "url": "https://github.com/ylqcxwl",
     "desc": "我的代码仓库",
-    "icon": ""
+    "icon": "imgs/engines/github.png"
   },
   {
     "name": "拷贝漫画",
     "url": "https://www.2026copy.com/",
     "desc": "拷贝漫画",
-    "icon": ""
+    "icon": "nav/tools/icons/copy.png"
   },
   {
     "name": "图片转ICO",
