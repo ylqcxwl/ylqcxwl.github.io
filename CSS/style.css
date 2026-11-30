@@ -354,8 +354,9 @@ h2 {
 
 .tile {
   display: flex;
-  flex-direction: column;
-  gap: 3px;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
   padding: 18px;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -380,7 +381,7 @@ h2 {
   place-items: center;
   width: 36px;
   height: 36px;
-  margin-bottom: 10px;
+  flex: none;
   border-radius: 10px;
   background: var(--accent-soft);
   color: var(--accent);
@@ -400,12 +401,20 @@ h2 {
   place-items: center;
   width: 36px;
   height: 36px;
-  margin-bottom: 10px;
+  flex: none;
   border-radius: 10px;
   background: var(--accent-soft);
   color: var(--accent);
   font-size: 14px;
   font-weight: 700;
+}
+
+.tile-text,
+.link-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
 }
 
 .gallery-card-icon {
@@ -457,7 +466,9 @@ h2 {
 
 .link-list a {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
   padding: 16px 18px;
   border: 1px solid var(--line);
   border-radius: 14px;

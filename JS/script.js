@@ -315,11 +315,14 @@
         a.dataset.keywords = `${item.name} ${item.desc || ""}`;
         const icon = cardIcon(item, item.name.charAt(0));
         icon.className = "tile-icon";
+        const text = document.createElement("span");
+        text.className = "tile-text";
         const strong = document.createElement("strong");
         strong.textContent = item.name;
         const small = document.createElement("small");
         small.textContent = item.desc || "";
-        a.append(icon, strong, small);
+        text.append(strong, small);
+        a.append(icon, text);
         home.appendChild(a);
       });
     }
@@ -335,12 +338,15 @@
         a.rel = "noopener noreferrer";
         const icon = cardIcon(item, item.name.charAt(0));
         icon.className = "link-icon";
+        const text = document.createElement("span");
+        text.className = "link-text";
         const strong = document.createElement("strong");
         strong.textContent = item.name;
         const span = document.createElement("span");
         span.className = "link-desc";
         span.textContent = item.desc || "";
-        a.append(icon, strong, span);
+        text.append(strong, span);
+        a.append(icon, text);
         li.appendChild(a);
         resources.appendChild(li);
       });
