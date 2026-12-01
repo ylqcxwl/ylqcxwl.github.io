@@ -32,7 +32,7 @@
 
 - 侧栏导航：`nav/items.json` 里 `items` 数组的顺序，跳过 `enabled:false`。
 - 首页卡片：同一份 `nav/items.json` 的顺序，跳过 `home` 和隐藏项，所以改名、增删、排序都会同步。
-- 分类筛选栏：固定先「全部」，后面按该页卡片里 `category` 首次出现的顺序排列。
+- 分类筛选栏：固定先「全部」，后面按**代码头部配置**的顺序，不再按卡片里 `category` 的首次出现顺序。默认用 `nav/items.json` 顶部的 `categoryOrder`（所有页面同步）；某个页面想单独定，就在该页 `sites.json` 顶部写 `categories` 覆盖。头部没列出的分类会追加在末尾。改完重新生成页面即同步。
 - 页面卡片：按对应 `sites.json` 的 `sites` 数组顺序；工具页是扫描到的本地工具在前、`nav/tools/sites.json` 新增项在后。
 - GitHub 仓库：按接口 `sort=updated` 的最近更新顺序；「我点星标」按 GitHub 星标接口返回顺序。
 

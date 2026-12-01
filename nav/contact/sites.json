@@ -1,5 +1,5 @@
 {
-  "_说明": "名片页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径。 category 可选，用于在页面上按分类筛选。",
+  "_说明": "名片页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径。 category 可选，用于在页面上按分类筛选。 categories 在文件头部指定分类筛选栏顺序，不按卡片出现顺序。",
   "sites": [
     {
       "name": "GitHub · ylqcxwl",
@@ -8,5 +8,8 @@
       "icon": "imgs/engines/github.png",
       "category": "联系"
     }
+  ],
+  "categories": [
+    "联系"
   ]
 }

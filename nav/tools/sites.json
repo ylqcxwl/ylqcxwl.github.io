@@ -1,5 +1,5 @@
 {
-  "_说明": "在这里添加外部网站：name 是显示名称，url 是完整地址，desc 可选，icon 可选（优先使用仓库内图片路径）。保存后 GitHub Actions 会自动更新工具页。 category 可选，用于在页面上按分类筛选。",
+  "_说明": "在这里添加外部网站：name 是显示名称，url 是完整地址，desc 可选，icon 可选（优先使用仓库内图片路径）。保存后 GitHub Actions 会自动更新工具页。 category 可选，用于在页面上按分类筛选。 categories 在文件头部指定分类筛选栏顺序，不按卡片出现顺序。",
   "sites": [
     {
       "name": "GitHub",
@@ -29,5 +29,9 @@
       "icon": "icons/koukoutu.png",
       "category": "网站"
     }
+  ],
+  "categories": [
+    "网站",
+    "本地"
   ]
 }

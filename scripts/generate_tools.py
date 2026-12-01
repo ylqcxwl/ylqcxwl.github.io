@@ -165,8 +165,23 @@ def main():
         + ";\n",
         encoding="utf-8",
     )
+    category_order = {"_global": []}
+    if nav_items_path.exists():
+        raw = json.loads(nav_items_path.read_text(encoding="utf-8"))
+        if isinstance(raw, dict):
+            category_order["_global"] = raw.get("categoryOrder", [])
+    for page in cards:
+        config_path = NAV_DIR / page / "sites.json"
+        if config_path.exists():
+            data = json.loads(config_path.read_text(encoding="utf-8"))
+            category_order[page] = data.get("categories", []) if isinstance(data, dict) else []
+
     OUTPUT_CARDS.write_text(
-        "window.NAV_CARDS = "
+        "// 分类筛选栏顺序：代码头部配置，页面只负责渲染\n"
+        + "window.NAV_CATEGORY_ORDER = "
+        + json.dumps(category_order, ensure_ascii=False, indent=2)
+        + ";\n\n"
+        + "window.NAV_CARDS = "
         + json.dumps(cards, ensure_ascii=False, indent=2)
         + ";\n",
         encoding="utf-8",

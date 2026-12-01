@@ -1,5 +1,5 @@
 {
-  "_说明": "首页四张导航卡片。name 显示名称，url 点击地址，desc 说明，navIcon 指定复用侧栏同名导航的 SVG 图标，badge/icon 作为后备。 category 可选，用于在页面上按分类筛选。",
+  "_说明": "首页四张导航卡片。name 显示名称，url 点击地址，desc 说明，navIcon 指定复用侧栏同名导航的 SVG 图标，badge/icon 作为后备。 category 可选，用于在页面上按分类筛选。 categories 在文件头部指定分类筛选栏顺序，不按卡片出现顺序。",
   "sites": [
     {
       "name": "资源",
@@ -46,5 +46,8 @@
       "navIcon": "github",
       "category": "导航"
     }
+  ],
+  "categories": [
+    "导航"
   ]
 }

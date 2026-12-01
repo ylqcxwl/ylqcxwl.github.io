@@ -583,10 +583,20 @@
       const items = cards[view] || [];
       if (!container || !items.length) return;
 
-      const categories = [...new Set(items.map((item) => item.category || "默认"))];
-      if (categories.length < 2) return;
+      const present = [...new Set(items.map((item) => item.category || "默认"))];
+      if (present.length < 2) return;
 
-      const all = ["全部", ...categories];
+      // 顺序由配置文件头部指定，不按卡片里 category 的首次出现顺序
+      const orderMap = window.NAV_CATEGORY_ORDER || {};
+      const configured = Array.isArray(orderMap[view]) && orderMap[view].length
+        ? orderMap[view]
+        : (Array.isArray(orderMap._global) ? orderMap._global : []);
+      const ordered = [
+        ...configured.filter((category) => present.includes(category)),
+        ...present.filter((category) => !configured.includes(category)),
+      ];
+
+      const all = ["全部", ...ordered];
       container.textContent = "";
       all.forEach((category) => {
         const button = document.createElement("button");
