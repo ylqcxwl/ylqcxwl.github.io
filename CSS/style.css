@@ -234,7 +234,7 @@ a {
   max-height: calc(100vh - 28px);
   max-height: calc(100dvh - 28px);
   overflow: hidden;
-  padding: var(--panel-pad);
+  padding: 22px var(--panel-pad) var(--panel-pad);
   scrollbar-width: none;
 }
 
@@ -656,11 +656,21 @@ h2 {
   white-space: nowrap;
 }
 
-.card-filters {
+.card-filters,
+.github-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 12px;
+  padding: 8px 0;
+  background: var(--panel-solid);
+}
+
+.card-filters {
+  align-items: center;
 }
 
 .card-filters:empty {
