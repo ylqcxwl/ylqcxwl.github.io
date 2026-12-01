@@ -666,7 +666,9 @@ h2 {
   gap: 8px;
   margin-bottom: 12px;
   padding: 8px 0;
-  background: var(--panel-solid);
+  background: transparent;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
 }
 
 .card-filters {
