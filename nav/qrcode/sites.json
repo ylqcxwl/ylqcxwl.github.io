@@ -1,0 +1,19 @@
+{
+  "_说明": "二维码目录配置。把二维码图片放进 nav/qrcode/ 文件夹即可，列表名称默认取图片文件名（不含扩展名）。",
+  "order": [
+    "github.png",
+    "home.png"
+  ],
+  "_order用法": "按数组顺序显示二维码，写在文件头部，可自主排序。没写进来的图片按文件名排序追加在末尾。",
+  "_url用法": "sites 里按 file 匹配图片，url 是单击列表项后跳转的地址；不写则默认打开该图片本身。",
+  "sites": [
+    {
+      "file": "home.png",
+      "url": "https://ylqcxwl.github.io/"
+    },
+    {
+      "file": "github.png",
+      "url": "https://github.com/ylqcxwl"
+    }
+  ]
+}

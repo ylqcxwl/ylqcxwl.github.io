@@ -19,6 +19,7 @@
   <script src="JS/nav-items.js" defer></script>
   <script src="JS/nav-cards.js" defer></script>
   <script src="JS/tools-data.js" defer></script>
+  <script src="JS/qrcode-data.js" defer></script>
   <script src="JS/script.js" defer></script>
   <title>雨落倾城夏微凉 · 个人主页</title>
 </head>
@@ -61,9 +62,21 @@
         </button>
       </nav>
 
-      <a class="qr-btn" href="#contact" aria-label="查看名片">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 19h2M14 21h2M21 14h-1"/></svg>
-      </a>
+      <div class="qr-widget" id="qr-widget">
+        <button class="qr-btn" type="button" aria-label="二维码列表" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 19h2M14 21h2M21 14h-1"/></svg>
+          <span>二维码</span>
+        </button>
+        <div class="qr-panel" id="qr-panel">
+          <div class="qr-panel-box">
+            <div class="qr-list" id="qr-list" role="menu" aria-label="二维码列表"></div>
+            <div class="qr-preview" id="qr-preview">
+              <img src="" alt="二维码预览" hidden>
+              <span>移到名称上预览</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </aside>
 
     <main class="panel" id="main">

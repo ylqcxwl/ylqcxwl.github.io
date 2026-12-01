@@ -13,6 +13,9 @@ PAGES = ["home", "resources", "gallery", "tools", "contact", "github"]
 OUTPUT_TOOLS = ROOT / "JS" / "tools-data.js"
 OUTPUT_CARDS = ROOT / "JS" / "nav-cards.js"
 OUTPUT_NAV_ITEMS = ROOT / "JS" / "nav-items.js"
+QR_DIR = NAV_DIR / "qrcode"
+OUTPUT_QR = ROOT / "JS" / "qrcode-data.js"
+QR_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 
 
 def clean(value):
@@ -106,6 +109,46 @@ def page_config(page):
     return result
 
 
+def qr_codes():
+    """扫描 nav/qrcode/ 下的图片，按 sites.json 头部 order 排序。"""
+    if not QR_DIR.exists():
+        return []
+
+    config = {}
+    config_path = QR_DIR / "sites.json"
+    if config_path.exists():
+        config = json.loads(config_path.read_text(encoding="utf-8"))
+
+    order = [clean(name) for name in config.get("order", []) if clean(name)]
+    overrides = {}
+    for item in config.get("sites", []):
+        if isinstance(item, dict) and clean(item.get("file", "")):
+            overrides[clean(item["file"])] = item
+
+    files = [
+        path.name
+        for path in QR_DIR.iterdir()
+        if path.is_file()
+        and path.suffix.lower() in QR_EXTS
+        and not path.name.startswith("_")
+    ]
+    ordered = order + sorted((name for name in files if name not in order), key=str.lower)
+
+    result = []
+    for name in ordered:
+        if name not in files:
+            continue
+        override = overrides.get(name, {})
+        result.append(
+            {
+                "name": Path(name).stem,
+                "img": f"nav/qrcode/{name}",
+                "url": clean(override.get("url", "")) or f"nav/qrcode/{name}",
+            }
+        )
+    return result
+
+
 def main():
     nav_items_path = NAV_DIR / "items.json"
     nav_items = []
@@ -194,7 +237,14 @@ def main():
         encoding="utf-8",
     )
 
+    codes = qr_codes()
+    OUTPUT_QR.write_text(
+        "window.QRCODES = " + json.dumps(codes, ensure_ascii=False, indent=2) + ";\n",
+        encoding="utf-8",
+    )
+
     print(f"生成 {OUTPUT_TOOLS.relative_to(ROOT)}：{len(tools)} 项")
+    print(f"生成 {OUTPUT_QR.relative_to(ROOT)}：{len(codes)} 张二维码")
     print(f"生成 {OUTPUT_CARDS.relative_to(ROOT)}：{len(cards)} 个导航页")
     for page, items in cards.items():
         print(f"  - {page}: {len(items)} 项")

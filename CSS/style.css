@@ -199,20 +199,30 @@ a {
   box-shadow: inset 3px 0 0 var(--accent);
 }
 
+.qr-widget {
+  position: relative;
+  margin-top: auto;
+}
+
 .qr-btn {
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   width: 100%;
   min-height: 96px;
-  margin-top: auto;
   border: 1px dashed rgba(37, 107, 87, 0.28);
   border-radius: 14px;
+  background: transparent;
   color: var(--accent);
-  text-decoration: none;
+  font-size: 12px;
+  cursor: pointer;
   transition: background-color 0.2s ease;
 }
 
-.qr-btn:hover {
+.qr-btn:hover,
+.qr-widget:focus-within .qr-btn {
   background: var(--accent-soft);
 }
 
@@ -224,6 +234,94 @@ a {
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.qr-panel {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  z-index: 30;
+  display: none;
+  width: 330px;
+  padding-top: 12px;
+}
+
+.qr-widget:hover .qr-panel,
+.qr-widget:focus-within .qr-panel {
+  display: block;
+}
+
+.qr-panel-box {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel-solid);
+  box-shadow: var(--shadow);
+}
+
+.qr-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 100px;
+  max-height: 280px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.qr-list::-webkit-scrollbar {
+  display: none;
+}
+
+.qr-item {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.qr-item:hover,
+.qr-item:focus-visible,
+.qr-item.is-preview {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.qr-empty {
+  padding: 8px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.qr-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 150px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.qr-preview img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
 }
 
 .panel {
@@ -1254,7 +1352,7 @@ h2 {
     box-shadow: inset 0 -3px 0 var(--accent);
   }
 
-  .qr-btn {
+  .qr-widget {
     display: none;
   }
 

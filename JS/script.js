@@ -64,6 +64,7 @@
   }
 
   setupNavItems();
+  setupQrWidget();
 
   navItems.forEach((item) => {
     item.addEventListener("click", () => goTo(item.dataset.view));
@@ -614,6 +615,63 @@
         container.appendChild(button);
       });
     });
+  }
+
+  function setupQrWidget() {
+    const widget = document.getElementById("qr-widget");
+    const list = document.getElementById("qr-list");
+    const preview = document.getElementById("qr-preview");
+    if (!widget || !list || !preview) return;
+
+    const codes = Array.isArray(window.QRCODES) ? window.QRCODES : [];
+    const img = preview.querySelector("img");
+    const label = preview.querySelector("span");
+    const trigger = widget.querySelector(".qr-btn");
+
+    const show = (code) => {
+      img.src = code.img;
+      img.alt = `${code.name} 二维码`;
+      img.hidden = false;
+      label.textContent = code.name;
+    };
+
+    list.textContent = "";
+    if (!codes.length) {
+      const empty = document.createElement("span");
+      empty.className = "qr-empty";
+      empty.textContent = "暂无二维码，把图片放进 nav/qrcode/";
+      list.appendChild(empty);
+      img.hidden = true;
+      label.textContent = "暂无二维码";
+      return;
+    }
+
+    codes.forEach((code, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "qr-item" + (index === 0 ? " is-preview" : "");
+      button.setAttribute("role", "menuitem");
+      button.textContent = code.name;
+      button.dataset.url = code.url;
+      button.addEventListener("mouseenter", () => {
+        list.querySelectorAll(".qr-item").forEach((item) => item.classList.remove("is-preview"));
+        button.classList.add("is-preview");
+        show(code);
+      });
+      button.addEventListener("focus", () => {
+        list.querySelectorAll(".qr-item").forEach((item) => item.classList.remove("is-preview"));
+        button.classList.add("is-preview");
+        show(code);
+      });
+      button.addEventListener("click", () => {
+        window.location.href = code.url;
+      });
+      list.appendChild(button);
+    });
+
+    show(codes[0]);
+    widget.addEventListener("mouseenter", () => trigger?.setAttribute("aria-expanded", "true"));
+    widget.addEventListener("mouseleave", () => trigger?.setAttribute("aria-expanded", "false"));
   }
 
   function setupNavItems() {
