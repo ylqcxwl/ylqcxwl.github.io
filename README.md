@@ -28,6 +28,14 @@
 - `github` 页不需要手动加卡片，仓库、星标和 Release 由 GitHub 公开接口自动获取。
 - `category` 可选：同一页面出现两个以上分类时，会自动在卡片上方生成分类筛选按钮。
 
+## 排序规则
+
+- 侧栏导航：`nav/items.json` 里 `items` 数组的顺序，跳过 `enabled:false`。
+- 首页卡片：同一份 `nav/items.json` 的顺序，跳过 `home` 和隐藏项，所以改名、增删、排序都会同步。
+- 分类筛选栏：固定先「全部」，后面按该页卡片里 `category` 首次出现的顺序排列。
+- 页面卡片：按对应 `sites.json` 的 `sites` 数组顺序；工具页是扫描到的本地工具在前、`nav/tools/sites.json` 新增项在后。
+- GitHub 仓库：按接口 `sort=updated` 的最近更新顺序；「我点星标」按 GitHub 星标接口返回顺序。
+
 ## 编辑侧栏导航项
 
 侧栏导航由 `nav/items.json` 生成，每一项：

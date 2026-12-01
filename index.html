@@ -74,6 +74,7 @@
           <h1 id="home-title">欢迎来到雨落倾城夏微凉。</h1>
           <p class="lead">这里放着我的资源、相册、小工具和名片。慢慢看，随取随用。</p>
         </header>
+        <div class="card-filters" data-filter-for="home"></div>
         <div class="view-body">
 
           <form class="search" id="site-search" role="search">
@@ -105,7 +106,6 @@
           <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
           <div class="search-results" id="search-results" hidden></div>
 
-            <div class="card-filters" data-filter-for="home"></div>
         <div class="tiles" id="home-tiles">
             <a class="tile" href="#resources" data-keywords="资源 仓库 GitHub 项目">
               <span class="tile-icon">R</span>
@@ -139,8 +139,8 @@
           <h2 id="resources-title">资源</h2>
           <p>常用项目与链接，来自我的 GitHub。</p>
         </header>
+        <div class="card-filters" data-filter-for="resources"></div>
         <div class="view-body">
-            <div class="card-filters" data-filter-for="resources"></div>
         <ul class="link-list" id="resources-links">
             <li><a href="https://github.com/ylqcxwl" target="_blank" rel="noopener noreferrer"><span class="link-icon"><img src="imgs/engines/github.png" alt=""></span><span class="link-text"><strong>GitHub 主页</strong><span class="link-desc">ylqcxwl</span></span></a></li>
             <li><a href="https://github.com/ylqcxwl/box-label-printer" target="_blank" rel="noopener noreferrer"><span class="link-icon"><img src="imgs/engines/github.png" alt=""></span><span class="link-text"><strong>外箱标签打印程序</strong><span class="link-desc">PyQt5 + BarTender</span></span></a></li>
@@ -158,8 +158,8 @@
           <h2 id="gallery-title">相册</h2>
           <p>相册内容整理中，先放一张站点背景图。</p>
         </header>
+        <div class="card-filters" data-filter-for="gallery"></div>
         <div class="view-body">
-            <div class="card-filters" data-filter-for="gallery"></div>
         <div class="gallery-grid" id="gallery-grid">
             <figure class="photo">
               <img src="bg.webp" alt="站点背景图" loading="lazy" decoding="async" width="1920" height="1200">
@@ -181,8 +181,8 @@
           <h2 id="tools-title">工具</h2>
           <p>一些可以直接在浏览器里打开的小工具。</p>
         </header>
+        <div class="card-filters" data-filter-for="tools"></div>
         <div class="view-body">
-            <div class="card-filters" data-filter-for="tools"></div>
         <div class="tools-grid" id="tools-grid"></div>
           <p class="tools-empty" id="tools-empty" hidden>工具清单为空。把 HTML 放进 nav/tools/ 文件夹，或在 nav/tools/sites.json 里添加网址。</p>
           <noscript><p class="tools-empty">请启用 JavaScript 查看工具清单。</p></noscript>
@@ -197,8 +197,8 @@
           <h2 id="contact-title">名片</h2>
           <p>名片内容。想看更多项目，去 GitHub 找我。</p>
         </header>
+        <div class="card-filters" data-filter-for="contact"></div>
         <div class="view-body">
-            <div class="card-filters" data-filter-for="contact"></div>
         <div class="contact-cards" id="contact-cards">
             <a class="app-card" href="https://github.com/ylqcxwl" target="_blank" rel="noopener noreferrer">
               <span class="app-icon">GH</span>
@@ -216,15 +216,15 @@
           <h2 id="github-title">GitHub 仓库</h2>
           <p>仓库、星标与最新版本，数据来自 GitHub 公开接口。</p>
         </header>
+        <div class="github-toolbar">
+        <div class="github-filters" role="group" aria-label="筛选仓库">
+        <button type="button" class="github-filter is-active" data-filter="all">全部</button>
+        <button type="button" class="github-filter" data-filter="starred">有星标</button>
+        <button type="button" class="github-filter" data-filter="my-stars">我点星标</button>
+        </div>
+        <span class="github-status" id="github-status" role="status" aria-live="polite">正在加载仓库…</span>
+        </div>
         <div class="view-body">
-          <div class="github-toolbar">
-            <div class="github-filters" role="group" aria-label="筛选仓库">
-              <button type="button" class="github-filter is-active" data-filter="all">全部</button>
-              <button type="button" class="github-filter" data-filter="starred">有星标</button>
-              <button type="button" class="github-filter" data-filter="my-stars">我点星标</button>
-            </div>
-            <span class="github-status" id="github-status" role="status" aria-live="polite">正在加载仓库…</span>
-          </div>
           <div class="github-grid" id="github-grid"></div>
         </div>
         <!-- NAV:github:END -->
