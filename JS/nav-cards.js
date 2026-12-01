@@ -43,21 +43,21 @@ window.NAV_CARDS = {
       "category": "导航"
     },
     {
-      "name": "相册",
-      "url": "#gallery",
-      "desc": "图片整理中",
-      "icon": "",
-      "badge": "相",
-      "navIcon": "gallery",
-      "category": "导航"
-    },
-    {
       "name": "工具",
       "url": "#tools",
       "desc": "螺旋文字生成",
       "icon": "",
       "badge": "工",
       "navIcon": "tools",
+      "category": "导航"
+    },
+    {
+      "name": "相册",
+      "url": "#gallery",
+      "desc": "图片整理中",
+      "icon": "",
+      "badge": "相",
+      "navIcon": "gallery",
       "category": "导航"
     },
     {
