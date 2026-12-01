@@ -1,5 +1,11 @@
 {
-  "_说明": "资源页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径（优先使用仓库内图片）。 category 可选，用于在页面上按分类筛选。 categories 在文件头部指定分类筛选栏顺序，不按卡片出现顺序。",
+  "_说明": "资源页卡片。name 显示名称，url 完整地址，desc 说明，icon 可选图标路径（优先使用仓库内图片）。",
+  "categories": [
+    "项目",
+    "链接",
+    "工具"
+  ],
+  "_categories用法": "本页分类筛选栏顺序，写在文件头部，按数组顺序显示，不按卡片里 category 的出现顺序。留空 [] 则回退用 nav/items.json 的 categoryOrder；数组里写了但本页没有的分类不显示；本页有但没写进来的分类自动追加在末尾；分类数少于 2 个时筛选栏隐藏。",
   "sites": [
     {
       "name": "GitHub 主页",
@@ -36,10 +42,5 @@
       "icon": "imgs/engines/github.png",
       "category": "项目"
     }
-  ],
-  "categories": [
-    "项目",
-    "链接",
-    "工具"
   ]
 }

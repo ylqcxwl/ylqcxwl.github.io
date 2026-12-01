@@ -1,5 +1,9 @@
 {
-  "_说明": "相册页图片卡片。name 名称，img 图片路径，desc 说明，url 可选点击地址，icon 为标题旁的小图标。 category 可选，用于在页面上按分类筛选。 categories 在文件头部指定分类筛选栏顺序，不按卡片出现顺序。",
+  "_说明": "相册页图片卡片。name 名称，img 图片路径，desc 说明，url 可选点击地址，icon 为标题旁的小图标。",
+  "categories": [
+    "图片"
+  ],
+  "_categories用法": "本页分类筛选栏顺序，写在文件头部，按数组顺序显示，不按卡片里 category 的出现顺序。留空 [] 则回退用 nav/items.json 的 categoryOrder；数组里写了但本页没有的分类不显示；本页有但没写进来的分类自动追加在末尾；分类数少于 2 个时筛选栏隐藏。",
   "sites": [
     {
       "name": "站点背景图",
@@ -17,8 +21,5 @@
       "icon": "favicon.ico",
       "category": "图片"
     }
-  ],
-  "categories": [
-    "图片"
   ]
 }
