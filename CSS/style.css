@@ -384,7 +384,9 @@ body:has(.qr-widget:focus-within) .panel {
 }
 
 .view-head,
-.hero {
+.hero,
+.search,
+.search-status {
   flex: none;
 }
 
