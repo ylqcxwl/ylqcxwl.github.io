@@ -173,13 +173,67 @@
     }
 
     const needle = term.toLocaleLowerCase("zh-CN");
-    const cards = Array.from(
+    const entries = Array.from(
       document.querySelectorAll(".link-list a, .tool-card, .app-card")
-    );
-    const hits = cards.filter((card) => {
-      const text = `${card.textContent} ${card.dataset.keywords || ""}`;
-      return text.toLocaleLowerCase("zh-CN").includes(needle);
+    ).map((card) => {
+      const view = card.closest(".view");
+      const viewName = view ? view.dataset.view : "home";
+      const label = navItems.find((item) => item.dataset.view === viewName)?.textContent.trim() || "首页";
+      const title = card.querySelector("strong")?.textContent.trim() || card.textContent.trim().slice(0, 24);
+      const descEl = card.querySelector("small") || (card.matches(".link-list a") ? card.querySelector("span") : null);
+      const desc = descEl?.textContent.trim() || "";
+      const href = card.getAttribute("href") || "";
+      const sourceIcon = card.querySelector(".tool-icon")
+        || card.querySelector(".engine-ico-img")
+        || card.querySelector(".link-icon img")
+        || card.querySelector(".app-icon img");
+      const iconSrc = href && /github\.com/i.test(href)
+        ? "imgs/engines/github.png"
+        : (sourceIcon?.getAttribute("src") || "favicon.ico");
+      return {
+        label, title, desc, iconSrc,
+        href: href || `#${viewName}`,
+        target: card.target || "",
+        rel: card.rel || "",
+        keywords: card.dataset.keywords || "",
+        internal: !href || href.startsWith("#"),
+      };
     });
+
+    // GitHub 仓库数据按需加载，加载完自动重跑一次站内搜索
+    if (!githubState.repos && !githubState.starred.length) {
+      if (!githubState.autoRequested) {
+        githubState.autoRequested = true;
+        status.textContent = "正在加载 GitHub 仓库…";
+        loadGitHub().then(() => {
+          if (engine.value === "site" && query.value.trim()) runSiteSearch();
+        });
+        return;
+      }
+    } else {
+      const seen = new Set();
+      [...(githubState.repos || []), ...(githubState.starred || [])].forEach((repo) => {
+        if (!repo || !repo.full_name || seen.has(repo.full_name)) return;
+        seen.add(repo.full_name);
+        entries.push({
+          label: "GitHub",
+          title: repo.name,
+          desc: [repo.description, `★ ${repo.stargazers_count || 0}`].filter(Boolean).join(" · "),
+          href: repo.html_url || `https://github.com/${repo.full_name}`,
+          iconSrc: "imgs/engines/github.png",
+          target: "_blank",
+          rel: "noopener noreferrer",
+          keywords: `${repo.name} ${repo.full_name} ${repo.language || ""} ${repo.description || ""} GitHub 仓库 星标`.trim(),
+          internal: false,
+        });
+      });
+    }
+
+    const hits = entries.filter((entry) =>
+      `${entry.title} ${entry.label} ${entry.desc} ${entry.keywords}`
+        .toLocaleLowerCase("zh-CN")
+        .includes(needle)
+    );
 
     if (!hits.length) {
       status.textContent = "本站没有匹配内容，可以试试百度、B站、GitHub 等搜索引擎。";
@@ -190,53 +244,27 @@
     results.hidden = false;
     tiles.hidden = true;
 
-    hits.forEach((card) => {
-      const view = card.closest(".view");
-      const viewName = view ? view.dataset.view : "home";
-      const label = navItems.find((item) => item.dataset.view === viewName)?.textContent.trim() || "首页";
-      const title = card.querySelector("strong")?.textContent.trim() || card.textContent.trim().slice(0, 24);
-      const descEl = card.querySelector("small") || (card.matches(".link-list a") ? card.querySelector("span") : null);
-      const desc = descEl?.textContent.trim() || "";
-      const href = card.getAttribute("href");
-
+    hits.forEach((entry) => {
       const item = document.createElement("a");
       item.className = "result-card";
-      if (href && href.startsWith("#")) {
-        item.href = href;
+      item.href = entry.href;
+      if (entry.internal) {
         item.addEventListener("click", (event) => {
           event.preventDefault();
-          goTo(href.slice(1));
+          goTo(entry.href.slice(1));
         });
-      } else if (href) {
-        item.href = href;
-        if (card.target) item.target = card.target;
-        if (card.rel) item.rel = card.rel;
       } else {
-        item.href = `#${viewName}`;
-        item.addEventListener("click", (event) => {
-          event.preventDefault();
-          goTo(viewName);
-        });
+        if (entry.target) item.target = entry.target;
+        if (entry.rel) item.rel = entry.rel;
       }
 
       const icon = document.createElement("span");
       icon.className = "result-icon";
-      const initial = title.charAt(0) || "结";
-      const sourceIcon = card.querySelector(".tool-icon")
-        || card.querySelector(".engine-ico-img")
-        || card.querySelector(".link-icon img")
-        || card.querySelector(".app-icon img");
-      let iconSrc = "";
-      if (href && /github\.com/i.test(href)) {
-        iconSrc = "imgs/engines/github.png";
-      } else {
-        iconSrc = sourceIcon?.getAttribute("src") || "";
-      }
-      if (!iconSrc) iconSrc = "favicon.ico";
-      if (iconSrc) {
+      const initial = entry.title.charAt(0) || "结";
+      if (entry.iconSrc) {
         const img = document.createElement("img");
         img.className = "result-icon-img";
-        img.src = iconSrc;
+        img.src = entry.iconSrc;
         img.alt = "";
         img.addEventListener("error", () => {
           icon.textContent = initial;
@@ -249,9 +277,9 @@
       const text = document.createElement("span");
       text.className = "result-text";
       const strong = document.createElement("strong");
-      strong.textContent = title;
+      strong.textContent = entry.title;
       const small = document.createElement("small");
-      small.textContent = [label, desc].filter(Boolean).join(" · ");
+      small.textContent = [entry.label, entry.desc].filter(Boolean).join(" · ");
       text.append(strong, small);
 
       item.append(icon, text);
@@ -350,6 +378,7 @@
     filter: "all",
     loading: false,
     starredLoading: false,
+    autoRequested: false,
   };
 
   async function ghFetch(path) {
