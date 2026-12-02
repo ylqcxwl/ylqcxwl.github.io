@@ -199,6 +199,15 @@ a {
   box-shadow: inset 3px 0 0 var(--accent);
 }
 
+/* 侧栏毛玻璃会让溢出的二维码预览发虚，悬停时临时关闭 */
+.sidebar:has(.qr-widget:hover),
+.sidebar:has(.qr-widget:focus-within),
+body:has(.qr-widget:hover) .panel,
+body:has(.qr-widget:focus-within) .panel {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
 .qr-widget {
   position: relative;
   margin-top: auto;
@@ -277,7 +286,9 @@ a {
 }
 
 .qr-item {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   width: 100%;
   padding: 8px 10px;
   border: 0;
@@ -288,6 +299,17 @@ a {
   text-align: left;
   cursor: pointer;
   white-space: nowrap;
+}
+
+.qr-item svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .qr-item:hover,
