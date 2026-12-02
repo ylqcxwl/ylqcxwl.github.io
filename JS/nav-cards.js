@@ -61,15 +61,6 @@ window.NAV_CARDS = {
       "category": "导航"
     },
     {
-      "name": "名片",
-      "url": "#contact",
-      "desc": "找到我",
-      "icon": "",
-      "badge": "名",
-      "navIcon": "contact",
-      "category": "导航"
-    },
-    {
       "name": "GitHub",
       "url": "#github",
       "desc": "仓库 · 星标 · Release",

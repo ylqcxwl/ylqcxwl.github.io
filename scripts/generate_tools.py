@@ -144,6 +144,7 @@ def qr_codes():
                 "name": Path(name).stem,
                 "img": f"nav/qrcode/{name}",
                 "url": clean(override.get("url", "")) or f"nav/qrcode/{name}",
+                "icon": str(override.get("icon", "")).strip(),
             }
         )
     return result
@@ -176,6 +177,11 @@ def main():
         if view not in cards:
             cards[view] = page_config(view)
 
+    all_nav_urls = {
+        f"#{item['view']}"
+        for item in nav_items
+        if isinstance(item, dict) and item.get("view") and item["view"] != "home"
+    }
     home_cards = []
     nav_urls = set()
     for item in enabled_items:
@@ -196,7 +202,7 @@ def main():
         )
         nav_urls.add(f"#{view}")
     for item in cards.get("home", []):
-        if item.get("url") in nav_urls:
+        if item.get("url") in all_nav_urls:
             continue
         home_cards.append(item)
     cards["home"] = home_cards

@@ -617,6 +617,34 @@
     });
   }
 
+  function makeQrIcon(value) {
+    const defaultIcon = '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 19h2M14 21h2M21 14h-1"/>';
+    if (!value) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24");
+      svg.setAttribute("aria-hidden", "true");
+      svg.innerHTML = defaultIcon;
+      return svg;
+    }
+    if (value.startsWith("<svg")) {
+      const wrap = document.createElement("span");
+      wrap.className = "qr-item-icon";
+      wrap.innerHTML = value;
+      return wrap;
+    }
+    if (value.startsWith("<")) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24");
+      svg.setAttribute("aria-hidden", "true");
+      svg.innerHTML = value;
+      return svg;
+    }
+    const img = document.createElement("img");
+    img.src = value;
+    img.alt = "";
+    return img;
+  }
+
   function setupQrWidget() {
     const widget = document.getElementById("qr-widget");
     const list = document.getElementById("qr-list");
@@ -651,10 +679,7 @@
       button.type = "button";
       button.className = "qr-item" + (index === 0 ? " is-preview" : "");
       button.setAttribute("role", "menuitem");
-      const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-      icon.setAttribute("viewBox", "0 0 24 24");
-      icon.setAttribute("aria-hidden", "true");
-      icon.innerHTML = '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 19h2M14 21h2M21 14h-1"/>';
+      const icon = makeQrIcon(code.icon);
       const label = document.createElement("span");
       label.textContent = code.name;
       button.append(icon, label);

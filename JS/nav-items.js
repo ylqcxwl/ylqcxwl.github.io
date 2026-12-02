@@ -26,7 +26,8 @@ window.NAV_ITEMS = [
     "view": "contact",
     "label": "名片",
     "svg": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"8.5\" cy=\"11\" r=\"2\"/><path d=\"M5 17c.8-1.8 2-2.7 3.5-2.7S11.2 15.2 12 17M14.5 10h4M14.5 13.5h4\"/>",
-    "desc": "找到我"
+    "desc": "找到我",
+    "enabled": false
   },
   {
     "view": "github",

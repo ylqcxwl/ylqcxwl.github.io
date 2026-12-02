@@ -6,14 +6,17 @@
   ],
   "_order用法": "按数组顺序显示二维码，写在文件头部，可自主排序。没写进来的图片按文件名排序追加在末尾。",
   "_url用法": "sites 里按 file 匹配图片，url 是单击列表项后跳转的地址；不写则默认打开该图片本身。",
+  "_icon用法": "sites 里可加 icon 自定义列表图标：留空用默认二维码图标；写 SVG 内部内容（如 <path .../>）用线框图标；写完整 <svg>...</svg> 用自带样式的图标；写图片路径（如 imgs/engines/github.png）用图片。",
   "sites": [
     {
       "file": "home.png",
-      "url": "https://ylqcxwl.github.io/"
+      "url": "https://ylqcxwl.github.io/",
+      "icon": "<path d=\"M3 10.5 12 3l9 7.5\"/><path d=\"M5 9.5V21h14V9.5\"/><path d=\"M9.5 21v-6h5v6\"/>"
     },
     {
       "file": "github.png",
-      "url": "https://github.com/ylqcxwl"
+      "url": "https://github.com/ylqcxwl",
+      "icon": "imgs/engines/github.png"
     }
   ]
 }
