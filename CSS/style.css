@@ -218,25 +218,23 @@ body:has(.qr-widget:focus-within) .panel {
   display: grid;
   place-items: center;
   width: 100%;
-  min-height: 64px;
-  padding: 10px;
-  border: 1px dashed rgba(37, 107, 87, 0.28);
+  height: 44px;
+  border: 0;
   border-radius: 12px;
-  background: transparent;
+  background: var(--accent-soft);
   color: var(--accent);
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .qr-btn:hover,
 .qr-widget:focus-within .qr-btn {
-  background: var(--accent-soft);
-  border-color: rgba(37, 107, 87, 0.45);
+  background: rgba(37, 107, 87, 0.18);
 }
 
 .qr-btn svg {
-  width: 30px;
-  height: 30px;
+  width: 22px;
+  height: 22px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.6;
