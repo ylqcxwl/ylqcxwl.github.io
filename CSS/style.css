@@ -1,14 +1,46 @@
 :root {
+  color-scheme: light;
   --ink: #1d2421;
   --muted: #5d6863;
   --accent: #256b57;
   --accent-soft: #e8f3ee;
+  --on-accent: #fff;
   --panel: rgba(255, 255, 255, 0.78);
   --panel-solid: #fbfcfa;
   --line: rgba(37, 107, 87, 0.14);
+  --border-panel: rgba(255, 255, 255, 0.7);
+  --surface: rgba(255, 255, 255, 0.62);
+  --surface-strong: rgba(255, 255, 255, 0.74);
+  --surface-solid: #fff;
+  --icon-bg: #fff;
   --shadow: 0 12px 40px rgba(24, 52, 42, 0.12);
   --radius: 18px;
   --panel-pad: clamp(22px, 4vw, 52px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #e8efe9;
+    --muted: #a4b5ac;
+    --accent: #7fd4b0;
+    --accent-soft: rgba(127, 212, 176, 0.14);
+    --on-accent: #0b1712;
+    --panel: rgba(18, 29, 24, 0.82);
+    --panel-solid: #16231d;
+    --line: rgba(180, 220, 200, 0.18);
+    --border-panel: rgba(255, 255, 255, 0.12);
+    --surface: rgba(255, 255, 255, 0.06);
+    --surface-strong: rgba(255, 255, 255, 0.1);
+    --surface-solid: #22312a;
+    --icon-bg: #f5f6f1;
+    --shadow: 0 12px 40px rgba(0, 0, 0, 0.38);
+  }
+
+  body {
+    background-color: #0d1512 !important;
+    background-blend-mode: multiply;
+  }
 }
 
 *,
@@ -104,7 +136,7 @@ a {
 
 .sidebar,
 .panel {
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--border-panel);
   border-radius: var(--radius);
   background: var(--panel);
   box-shadow: var(--shadow);
@@ -188,7 +220,7 @@ a {
 }
 
 .nav-item:hover {
-  background: rgba(255, 255, 255, 0.6);
+  background: var(--surface);
   color: var(--ink);
   transform: translateX(2px);
 }
@@ -462,7 +494,7 @@ h2 {
   padding: 12px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.6);
+  background: var(--surface);
 }
 
 .search select,
@@ -472,7 +504,7 @@ h2 {
   padding: 8px 12px;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #fff;
+  background: var(--surface-solid);
 }
 
 .search select {
@@ -487,7 +519,7 @@ h2 {
 .search button {
   border-color: var(--accent);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-weight: 600;
 }
 
@@ -517,7 +549,7 @@ h2 {
   padding: 18px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.62);
+  background: var(--surface);
   text-decoration: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
@@ -525,7 +557,7 @@ h2 {
 .tile:hover,
 .tile:focus-visible {
   transform: translateY(-3px);
-  background: #fff;
+  background: var(--surface-solid);
   box-shadow: 0 10px 24px rgba(24, 52, 42, 0.1);
 }
 
@@ -639,14 +671,14 @@ h2 {
   padding: 16px 18px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.62);
+  background: var(--surface);
   text-decoration: none;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .link-list a:hover {
   transform: translateY(-2px);
-  background: #fff;
+  background: var(--surface-solid);
 }
 
 .link-list strong {
@@ -740,14 +772,14 @@ h2 {
   padding: 18px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.62);
+  background: var(--surface);
   text-decoration: none;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .app-card:hover {
   transform: translateY(-2px);
-  background: #fff;
+  background: var(--surface-solid);
 }
 
 .app-icon {
@@ -805,7 +837,7 @@ h2 {
   padding: 5px 11px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--surface-strong);
   color: var(--muted);
   font-size: 12px;
   cursor: pointer;
@@ -814,7 +846,7 @@ h2 {
 .card-filter.is-active {
   border-color: var(--accent);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 .github-toolbar {
@@ -836,7 +868,7 @@ h2 {
   padding: 6px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--surface-strong);
   color: var(--muted);
   font-size: 13px;
   cursor: pointer;
@@ -845,7 +877,7 @@ h2 {
 .github-filter.is-active {
   border-color: var(--accent);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 .github-status {
@@ -865,7 +897,7 @@ h2 {
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.62);
+  background: var(--surface);
 }
 
 .github-card-head {
@@ -951,14 +983,14 @@ h2 {
   padding: 16px 18px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.62);
+  background: var(--surface);
   text-decoration: none;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .tool-card:hover {
   transform: translateY(-2px);
-  background: #fff;
+  background: var(--surface-solid);
 }
 
 .tool-card > span:nth-child(2) {
@@ -1034,7 +1066,7 @@ h2 {
   padding: 6px 6px 6px 10px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.78);
+  background: var(--surface-strong);
   box-shadow: 0 2px 10px rgba(24, 52, 42, 0.06);
 }
 
@@ -1052,7 +1084,7 @@ h2 {
   height: 30px;
   border-radius: 50%;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 12px;
   font-weight: 700;
 }
@@ -1134,7 +1166,7 @@ h2 {
   width: 32px;
   height: 32px;
   border-radius: 10px;
-  background: #fff;
+  background: var(--icon-bg);
   color: var(--chip, var(--accent));
   font-size: 13px;
   font-weight: 700;
@@ -1152,7 +1184,7 @@ h2 {
   height: 100%;
   padding: 4px;
   border-radius: 50%;
-  background: #fff;
+  background: var(--icon-bg);
   object-fit: contain;
 }
 
@@ -1175,14 +1207,14 @@ h2 {
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--surface-strong);
   text-decoration: none;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .result-card:hover {
   transform: translateY(-2px);
-  background: #fff;
+  background: var(--surface-solid);
 }
 
 .result-icon {
@@ -1202,7 +1234,7 @@ h2 {
   height: 100%;
   padding: 5px;
   border-radius: 9px;
-  background: #fff;
+  background: var(--icon-bg);
   object-fit: contain;
 }
 
