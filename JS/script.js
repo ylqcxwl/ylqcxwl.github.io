@@ -375,6 +375,7 @@
     repos: null,
     starred: [],
     starredReleases: {},
+    starredReleaseAttempts: {},
     filter: "all",
     loading: false,
     starredLoading: false,
@@ -522,6 +523,7 @@
         githubState.repos = cached.repos;
         githubState.starred = cached.starred || [];
         githubState.starredReleases = cached.starredReleases || {};
+        githubState.starredReleaseAttempts = cached.starredReleaseAttempts || {};
       } else {
         const [reposRes, starredRes] = await Promise.allSettled([
           ghFetch(`/users/${GH_USER}/repos?per_page=100&sort=updated&type=owner`),
@@ -534,6 +536,7 @@
         const starred = starredRes.status === "fulfilled" ? starredRes.value : cached?.starred || [];
         githubState.starred = starred;
         githubState.starredReleases = cached?.starredReleases || {};
+        githubState.starredReleaseAttempts = cached?.starredReleaseAttempts || {};
 
         const releases = {};
         await Promise.all(
@@ -554,6 +557,7 @@
               repos: githubState.repos,
               starred: githubState.starred,
               starredReleases: githubState.starredReleases,
+              starredReleaseAttempts: githubState.starredReleaseAttempts,
             })
           );
         } catch (_) {
@@ -566,6 +570,7 @@
         githubState.repos = cached.repos;
         githubState.starred = cached.starred || [];
         githubState.starredReleases = cached.starredReleases || {};
+        githubState.starredReleaseAttempts = cached.starredReleaseAttempts || {};
         renderGitHub();
         status.textContent = "接口暂时不可用，显示缓存数据";
       } else {
@@ -577,9 +582,15 @@
     }
   }
 
-  async function loadStarredReleases() {
+  async function loadStarredReleases(force = false) {
     if (githubState.starredLoading || !githubState.starred.length) return;
-    const missing = githubState.starred.filter((repo) => !(repo.full_name in githubState.starredReleases));
+    const retryAfter = 5 * 60 * 1000;
+    const missing = githubState.starred.filter((repo) => {
+      if (githubState.starredReleases[repo.full_name]) return false;
+      if (force) return true;
+      const attemptedAt = githubState.starredReleaseAttempts[repo.full_name] || 0;
+      return Date.now() - attemptedAt > retryAfter;
+    });
     if (!missing.length) return;
 
     githubState.starredLoading = true;
@@ -588,7 +599,9 @@
     for (let index = 0; index < missing.length; index += 10) {
       await Promise.all(
         missing.slice(index, index + 10).map(async (repo) => {
-          githubState.starredReleases[repo.full_name] = await ghLatestRelease(repo.full_name);
+          const fullName = repo.full_name;
+          githubState.starredReleases[fullName] = await ghLatestRelease(fullName);
+          githubState.starredReleaseAttempts[fullName] = Date.now();
         })
       );
     }
@@ -600,6 +613,7 @@
           repos: githubState.repos,
           starred: githubState.starred,
           starredReleases: githubState.starredReleases,
+          starredReleaseAttempts: githubState.starredReleaseAttempts,
         })
       );
     } catch (_) {
@@ -780,7 +794,7 @@
           item.classList.toggle("is-active", item === button);
         });
         renderGitHub();
-        if (githubState.filter === "my-stars") loadStarredReleases();
+        if (githubState.filter === "my-stars") loadStarredReleases(true);
       });
     });
   }
