@@ -8,6 +8,7 @@
   const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   const darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
   const pointer = { x: -9999, y: -9999, active: false };
+  const trailLength = 26;
 
   let width = 0;
   let height = 0;
@@ -16,11 +17,6 @@
   let frame = 0;
   let lastTime = 0;
 
-  const palette = () =>
-    darkQuery.matches
-      ? { dot: "255, 255, 255", line: "255, 255, 255", dotAlpha: 0.85, lineAlpha: 0.18 }
-      : { dot: "255, 255, 255", line: "255, 255, 255", dotAlpha: 0.9, lineAlpha: 0.2 };
-
   function makeParticle() {
     return {
       x: Math.random() * width,
@@ -28,6 +24,8 @@
       vx: (Math.random() - 0.5) * 0.3,
       vy: (Math.random() - 0.5) * 0.3,
       r: Math.random() * 1.8 + 1,
+      hue: Math.floor(Math.random() * 360),
+      trail: [],
     };
   }
 
@@ -44,19 +42,28 @@
     const target = Math.min(180, Math.max(60, Math.round((width * height) / 5500)));
     if (particles.length > target) particles.length = target;
     while (particles.length < target) particles.push(makeParticle());
-    draw();
+    particles.forEach((p) => { p.trail = []; });
+    draw(darkQuery.matches);
   }
 
-  function update(delta) {
+  function update(delta, dark) {
     const scale = Math.min(delta / 16.67, 2);
-    particles.forEach((p) => {
-      p.x += p.vx * scale;
-      p.y += p.vy * scale;
+    const speed = dark ? 8 : 1;
 
-      if (p.x < 0) { p.x = 0; p.vx *= -1; }
-      if (p.x > width) { p.x = width; p.vx *= -1; }
-      if (p.y < 0) { p.y = 0; p.vy *= -1; }
-      if (p.y > height) { p.y = height; p.vy *= -1; }
+    particles.forEach((p) => {
+      p.x += p.vx * speed * scale;
+      p.y += p.vy * speed * scale;
+
+      if (p.x < 0 || p.x > width) {
+        p.x = Math.min(width, Math.max(0, p.x));
+        p.vx *= -1;
+        p.trail = [];
+      }
+      if (p.y < 0 || p.y > height) {
+        p.y = Math.min(height, Math.max(0, p.y));
+        p.vy *= -1;
+        p.trail = [];
+      }
 
       if (pointer.active) {
         const dx = p.x - pointer.x;
@@ -68,12 +75,33 @@
           p.y += (dy / distance) * push;
         }
       }
+
+      if (dark) {
+        p.trail.push({ x: p.x, y: p.y });
+        if (p.trail.length > trailLength) p.trail.shift();
+      }
     });
   }
 
-  function draw() {
-    ctx.clearRect(0, 0, width, height);
-    const colors = palette();
+  function drawTrails() {
+    ctx.lineWidth = 1;
+    particles.forEach((p) => {
+      for (let i = 1; i < p.trail.length; i += 1) {
+        const alpha = 0.04 + 0.46 * (i / p.trail.length);
+        ctx.strokeStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
+        ctx.beginPath();
+        ctx.moveTo(p.trail[i - 1].x, p.trail[i - 1].y);
+        ctx.lineTo(p.trail[i].x, p.trail[i].y);
+        ctx.stroke();
+      }
+      ctx.fillStyle = "rgba(255, 255, 255, 0.9)";
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  }
+
+  function drawLines() {
     const maxDistanceSq = 150 * 150;
     ctx.lineWidth = 0.6;
 
@@ -84,8 +112,8 @@
         const distanceSq = dx * dx + dy * dy;
         if (distanceSq >= maxDistanceSq) continue;
 
-        const alpha = colors.lineAlpha * (1 - distanceSq / maxDistanceSq);
-        ctx.strokeStyle = `rgba(${colors.line}, ${alpha.toFixed(3)})`;
+        const alpha = 0.16 * (1 - distanceSq / maxDistanceSq);
+        ctx.strokeStyle = `rgba(90, 100, 110, ${alpha.toFixed(3)})`;
         ctx.beginPath();
         ctx.moveTo(particles[i].x, particles[i].y);
         ctx.lineTo(particles[j].x, particles[j].y);
@@ -93,19 +121,26 @@
       }
     }
 
-    ctx.fillStyle = `rgba(${colors.dot}, ${colors.dotAlpha})`;
     particles.forEach((p) => {
+      ctx.fillStyle = `hsla(${p.hue}, 70%, 45%, 0.75)`;
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
       ctx.fill();
     });
   }
 
+  function draw(dark) {
+    ctx.clearRect(0, 0, width, height);
+    if (dark) drawTrails();
+    else drawLines();
+  }
+
   function loop(time) {
     const delta = lastTime ? time - lastTime : 16.67;
     lastTime = time;
-    update(delta);
-    draw();
+    const dark = darkQuery.matches;
+    update(delta, dark);
+    draw(dark);
     frame = window.requestAnimationFrame(loop);
   }
 
@@ -113,7 +148,7 @@
     window.cancelAnimationFrame(frame);
     lastTime = 0;
     if (motionQuery.matches || document.hidden) {
-      draw();
+      draw(darkQuery.matches);
       return;
     }
     frame = window.requestAnimationFrame(loop);
@@ -133,7 +168,10 @@
   window.addEventListener("blur", () => { pointer.active = false; });
   document.addEventListener("visibilitychange", start);
   listen(motionQuery, start);
-  listen(darkQuery, () => { if (motionQuery.matches) draw(); });
+  listen(darkQuery, () => {
+    particles.forEach((p) => { p.trail = []; });
+    if (motionQuery.matches) draw(darkQuery.matches);
+  });
 
   resize();
   start();
