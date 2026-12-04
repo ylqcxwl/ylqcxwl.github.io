@@ -6,7 +6,7 @@
   --accent: #256b57;
   --accent-soft: #e8f3ee;
   --on-accent: #fff;
-  --panel: rgba(255, 255, 255, 0.5);
+  --panel: rgba(255, 255, 255, 0.34);
   --panel-solid: #fbfcfa;
   --line: rgba(37, 107, 87, 0.14);
   --border-panel: rgba(255, 255, 255, 0.7);
@@ -28,7 +28,7 @@
     --accent: #7fd4b0;
     --accent-soft: rgba(127, 212, 176, 0.14);
     --on-accent: #0b1712;
-    --panel: rgba(18, 29, 24, 0.58);
+    --panel: rgba(18, 29, 24, 0.42);
     --panel-solid: #16231d;
     --line: rgba(180, 220, 200, 0.18);
     --border-panel: rgba(255, 255, 255, 0.12);
