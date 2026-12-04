@@ -10,6 +10,8 @@ on:
       - "scripts/generate_github_data.py"
       - "scripts/build_nav.py"
       - ".github/workflows/update-tools.yml"
+  schedule:
+    - cron: "0 18 * * *"
   workflow_dispatch:
 
 permissions:
