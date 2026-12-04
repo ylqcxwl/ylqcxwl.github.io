@@ -41,7 +41,7 @@
     canvas.style.height = `${height}px`;
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
 
-    const target = Math.min(110, Math.max(32, Math.round((width * height) / 11000)));
+    const target = Math.min(180, Math.max(60, Math.round((width * height) / 5500)));
     if (particles.length > target) particles.length = target;
     while (particles.length < target) particles.push(makeParticle());
     draw();
