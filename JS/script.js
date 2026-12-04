@@ -406,6 +406,87 @@
     }
   }
 
+  const assetPopover = document.createElement("div");
+  assetPopover.className = "github-asset-popover";
+  assetPopover.setAttribute("role", "menu");
+  assetPopover.setAttribute("aria-label", "Release 下载文件");
+  document.body.appendChild(assetPopover);
+  let assetPopoverTimer = 0;
+  let assetPopoverOwner = null;
+
+  function hideAssetPopover() {
+    window.clearTimeout(assetPopoverTimer);
+    if (assetPopoverOwner) assetPopoverOwner.setAttribute("aria-expanded", "false");
+    assetPopover.classList.remove("is-open");
+    assetPopoverOwner = null;
+  }
+
+  function scheduleHideAssetPopover() {
+    window.clearTimeout(assetPopoverTimer);
+    assetPopoverTimer = window.setTimeout(hideAssetPopover, 180);
+  }
+
+  function showAssetPopover(trigger, assets) {
+    window.clearTimeout(assetPopoverTimer);
+    assetPopover.textContent = "";
+    assets.forEach((asset) => {
+      const link = document.createElement("a");
+      link.href = asset.browser_download_url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.setAttribute("role", "menuitem");
+      const name = document.createElement("span");
+      name.textContent = asset.name || "下载文件";
+      const size = document.createElement("small");
+      size.textContent = asset.size ? `${(asset.size / 1024 / 1024).toFixed(1)} MB` : "";
+      link.append(name, size);
+      assetPopover.appendChild(link);
+    });
+    if (assetPopoverOwner && assetPopoverOwner !== trigger) {
+      assetPopoverOwner.setAttribute("aria-expanded", "false");
+    }
+    assetPopoverOwner = trigger;
+    trigger.setAttribute("aria-expanded", "true");
+    assetPopover.classList.add("is-open");
+
+    const rect = trigger.getBoundingClientRect();
+    const width = assetPopover.offsetWidth;
+    const height = assetPopover.offsetHeight;
+    const left = Math.max(12, Math.min(rect.left, window.innerWidth - width - 12));
+    let top = rect.bottom + 6;
+    if (top + height > window.innerHeight - 12) top = rect.top - height - 6;
+    if (top < 12) top = 12;
+    assetPopover.style.left = `${left}px`;
+    assetPopover.style.top = `${top}px`;
+  }
+
+  function bindAssetPopover(trigger, assets) {
+    trigger.addEventListener("mouseenter", () => showAssetPopover(trigger, assets));
+    trigger.addEventListener("focus", () => showAssetPopover(trigger, assets));
+    trigger.addEventListener("mouseleave", scheduleHideAssetPopover);
+    trigger.addEventListener("blur", scheduleHideAssetPopover);
+    trigger.addEventListener("click", (event) => {
+      event.preventDefault();
+      if (assetPopoverOwner === trigger && assetPopover.classList.contains("is-open")) hideAssetPopover();
+      else showAssetPopover(trigger, assets);
+    });
+  }
+
+  assetPopover.addEventListener("mouseenter", () => window.clearTimeout(assetPopoverTimer));
+  assetPopover.addEventListener("focusin", () => window.clearTimeout(assetPopoverTimer));
+  assetPopover.addEventListener("mouseleave", hideAssetPopover);
+  assetPopover.addEventListener("focusout", scheduleHideAssetPopover);
+  document.addEventListener("scroll", (event) => {
+    if (assetPopover.contains(event.target)) return;
+    hideAssetPopover();
+  }, true);
+  window.addEventListener("resize", hideAssetPopover);
+  document.addEventListener("click", (event) => {
+    if (!assetPopoverOwner) return;
+    if (assetPopover.contains(event.target) || assetPopoverOwner.contains(event.target)) return;
+    hideAssetPopover();
+  });
+
   function releaseDownload(release) {
     const assets = release?.assets || [];
     const preferred = assets.find((asset) => /\.(zip|exe|apk|msi|dmg|tar\.gz)$/i.test(asset.name)) || assets[0];
@@ -499,27 +580,14 @@
           link.textContent = "下载";
           release.appendChild(link);
         } else if (downloads.length > 1) {
-          const details = document.createElement("details");
-          details.className = "github-assets";
-          const summary = document.createElement("summary");
-          summary.textContent = `下载（${downloads.length} 个文件）`;
-          details.appendChild(summary);
-          const list = document.createElement("div");
-          list.className = "github-asset-list";
-          downloads.forEach((asset) => {
-            const link = document.createElement("a");
-            link.href = asset.browser_download_url;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-            const name = document.createElement("span");
-            name.textContent = asset.name || "下载文件";
-            const size = document.createElement("small");
-            size.textContent = asset.size ? `${(asset.size / 1024 / 1024).toFixed(1)} MB` : "";
-            link.append(name, size);
-            list.appendChild(link);
-          });
-          details.appendChild(list);
-          release.appendChild(details);
+          const trigger = document.createElement("button");
+          trigger.type = "button";
+          trigger.className = "github-assets-trigger";
+          trigger.textContent = `下载（${downloads.length} 个文件）`;
+          trigger.setAttribute("aria-haspopup", "menu");
+          trigger.setAttribute("aria-expanded", "false");
+          bindAssetPopover(trigger, downloads);
+          release.appendChild(trigger);
         }
       } else {
         const none = document.createElement("span");
