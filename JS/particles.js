@@ -18,8 +18,8 @@
 
   const palette = () =>
     darkQuery.matches
-      ? { dot: "127, 212, 176", line: "127, 212, 176", dotAlpha: 0.7, lineAlpha: 0.18 }
-      : { dot: "37, 107, 87", line: "37, 107, 87", dotAlpha: 0.6, lineAlpha: 0.16 };
+      ? { dot: "255, 255, 255", line: "255, 255, 255", dotAlpha: 0.85, lineAlpha: 0.18 }
+      : { dot: "255, 255, 255", line: "255, 255, 255", dotAlpha: 0.9, lineAlpha: 0.2 };
 
   function makeParticle() {
     return {
