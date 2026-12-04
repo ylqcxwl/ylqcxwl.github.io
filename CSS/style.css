@@ -1,11 +1,12 @@
 :root {
   color-scheme: light;
+  --bg: #e9f1eb;
   --ink: #1d2421;
   --muted: #5d6863;
   --accent: #256b57;
   --accent-soft: #e8f3ee;
   --on-accent: #fff;
-  --panel: rgba(255, 255, 255, 0.78);
+  --panel: rgba(255, 255, 255, 0.68);
   --panel-solid: #fbfcfa;
   --line: rgba(37, 107, 87, 0.14);
   --border-panel: rgba(255, 255, 255, 0.7);
@@ -21,12 +22,13 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
+    --bg: #0d1512;
     --ink: #e8efe9;
     --muted: #a4b5ac;
     --accent: #7fd4b0;
     --accent-soft: rgba(127, 212, 176, 0.14);
     --on-accent: #0b1712;
-    --panel: rgba(18, 29, 24, 0.82);
+    --panel: rgba(18, 29, 24, 0.72);
     --panel-solid: #16231d;
     --line: rgba(180, 220, 200, 0.18);
     --border-panel: rgba(255, 255, 255, 0.12);
@@ -35,11 +37,6 @@
     --surface-solid: #22312a;
     --icon-bg: #f5f6f1;
     --shadow: 0 12px 40px rgba(0, 0, 0, 0.38);
-  }
-
-  body {
-    background-color: #0d1512 !important;
-    background-blend-mode: multiply;
   }
 }
 
@@ -60,21 +57,17 @@ body {
   color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   line-height: 1.65;
-  background-color: #dfe7e2;
-  background-image: url("../5.jpg");
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-color: var(--bg);
 }
 
-@supports (background-image: image-set(url("../bg.webp") type("image/webp"))) {
-  body {
-    background-image: image-set(
-      url("../bg.webp") type("image/webp"),
-      url("../5.jpg") type("image/jpeg")
-    );
-  }
+#particle-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 button,
@@ -126,6 +119,8 @@ a {
 }
 
 .app {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 165px minmax(0, 1fr);
   gap: 14px;
@@ -140,8 +135,8 @@ a {
   border-radius: var(--radius);
   background: var(--panel);
   box-shadow: var(--shadow);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
 }
 
 .sidebar {
