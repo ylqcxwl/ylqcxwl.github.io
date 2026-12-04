@@ -39,7 +39,10 @@
     canvas.style.height = `${height}px`;
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
 
-    const target = Math.min(180, Math.max(60, Math.round((width * height) / 5500)));
+    const base = Math.round((width * height) / 5500);
+    const target = darkQuery.matches
+      ? Math.min(90, Math.max(30, Math.round(base / 2)))
+      : Math.min(180, Math.max(60, base));
     if (particles.length > target) particles.length = target;
     while (particles.length < target) particles.push(makeParticle());
     particles.forEach((p) => { p.trail = []; });
@@ -168,10 +171,7 @@
   window.addEventListener("blur", () => { pointer.active = false; });
   document.addEventListener("visibilitychange", start);
   listen(motionQuery, start);
-  listen(darkQuery, () => {
-    particles.forEach((p) => { p.trail = []; });
-    if (motionQuery.matches) draw(darkQuery.matches);
-  });
+  listen(darkQuery, resize);
 
   resize();
   start();

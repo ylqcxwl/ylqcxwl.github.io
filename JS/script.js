@@ -370,7 +370,7 @@
   }
 
   const GH_USER = "ylqcxwl";
-  const GH_CACHE_KEY = "ylqcxwl-github-cache";
+  const GH_CACHE_KEY = "ylqcxwl-github-cache-v2";
   const githubState = {
     repos: null,
     starred: [],
@@ -387,6 +387,22 @@
     });
     if (!response.ok) throw new Error(`GitHub API ${response.status}`);
     return response.json();
+  }
+
+  async function ghLatestRelease(fullName) {
+    try {
+      const releases = await ghFetch(`/repos/${fullName}/releases?per_page=10`);
+      if (Array.isArray(releases)) {
+        return releases.find((release) => !release.draft) || null;
+      }
+    } catch (_) {
+      /* 继续尝试 latest 接口 */
+    }
+    try {
+      return await ghFetch(`/repos/${fullName}/releases/latest`);
+    } catch (_) {
+      return null;
+    }
   }
 
   function releaseDownload(release) {
@@ -523,7 +539,7 @@
         await Promise.all(
           repos.map(async (repo) => {
             try {
-              releases[repo.name] = await ghFetch(`/repos/${GH_USER}/${repo.name}/releases/latest`);
+              releases[repo.name] = await ghLatestRelease(`${GH_USER}/${repo.name}`);
             } catch (_) {
               releases[repo.name] = null;
             }
@@ -569,17 +585,13 @@
     githubState.starredLoading = true;
     const status = document.getElementById("github-status");
     if (status) status.textContent = "正在加载星标仓库的 Release…";
-    await Promise.all(
-      missing.slice(0, 20).map(async (repo) => {
-        try {
-          githubState.starredReleases[repo.full_name] = await ghFetch(
-            `/repos/${repo.full_name}/releases/latest`
-          );
-        } catch (_) {
-          githubState.starredReleases[repo.full_name] = null;
-        }
-      })
-    );
+    for (let index = 0; index < missing.length; index += 10) {
+      await Promise.all(
+        missing.slice(index, index + 10).map(async (repo) => {
+          githubState.starredReleases[repo.full_name] = await ghLatestRelease(repo.full_name);
+        })
+      );
+    }
     try {
       localStorage.setItem(
         GH_CACHE_KEY,

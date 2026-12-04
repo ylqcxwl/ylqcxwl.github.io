@@ -31,7 +31,7 @@
 - `gallery` 另支持 `img` 字段作为图片路径。
 - `icon` 写 `icons/xxx.png` 会按当前导航文件夹解析；写 `imgs/xxx.png` 等根目录路径则原样使用。
 - `tools` 页面还会自动扫描 `nav/tools/*.html`，把本地工具页收进卡片。
-- `github` 页不需要手动加卡片，仓库、星标和 Release 由 GitHub 公开接口自动获取。
+- `github` 页不需要手动加卡片，仓库、星标和 Release 由 GitHub 公开接口自动获取。Release 读取最新非草稿版本（含预发布），星标仓库的 Release 会全部加载，不再只取前 20 个。
 - `category` 可选：同一页面出现两个以上分类时，会自动在卡片上方生成分类筛选按钮。
 
 ## 排序规则
