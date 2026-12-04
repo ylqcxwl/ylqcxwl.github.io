@@ -477,14 +477,49 @@
         const tag = document.createElement("span");
         tag.textContent = repo.latest.tag_name || "Release";
         release.appendChild(tag);
-        const url = releaseDownload(repo.latest);
-        if (url) {
+
+        const pageLink = document.createElement("a");
+        pageLink.className = "github-release-page";
+        pageLink.href = repo.latest.html_url || releaseDownload(repo.latest) || repo.html_url;
+        pageLink.target = "_blank";
+        pageLink.rel = "noopener noreferrer";
+        pageLink.textContent = "Release 页面";
+        release.appendChild(pageLink);
+
+        const assets = Array.isArray(repo.latest.assets) ? repo.latest.assets : [];
+        const preferred = assets.filter((asset) =>
+          /\.(apk|exe|msi|dmg|zip|7z|rar|tar\.gz|tgz|AppImage|deb|rpm|jar)$/i.test(asset.name || "")
+        );
+        const downloads = (preferred.length ? preferred : assets).filter((asset) => asset.browser_download_url);
+        if (downloads.length === 1) {
           const link = document.createElement("a");
-          link.href = url;
+          link.href = downloads[0].browser_download_url;
           link.target = "_blank";
           link.rel = "noopener noreferrer";
           link.textContent = "下载";
           release.appendChild(link);
+        } else if (downloads.length > 1) {
+          const details = document.createElement("details");
+          details.className = "github-assets";
+          const summary = document.createElement("summary");
+          summary.textContent = `下载（${downloads.length} 个文件）`;
+          details.appendChild(summary);
+          const list = document.createElement("div");
+          list.className = "github-asset-list";
+          downloads.forEach((asset) => {
+            const link = document.createElement("a");
+            link.href = asset.browser_download_url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            const name = document.createElement("span");
+            name.textContent = asset.name || "下载文件";
+            const size = document.createElement("small");
+            size.textContent = asset.size ? `${(asset.size / 1024 / 1024).toFixed(1)} MB` : "";
+            link.append(name, size);
+            list.appendChild(link);
+          });
+          details.appendChild(list);
+          release.appendChild(details);
         }
       } else {
         const none = document.createElement("span");
@@ -506,6 +541,20 @@
     if (!status) return;
     if (githubState.repos && !force) {
       renderGitHub();
+      return;
+    }
+
+    const staticData = window.GITHUB_DATA;
+    if (staticData && Array.isArray(staticData.repos)) {
+      githubState.repos = staticData.repos;
+      githubState.starred = staticData.starred || [];
+      githubState.starredReleases = staticData.starredReleases || {};
+      githubState.starredReleaseAttempts = {};
+      renderGitHub();
+      const generated = staticData.generatedAt
+        ? new Date(staticData.generatedAt).toLocaleString("zh-CN", { hour12: false })
+        : "";
+      if (generated) status.textContent += ` · 数据更新于 ${generated}`;
       return;
     }
 
@@ -583,6 +632,7 @@
   }
 
   async function loadStarredReleases(force = false) {
+    if (window.GITHUB_DATA && Array.isArray(window.GITHUB_DATA.repos)) return;
     if (githubState.starredLoading || !githubState.starred.length) return;
     const retryAfter = 5 * 60 * 1000;
     const missing = githubState.starred.filter((repo) => {

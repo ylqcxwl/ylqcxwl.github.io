@@ -7,6 +7,7 @@ on:
       - "nav/**"
       - "index.html"
       - "scripts/generate_tools.py"
+      - "scripts/generate_github_data.py"
       - "scripts/build_nav.py"
       - ".github/workflows/update-tools.yml"
   workflow_dispatch:
@@ -29,6 +30,11 @@ jobs:
       - name: 生成工具清单
         run: python3 scripts/generate_tools.py
 
+      - name: 生成 GitHub 数据
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_github_data.py
+
       - name: 构建导航内容
         run: python3 scripts/build_nav.py
 
@@ -36,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add JS/tools-data.js JS/nav-cards.js JS/nav-items.js JS/qrcode-data.js index.html
+          git add JS/tools-data.js JS/nav-cards.js JS/nav-items.js JS/qrcode-data.js JS/github-data.js index.html
           if git diff --cached --quiet; then
             echo "内容没有变化"
           else
