@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-04T16:10:47.682507+00:00",
+  "generatedAt": "2026-12-04T16:15:43.422039+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 12977,
+      "stargazers_count": 12978,
       "language": "Rust",
-      "updated_at": "2026-12-04T16:08:10Z",
+      "updated_at": "2026-12-04T16:14:39Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 6391,
+      "stargazers_count": 6390,
       "language": "TypeScript",
-      "updated_at": "2026-12-04T16:02:04Z",
+      "updated_at": "2026-12-04T16:12:53Z",
       "private": false
     },
     {
@@ -281,9 +281,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 23434,
+      "stargazers_count": 23435,
       "language": "Kotlin",
-      "updated_at": "2026-12-04T16:09:23Z",
+      "updated_at": "2026-12-04T16:15:07Z",
       "private": false
     },
     {
@@ -291,9 +291,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 403204,
+      "stargazers_count": 403205,
       "language": "Python",
-      "updated_at": "2026-12-04T15:51:33Z",
+      "updated_at": "2026-12-04T16:12:54Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3245,
+      "stargazers_count": 3246,
       "language": "Dart",
-      "updated_at": "2026-12-04T16:06:20Z",
+      "updated_at": "2026-12-04T16:12:58Z",
       "private": false
     },
     {
@@ -451,9 +451,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 66311,
+      "stargazers_count": 66312,
       "language": "Java",
-      "updated_at": "2026-12-04T16:07:43Z",
+      "updated_at": "2026-12-04T16:14:18Z",
       "private": false
     },
     {
@@ -631,9 +631,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 122110,
+      "stargazers_count": 122111,
       "language": "C#",
-      "updated_at": "2026-12-04T16:05:06Z",
+      "updated_at": "2026-12-04T16:13:41Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 145690,
+      "stargazers_count": 145691,
       "language": "TypeScript",
-      "updated_at": "2026-12-04T16:04:13Z",
+      "updated_at": "2026-12-04T16:13:13Z",
       "private": false
     },
     {
@@ -781,9 +781,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 50801,
+      "stargazers_count": 50802,
       "language": "Kotlin",
-      "updated_at": "2026-12-04T16:02:48Z",
+      "updated_at": "2026-12-04T16:13:32Z",
       "private": false
     },
     {
