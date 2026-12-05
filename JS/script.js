@@ -487,12 +487,6 @@
     hideAssetPopover();
   });
 
-  function releaseDownload(release) {
-    const assets = release?.assets || [];
-    const preferred = assets.find((asset) => /\.(zip|exe|apk|msi|dmg|tar\.gz)$/i.test(asset.name)) || assets[0];
-    return preferred?.browser_download_url || release?.html_url || "";
-  }
-
   function renderGitHub() {
     const grid = document.getElementById("github-grid");
     const status = document.getElementById("github-status");
@@ -555,17 +549,14 @@
       const release = document.createElement("div");
       release.className = "github-card-release";
       if (repo.latest) {
-        const tag = document.createElement("span");
+        const tag = document.createElement("a");
+        tag.className = "github-release-tag";
+        tag.href = repo.latest.html_url || repo.html_url;
+        tag.target = "_blank";
+        tag.rel = "noopener noreferrer";
         tag.textContent = repo.latest.tag_name || "Release";
+        tag.title = "打开 Release 页面";
         release.appendChild(tag);
-
-        const pageLink = document.createElement("a");
-        pageLink.className = "github-release-page";
-        pageLink.href = repo.latest.html_url || releaseDownload(repo.latest) || repo.html_url;
-        pageLink.target = "_blank";
-        pageLink.rel = "noopener noreferrer";
-        pageLink.textContent = "Release 页面";
-        release.appendChild(pageLink);
 
         const assets = Array.isArray(repo.latest.assets) ? repo.latest.assets : [];
         const preferred = assets.filter((asset) =>
