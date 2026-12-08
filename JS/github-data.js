@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-08T03:43:25.364926+00:00",
+  "generatedAt": "2026-12-08T03:47:43.145849+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -162,7 +162,7 @@ window.GITHUB_DATA = {
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "stargazers_count": 23731,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:40:12Z",
+      "updated_at": "2026-12-08T03:46:32Z",
       "private": false
     },
     {
@@ -170,9 +170,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的免费看剧开源影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 629,
+      "stargazers_count": 630,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:39:12Z",
+      "updated_at": "2026-12-08T03:45:43Z",
       "private": false
     },
     {
@@ -180,9 +180,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 2737,
+      "stargazers_count": 2738,
       "language": "Go",
-      "updated_at": "2026-12-08T03:34:05Z",
+      "updated_at": "2026-12-08T03:43:36Z",
       "private": false
     },
     {
@@ -210,9 +210,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 13444,
+      "stargazers_count": 13446,
       "language": "Rust",
-      "updated_at": "2026-12-08T03:35:55Z",
+      "updated_at": "2026-12-08T03:44:59Z",
       "private": false
     },
     {
@@ -220,9 +220,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 6614,
+      "stargazers_count": 6616,
       "language": "TypeScript",
-      "updated_at": "2026-12-08T03:26:56Z",
+      "updated_at": "2026-12-08T03:46:55Z",
       "private": false
     },
     {
@@ -250,9 +250,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 9174,
+      "stargazers_count": 9176,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:41:44Z",
+      "updated_at": "2026-12-08T03:47:36Z",
       "private": false
     },
     {
@@ -310,9 +310,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 23851,
+      "stargazers_count": 23849,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:42:38Z",
+      "updated_at": "2026-12-08T03:44:15Z",
       "private": false
     },
     {
@@ -410,9 +410,9 @@ window.GITHUB_DATA = {
       "full_name": "webhtv/webhtv",
       "html_url": "https://github.com/webhtv/webhtv",
       "description": "WebHomeTV 基于FongMi二次开发，增强了 WebHome 自定义首页、App Native SDK、网盘链接检测 和 Nostr推荐首页。  这个项目的核心目标是让 CSP 站点首页可以变成一个真正可开发的网页应用：开发者可以用 HTML/CSS/JavaScript 定制首页，再通过 App 暴露的 Native 能力完成搜索、播放、跨域请求、资源代理、最近观看、网盘检测和状态同步。",
-      "stargazers_count": 2008,
+      "stargazers_count": 2009,
       "language": "Java",
-      "updated_at": "2026-12-08T01:22:56Z",
+      "updated_at": "2026-12-08T03:46:29Z",
       "private": false
     },
     {
@@ -490,9 +490,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 45996,
+      "stargazers_count": 45997,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T02:31:11Z",
+      "updated_at": "2026-12-08T03:44:55Z",
       "private": false
     },
     {
@@ -650,9 +650,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 122357,
+      "stargazers_count": 122355,
       "language": "C#",
-      "updated_at": "2026-12-08T03:19:21Z",
+      "updated_at": "2026-12-08T03:46:03Z",
       "private": false
     },
     {
@@ -670,9 +670,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 210436,
+      "stargazers_count": 210435,
       "language": "Markdown",
-      "updated_at": "2026-12-08T03:38:32Z",
+      "updated_at": "2026-12-08T03:44:06Z",
       "private": false
     },
     {
@@ -850,9 +850,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 163078,
+      "stargazers_count": 163079,
       "language": "TypeScript",
-      "updated_at": "2026-12-08T03:37:54Z",
+      "updated_at": "2026-12-08T03:45:08Z",
       "private": false
     },
     {
