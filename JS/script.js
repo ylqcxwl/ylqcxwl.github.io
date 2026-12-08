@@ -507,6 +507,10 @@
     if (!valid) githubState.starredFilter = "all";
 
     select.textContent = "";
+    const allOption = document.createElement("option");
+    allOption.value = "all";
+    allOption.textContent = "全部";
+    select.appendChild(allOption);
     const groups = [];
     if (starLists.length) {
       const listGroup = document.createElement("optgroup");
@@ -528,15 +532,6 @@
       languageGroup.appendChild(option);
     });
     groups.push(languageGroup);
-    const stateGroup = document.createElement("optgroup");
-    stateGroup.label = "状态";
-    [["all", "全部"], ["with-release", "有 Release"], ["without-release", "无 Release"]].forEach(([value, label]) => {
-      const option = document.createElement("option");
-      option.value = value;
-      option.textContent = label;
-      stateGroup.appendChild(option);
-    });
-    groups.push(stateGroup);
     select.append(...groups);
     select.value = githubState.starredFilter;
   }
