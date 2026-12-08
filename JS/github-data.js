@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-08T03:47:43.145849+00:00",
+  "generatedAt": "2026-12-08T04:17:07.809174+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -160,9 +160,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 23731,
+      "stargazers_count": 23737,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:46:32Z",
+      "updated_at": "2026-12-08T04:15:57Z",
       "private": false
     },
     {
@@ -170,9 +170,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的免费看剧开源影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 630,
+      "stargazers_count": 631,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:45:43Z",
+      "updated_at": "2026-12-08T04:01:06Z",
       "private": false
     },
     {
@@ -180,9 +180,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 2738,
+      "stargazers_count": 2745,
       "language": "Go",
-      "updated_at": "2026-12-08T03:43:36Z",
+      "updated_at": "2026-12-08T04:15:51Z",
       "private": false
     },
     {
@@ -200,9 +200,9 @@ window.GITHUB_DATA = {
       "full_name": "linjiejim/ohmwork",
       "html_url": "https://github.com/linjiejim/ohmwork",
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "stargazers_count": 1535,
+      "stargazers_count": 1536,
       "language": "TypeScript",
-      "updated_at": "2026-12-08T03:31:11Z",
+      "updated_at": "2026-12-08T03:58:28Z",
       "private": false
     },
     {
@@ -210,9 +210,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 13446,
+      "stargazers_count": 13448,
       "language": "Rust",
-      "updated_at": "2026-12-08T03:44:59Z",
+      "updated_at": "2026-12-08T04:01:01Z",
       "private": false
     },
     {
@@ -280,9 +280,9 @@ window.GITHUB_DATA = {
       "full_name": "mizepeng/partita",
       "html_url": "https://github.com/mizepeng/partita",
       "description": "",
-      "stargazers_count": 116,
+      "stargazers_count": 117,
       "language": "C#",
-      "updated_at": "2026-12-08T02:53:12Z",
+      "updated_at": "2026-12-08T03:59:43Z",
       "private": false
     },
     {
@@ -310,9 +310,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 23849,
+      "stargazers_count": 23851,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:44:15Z",
+      "updated_at": "2026-12-08T04:11:11Z",
       "private": false
     },
     {
@@ -320,9 +320,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 403439,
+      "stargazers_count": 403440,
       "language": "Python",
-      "updated_at": "2026-12-08T03:37:21Z",
+      "updated_at": "2026-12-08T03:56:42Z",
       "private": false
     },
     {
@@ -340,9 +340,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 40181,
+      "stargazers_count": 40184,
       "language": "JavaScript",
-      "updated_at": "2026-12-08T03:29:23Z",
+      "updated_at": "2026-12-08T03:51:30Z",
       "private": false
     },
     {
@@ -350,9 +350,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 13459,
+      "stargazers_count": 13460,
       "language": "TypeScript",
-      "updated_at": "2026-12-08T03:35:52Z",
+      "updated_at": "2026-12-08T04:13:28Z",
       "private": false
     },
     {
@@ -360,9 +360,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 10295,
+      "stargazers_count": 10296,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:36:22Z",
+      "updated_at": "2026-12-08T03:51:58Z",
       "private": false
     },
     {
@@ -400,9 +400,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 50522,
+      "stargazers_count": 50525,
       "language": "JavaScript",
-      "updated_at": "2026-12-08T03:36:05Z",
+      "updated_at": "2026-12-08T04:12:56Z",
       "private": false
     },
     {
@@ -472,7 +472,7 @@ window.GITHUB_DATA = {
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "stargazers_count": 66536,
       "language": "Java",
-      "updated_at": "2026-12-08T03:42:33Z",
+      "updated_at": "2026-12-08T04:10:33Z",
       "private": false
     },
     {
@@ -480,9 +480,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22410,
+      "stargazers_count": 22411,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T01:31:27Z",
+      "updated_at": "2026-12-08T04:12:22Z",
       "private": false
     },
     {
@@ -490,9 +490,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 45997,
+      "stargazers_count": 45998,
       "language": "Kotlin",
-      "updated_at": "2026-12-08T03:44:55Z",
+      "updated_at": "2026-12-08T04:00:51Z",
       "private": false
     },
     {
@@ -510,9 +510,9 @@ window.GITHUB_DATA = {
       "full_name": "byJoey/cfnew",
       "html_url": "https://github.com/byJoey/cfnew",
       "description": "",
-      "stargazers_count": 16860,
+      "stargazers_count": 16861,
       "language": "Python",
-      "updated_at": "2026-12-08T02:48:42Z",
+      "updated_at": "2026-12-08T03:54:42Z",
       "private": false
     },
     {
@@ -600,9 +600,9 @@ window.GITHUB_DATA = {
       "full_name": "robotze/GithubDesktopZhTool",
       "html_url": "https://github.com/robotze/GithubDesktopZhTool",
       "description": "Github Desktop 汉化工具 支持 Windows Mac Linux",
-      "stargazers_count": 3928,
+      "stargazers_count": 3929,
       "language": "",
-      "updated_at": "2026-12-08T01:19:37Z",
+      "updated_at": "2026-12-08T03:52:13Z",
       "private": false
     },
     {
@@ -650,9 +650,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 122355,
+      "stargazers_count": 122356,
       "language": "C#",
-      "updated_at": "2026-12-08T03:46:03Z",
+      "updated_at": "2026-12-08T04:06:30Z",
       "private": false
     },
     {
@@ -700,9 +700,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11013,
+      "stargazers_count": 11014,
       "language": "Java",
-      "updated_at": "2026-12-08T03:08:50Z",
+      "updated_at": "2026-12-08T04:15:20Z",
       "private": false
     },
     {
@@ -730,9 +730,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 146086,
+      "stargazers_count": 146088,
       "language": "TypeScript",
-      "updated_at": "2026-12-08T03:20:45Z",
+      "updated_at": "2026-12-08T04:03:59Z",
       "private": false
     },
     {
@@ -780,9 +780,9 @@ window.GITHUB_DATA = {
       "full_name": "fanmingming/live",
       "html_url": "https://github.com/fanmingming/live",
       "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
-      "stargazers_count": 29101,
+      "stargazers_count": 29102,
       "language": "JavaScript",
-      "updated_at": "2026-12-08T02:26:01Z",
+      "updated_at": "2026-12-08T04:12:40Z",
       "private": false
     },
     {
@@ -850,9 +850,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 163079,
+      "stargazers_count": 163085,
       "language": "TypeScript",
-      "updated_at": "2026-12-08T03:45:08Z",
+      "updated_at": "2026-12-08T04:12:32Z",
       "private": false
     },
     {
@@ -1306,90 +1306,90 @@ window.GITHUB_DATA = {
       ]
     },
     "zxsos/HGhubX": {
-      "tag_name": "test-pre",
-      "name": "HGhubX Test Preview (a970edf)",
-      "html_url": "https://github.com/zxsos/HGhubX/releases/tag/test-pre",
-      "prerelease": true,
+      "tag_name": "v3.6.4",
+      "name": "v3.6.4",
+      "html_url": "https://github.com/zxsos/HGhubX/releases/tag/v3.6.4",
+      "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-07T17:15:04Z",
+      "published_at": "2026-12-08T04:00:33Z",
       "assets": [
         {
-          "name": "HGhubX-TV_3.6.2_arm.apk",
-          "size": 7075575,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX-TV_3.6.2_arm.apk",
-          "content_type": "application/vnd.android.package-archive"
-        },
-        {
-          "name": "HGhubX-TV_3.6.2_arm64.apk",
-          "size": 7800565,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX-TV_3.6.2_arm64.apk",
-          "content_type": "application/vnd.android.package-archive"
-        },
-        {
-          "name": "HGhubX-TV_3.6.2_x86_64.apk",
-          "size": 8140530,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX-TV_3.6.2_x86_64.apk",
-          "content_type": "application/vnd.android.package-archive"
-        },
-        {
-          "name": "HGhubX_3.6.3_amd64.deb",
-          "size": 8930456,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_amd64.deb",
+          "name": "HGhubX_3.6.4_amd64.deb",
+          "size": 6439230,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_amd64.deb",
           "content_type": "application/x-debian-package"
         },
         {
-          "name": "HGhubX_3.6.3_arm.apk",
-          "size": 7526079,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_arm.apk",
+          "name": "HGhubX_3.6.4_arm.apk",
+          "size": 6223551,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_arm.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "HGhubX_3.6.3_arm64.apk",
-          "size": 8242877,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_arm64.apk",
+          "name": "HGhubX_3.6.4_arm64.apk",
+          "size": 7186109,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_arm64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "HGhubX_3.6.3_ios.ipa",
-          "size": 6765053,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_ios.ipa",
+          "name": "HGhubX_3.6.4_ios.ipa",
+          "size": 6889641,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "HGhubX_3.6.3_ohos_arm64_unsigned.hap",
-          "size": 8342124,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_ohos_arm64_unsigned.hap",
+          "name": "HGhubX_3.6.4_ohos_arm64_unsigned.hap",
+          "size": 7073202,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ohos_arm64_unsigned.hap",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "HGhubX_3.6.3_universal.dmg",
-          "size": 15600721,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_universal.dmg",
+          "name": "HGhubX_3.6.4_universal.app.tar.gz",
+          "size": 10741896,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_universal.app.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "HGhubX_3.6.4_universal.dmg",
+          "size": 11911473,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_universal.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "HGhubX_3.6.3_x64-setup.exe",
-          "size": 5544725,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_x64-setup.exe",
-          "content_type": "application/octet-stream"
+          "name": "HGhubX_3.6.4_x64-setup.exe",
+          "size": 4553763,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_x64-setup.exe",
+          "content_type": "application/x-msdos-program"
         },
         {
-          "name": "HGhubX_3.6.3_x64_portable.zip",
-          "size": 7091569,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_x64_portable.zip",
+          "name": "HGhubX_3.6.4_x64_portable.zip",
+          "size": 5411769,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_x64_portable.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "HGhubX_3.6.3_x86_64.apk",
-          "size": 8586938,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_x86_64.apk",
+          "name": "HGhubX_3.6.4_x86_64.apk",
+          "size": 7321274,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "HGhubX_3.6.3_x86_64.rpm",
-          "size": 8931334,
-          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.6.3_x86_64.rpm",
-          "content_type": "application/x-rpm"
+          "name": "HGhubX_3.6.4_x86_64.rpm",
+          "size": 6439735,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_x86_64.rpm",
+          "content_type": "application/x-redhat-package-manager"
+        },
+        {
+          "name": "latest.json",
+          "size": 3018,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/latest.json",
+          "content_type": "application/json"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 1095,
+          "browser_download_url": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/SHA256SUMS.txt",
+          "content_type": "text/plain"
         }
       ]
     },
