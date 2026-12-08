@@ -14,6 +14,7 @@
   --surface-strong: rgba(255, 255, 255, 0.74);
   --surface-solid: #fff;
   --icon-bg: #fff;
+  --star: #d9a400;
   --shadow: 0 12px 40px rgba(24, 52, 42, 0.12);
   --radius: 18px;
   --panel-pad: clamp(22px, 4vw, 52px);
@@ -36,6 +37,7 @@
     --surface-strong: rgba(255, 255, 255, 0.1);
     --surface-solid: #22312a;
     --icon-bg: #f5f6f1;
+    --star: #f0c86b;
     --shadow: 0 12px 40px rgba(0, 0, 0, 0.38);
   }
 }
@@ -875,6 +877,20 @@ h2 {
   color: var(--on-accent);
 }
 
+.github-starred-filter {
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-solid);
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.github-starred-filter[hidden] {
+  display: none;
+}
+
 .github-status {
   color: var(--muted);
   font-size: 13px;
@@ -940,6 +956,10 @@ h2 {
   gap: 10px;
   color: var(--muted);
   font-size: 12px;
+}
+
+.github-star-icon {
+  color: var(--star);
 }
 
 .github-card-release {

@@ -377,6 +377,7 @@
     starredReleases: {},
     starredReleaseAttempts: {},
     filter: "all",
+    starredFilter: "all",
     loading: false,
     starredLoading: false,
     autoRequested: false,
@@ -487,10 +488,47 @@
     hideAssetPopover();
   });
 
+  function syncStarredFilterOptions() {
+    const select = document.getElementById("github-starred-filter");
+    if (!select) return;
+    if (githubState.filter !== "my-stars") {
+      select.hidden = true;
+      return;
+    }
+    select.hidden = false;
+    const current = githubState.starredFilter || "all";
+    const languages = [...new Set(githubState.starred.map((repo) => repo.language || "其他"))]
+      .sort((a, b) => a.localeCompare(b, "zh-CN"));
+    const valid = current === "all" || current === "with-release" || current === "without-release"
+      || languages.some((language) => current === `lang:${language}`);
+    if (!valid) githubState.starredFilter = "all";
+
+    select.textContent = "";
+    const stateGroup = document.createElement("optgroup");
+    stateGroup.label = "状态";
+    [["all", "全部"], ["with-release", "有 Release"], ["without-release", "无 Release"]].forEach(([value, label]) => {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = label;
+      stateGroup.appendChild(option);
+    });
+    const languageGroup = document.createElement("optgroup");
+    languageGroup.label = "语言";
+    languages.forEach((language) => {
+      const option = document.createElement("option");
+      option.value = `lang:${language}`;
+      option.textContent = language;
+      languageGroup.appendChild(option);
+    });
+    select.append(stateGroup, languageGroup);
+    select.value = githubState.starredFilter;
+  }
+
   function renderGitHub() {
     const grid = document.getElementById("github-grid");
     const status = document.getElementById("github-status");
     if (!grid || !status) return;
+    syncStarredFilterOptions();
 
     let repos = githubState.repos || [];
     if (githubState.filter === "starred") {
@@ -500,6 +538,15 @@
         ...repo,
         latest: githubState.starredReleases[repo.full_name] || null,
       }));
+      const selected = githubState.starredFilter;
+      if (selected === "with-release") {
+        repos = repos.filter((repo) => repo.latest);
+      } else if (selected === "without-release") {
+        repos = repos.filter((repo) => !repo.latest);
+      } else if (selected.startsWith("lang:")) {
+        const language = selected.slice(5);
+        repos = repos.filter((repo) => (repo.language || "其他") === language);
+      }
     }
 
     grid.textContent = "";
@@ -535,7 +582,10 @@
       const meta = document.createElement("div");
       meta.className = "github-card-meta";
       const star = document.createElement("span");
-      star.textContent = `★ ${repo.stargazers_count}`;
+      const starIcon = document.createElement("span");
+      starIcon.className = "github-star-icon";
+      starIcon.textContent = "★";
+      star.append(starIcon, ` ${repo.stargazers_count}`);
       meta.appendChild(star);
       if (repo.language) {
         const lang = document.createElement("span");
@@ -906,6 +956,13 @@
         if (githubState.filter === "my-stars") loadStarredReleases(true);
       });
     });
+    const starredSelect = document.getElementById("github-starred-filter");
+    if (starredSelect) {
+      starredSelect.addEventListener("change", () => {
+        githubState.starredFilter = starredSelect.value;
+        renderGitHub();
+      });
+    }
   }
 
   function cardIcon(item, fallback) {
