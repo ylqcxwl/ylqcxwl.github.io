@@ -11,7 +11,7 @@ on:
       - "scripts/build_nav.py"
       - ".github/workflows/update-tools.yml"
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "0 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
