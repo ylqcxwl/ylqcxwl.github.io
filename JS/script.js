@@ -376,6 +376,7 @@
     starred: [],
     starredReleases: {},
     starredReleaseAttempts: {},
+    starLists: [],
     filter: "all",
     starredFilter: "all",
     loading: false,
@@ -499,8 +500,10 @@
     const current = githubState.starredFilter || "all";
     const languages = [...new Set(githubState.starred.map((repo) => repo.language || "其他"))]
       .sort((a, b) => a.localeCompare(b, "zh-CN"));
+    const starLists = Array.isArray(githubState.starLists) ? githubState.starLists : [];
     const valid = current === "all" || current === "with-release" || current === "without-release"
-      || languages.some((language) => current === `lang:${language}`);
+      || languages.some((language) => current === `lang:${language}`)
+      || starLists.some((list) => current === `list:${list.slug}`);
     if (!valid) githubState.starredFilter = "all";
 
     select.textContent = "";
@@ -521,6 +524,17 @@
       languageGroup.appendChild(option);
     });
     select.append(stateGroup, languageGroup);
+    if (starLists.length) {
+      const listGroup = document.createElement("optgroup");
+      listGroup.label = "清单";
+      starLists.forEach((list) => {
+        const option = document.createElement("option");
+        option.value = `list:${list.slug}`;
+        option.textContent = `${list.name}（${list.repos.length}）`;
+        listGroup.appendChild(option);
+      });
+      select.appendChild(listGroup);
+    }
     select.value = githubState.starredFilter;
   }
 
@@ -546,6 +560,11 @@
       } else if (selected.startsWith("lang:")) {
         const language = selected.slice(5);
         repos = repos.filter((repo) => (repo.language || "其他") === language);
+      } else if (selected.startsWith("list:")) {
+        const slug = selected.slice(5);
+        const list = (githubState.starLists || []).find((item) => item.slug === slug);
+        const names = new Set((list?.repos) || []);
+        repos = repos.filter((repo) => names.has(repo.full_name));
       }
     }
 
@@ -659,6 +678,7 @@
       githubState.starred = staticData.starred || [];
       githubState.starredReleases = staticData.starredReleases || {};
       githubState.starredReleaseAttempts = {};
+      githubState.starLists = staticData.starLists || [];
       renderGitHub();
       const generated = staticData.generatedAt
         ? new Date(staticData.generatedAt).toLocaleString("zh-CN", { hour12: false })

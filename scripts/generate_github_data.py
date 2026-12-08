@@ -38,6 +38,76 @@ def fetch(path, attempts=3):
     raise last_error
 
 
+def graphql(query, variables=None):
+    if not TOKEN:
+        return {}
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json",
+        "Authorization": f"Bearer {TOKEN}",
+        "User-Agent": "ylqcxwl.github.io-data-generator",
+    }
+    payload = json.dumps({"query": query, "variables": variables or {}}).encode("utf-8")
+    request = urllib.request.Request(API + "/graphql", data=payload, headers=headers, method="POST")
+    last_error = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                result = json.load(response)
+            if result.get("errors"):
+                raise RuntimeError(result["errors"])
+            return result.get("data") or {}
+        except Exception as error:  # noqa: BLE001
+            last_error = error
+            if attempt < 2:
+                time.sleep(1 + attempt)
+    raise last_error
+
+
+def fetch_star_lists():
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        lists(first: 100) {
+          nodes {
+            name
+            slug
+            isPrivate
+            items(first: 100) {
+              nodes {
+                ... on Repository {
+                  nameWithOwner
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    try:
+        data = graphql(query, {"login": OWNER})
+    except Exception as error:  # noqa: BLE001
+        print(f"star lists failed: {error}", file=sys.stderr)
+        return []
+    nodes = ((data.get("user") or {}).get("lists") or {}).get("nodes") or []
+    lists = []
+    for item in nodes:
+        if not isinstance(item, dict):
+            continue
+        repos = []
+        for repo in (item.get("items") or {}).get("nodes") or []:
+            if isinstance(repo, dict) and repo.get("nameWithOwner"):
+                repos.append(repo["nameWithOwner"])
+        lists.append({
+            "name": item.get("name") or "",
+            "slug": item.get("slug") or "",
+            "isPrivate": bool(item.get("isPrivate")),
+            "repos": repos,
+        })
+    return lists
+
+
 def slim_repo(repo):
     return {
         "name": repo.get("name", ""),
@@ -95,6 +165,7 @@ def main():
     repos = [slim_repo(item) for item in repos if isinstance(item, dict)]
     starred = [slim_repo(item) for item in starred if isinstance(item, dict)]
 
+    star_lists = fetch_star_lists()
     full_names = {item["full_name"] for item in repos + starred if item.get("full_name")}
     release_map = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
@@ -113,13 +184,17 @@ def main():
         "repos": [{**repo, "latest": release_map.get(repo["full_name"])} for repo in repos],
         "starred": starred,
         "starredReleases": {item["full_name"]: release_map.get(item["full_name"]) for item in starred},
+        "starLists": star_lists,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         "window.GITHUB_DATA = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8",
     )
-    print(f"生成 {OUTPUT.relative_to(ROOT)}：{len(repos)} 个仓库、{len(starred)} 个星标、{len(full_names)} 份 Release")
+    print(
+        f"生成 {OUTPUT.relative_to(ROOT)}：{len(repos)} 个仓库、{len(starred)} 个星标、"
+        f"{len(full_names)} 份 Release、{len(star_lists)} 个星标清单"
+    )
 
 
 if __name__ == "__main__":
