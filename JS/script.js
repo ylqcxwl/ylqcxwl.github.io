@@ -507,23 +507,7 @@
     if (!valid) githubState.starredFilter = "all";
 
     select.textContent = "";
-    const stateGroup = document.createElement("optgroup");
-    stateGroup.label = "状态";
-    [["all", "全部"], ["with-release", "有 Release"], ["without-release", "无 Release"]].forEach(([value, label]) => {
-      const option = document.createElement("option");
-      option.value = value;
-      option.textContent = label;
-      stateGroup.appendChild(option);
-    });
-    const languageGroup = document.createElement("optgroup");
-    languageGroup.label = "语言";
-    languages.forEach((language) => {
-      const option = document.createElement("option");
-      option.value = `lang:${language}`;
-      option.textContent = language;
-      languageGroup.appendChild(option);
-    });
-    select.append(stateGroup, languageGroup);
+    const groups = [];
     if (starLists.length) {
       const listGroup = document.createElement("optgroup");
       listGroup.label = "清单";
@@ -533,8 +517,27 @@
         option.textContent = `${list.name}（${list.repos.length}）`;
         listGroup.appendChild(option);
       });
-      select.appendChild(listGroup);
+      groups.push(listGroup);
     }
+    const languageGroup = document.createElement("optgroup");
+    languageGroup.label = "语言";
+    languages.forEach((language) => {
+      const option = document.createElement("option");
+      option.value = `lang:${language}`;
+      option.textContent = language;
+      languageGroup.appendChild(option);
+    });
+    groups.push(languageGroup);
+    const stateGroup = document.createElement("optgroup");
+    stateGroup.label = "状态";
+    [["all", "全部"], ["with-release", "有 Release"], ["without-release", "无 Release"]].forEach(([value, label]) => {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = label;
+      stateGroup.appendChild(option);
+    });
+    groups.push(stateGroup);
+    select.append(...groups);
     select.value = githubState.starredFilter;
   }
 
