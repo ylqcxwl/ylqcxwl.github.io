@@ -136,6 +136,13 @@ window.NAV_CARDS = {
       "category": "网盘"
     },
     {
+      "name": "游戏限免 · 折扣雷达",
+      "url": "https://ylqcxwl.github.io/game-deals/",
+      "desc": "Steam/Epic/Xbox/PS 限免与折扣，真实数据自动更新",
+      "icon": "",
+      "category": "游戏"
+    },
+    {
       "name": "小鸡模拟器",
       "url": "https://www.xiaoji001.com/m/",
       "desc": "手机游戏模拟器平台",
