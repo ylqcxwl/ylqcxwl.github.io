@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-12T21:38:25.504283+00:00",
+  "generatedAt": "2026-12-13T11:51:30.277589+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 24533,
+      "stargazers_count": 24639,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T21:32:29Z",
+      "updated_at": "2026-12-13T11:49:39Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 939,
+      "stargazers_count": 1068,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T21:14:38Z",
+      "updated_at": "2026-12-13T11:40:46Z",
       "private": false
     },
     {
@@ -191,9 +191,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 4041,
+      "stargazers_count": 4234,
       "language": "Go",
-      "updated_at": "2026-12-12T21:00:15Z",
+      "updated_at": "2026-12-13T11:45:56Z",
       "private": false
     },
     {
@@ -211,9 +211,9 @@ window.GITHUB_DATA = {
       "full_name": "linjiejim/ohmwork",
       "html_url": "https://github.com/linjiejim/ohmwork",
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "stargazers_count": 1671,
+      "stargazers_count": 1676,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T18:14:18Z",
+      "updated_at": "2026-12-13T11:39:38Z",
       "private": false
     },
     {
@@ -221,9 +221,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 13987,
+      "stargazers_count": 14024,
       "language": "Rust",
-      "updated_at": "2026-12-12T21:17:35Z",
+      "updated_at": "2026-12-13T11:23:26Z",
       "private": false
     },
     {
@@ -231,9 +231,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 6922,
+      "stargazers_count": 6957,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T21:36:25Z",
+      "updated_at": "2026-12-13T11:44:34Z",
       "private": false
     },
     {
@@ -251,9 +251,9 @@ window.GITHUB_DATA = {
       "full_name": "chadyi/StudyOnTV",
       "html_url": "https://github.com/chadyi/StudyOnTV",
       "description": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
-      "stargazers_count": 1971,
+      "stargazers_count": 1975,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T12:44:39Z",
+      "updated_at": "2026-12-13T11:18:42Z",
       "private": false
     },
     {
@@ -261,9 +261,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 9669,
+      "stargazers_count": 9727,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T20:29:38Z",
+      "updated_at": "2026-12-13T11:40:42Z",
       "private": false
     },
     {
@@ -273,7 +273,7 @@ window.GITHUB_DATA = {
       "description": "A ultra-lightweight, high-performance Windows desktop and taskbar enhancement utility with a native C++ Windhawk mod and a standalone tray daemon.",
       "stargazers_count": 1005,
       "language": "C++",
-      "updated_at": "2026-12-12T20:05:19Z",
+      "updated_at": "2026-12-13T06:49:43Z",
       "private": false
     },
     {
@@ -291,9 +291,9 @@ window.GITHUB_DATA = {
       "full_name": "mizepeng/partita",
       "html_url": "https://github.com/mizepeng/partita",
       "description": "",
-      "stargazers_count": 123,
+      "stargazers_count": 124,
       "language": "C#",
-      "updated_at": "2026-12-12T17:14:28Z",
+      "updated_at": "2026-12-13T01:45:44Z",
       "private": false
     },
     {
@@ -301,9 +301,9 @@ window.GITHUB_DATA = {
       "full_name": "JosefNemec/Playnite",
       "html_url": "https://github.com/JosefNemec/Playnite",
       "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
-      "stargazers_count": 14734,
+      "stargazers_count": 14737,
       "language": "C#",
-      "updated_at": "2026-12-12T19:06:42Z",
+      "updated_at": "2026-12-13T10:23:04Z",
       "private": false
     },
     {
@@ -311,9 +311,9 @@ window.GITHUB_DATA = {
       "full_name": "roxycon-dev/Ciallo-Reader",
       "html_url": "https://github.com/roxycon-dev/Ciallo-Reader",
       "description": "Android 小说、漫画与电子书阅读器；支持 TXT、EPUB、CBZ、本地书架、多源搜索、下载与离线阅读。 Android novel, manga & ebook reader.",
-      "stargazers_count": 604,
+      "stargazers_count": 608,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T14:11:46Z",
+      "updated_at": "2026-12-13T09:47:07Z",
       "private": false
     },
     {
@@ -321,9 +321,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 24537,
+      "stargazers_count": 24633,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T20:57:37Z",
+      "updated_at": "2026-12-13T11:44:08Z",
       "private": false
     },
     {
@@ -331,9 +331,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 403704,
+      "stargazers_count": 403721,
       "language": "Python",
-      "updated_at": "2026-12-12T21:31:51Z",
+      "updated_at": "2026-12-13T11:39:14Z",
       "private": false
     },
     {
@@ -341,9 +341,9 @@ window.GITHUB_DATA = {
       "full_name": "HG-ha/MTools",
       "html_url": "https://github.com/HG-ha/MTools",
       "description": "All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Image/Video/Audio), OpenAI/Ollama API & MCP server. | 全能离线桌面工具箱：160+ 实用工具、本地全模态 GPU AI 与 Agent 友好 MCP 服务。",
-      "stargazers_count": 1403,
+      "stargazers_count": 1404,
       "language": "Python",
-      "updated_at": "2026-12-12T03:30:03Z",
+      "updated_at": "2026-12-13T03:25:37Z",
       "private": false
     },
     {
@@ -351,9 +351,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 40537,
+      "stargazers_count": 40592,
       "language": "JavaScript",
-      "updated_at": "2026-12-12T21:36:41Z",
+      "updated_at": "2026-12-13T11:49:18Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 14612,
+      "stargazers_count": 14685,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T21:19:54Z",
+      "updated_at": "2026-12-13T10:59:21Z",
       "private": false
     },
     {
@@ -371,9 +371,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 10693,
+      "stargazers_count": 10753,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T20:15:54Z",
+      "updated_at": "2026-12-13T11:44:15Z",
       "private": false
     },
     {
@@ -381,9 +381,9 @@ window.GITHUB_DATA = {
       "full_name": "Fei-Away/Codex-Dream-Skin",
       "html_url": "https://github.com/Fei-Away/Codex-Dream-Skin",
       "description": "Codex Dream Skin",
-      "stargazers_count": 15563,
+      "stargazers_count": 15565,
       "language": "JavaScript",
-      "updated_at": "2026-12-12T21:25:21Z",
+      "updated_at": "2026-12-13T09:15:51Z",
       "private": false
     },
     {
@@ -391,9 +391,9 @@ window.GITHUB_DATA = {
       "full_name": "PDFCraftTool/pdfcraft",
       "html_url": "https://github.com/PDFCraftTool/pdfcraft",
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
-      "stargazers_count": 9982,
+      "stargazers_count": 9988,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T19:17:49Z",
+      "updated_at": "2026-12-13T10:33:31Z",
       "private": false
     },
     {
@@ -401,9 +401,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3343,
+      "stargazers_count": 3350,
       "language": "Dart",
-      "updated_at": "2026-12-12T20:17:36Z",
+      "updated_at": "2026-12-13T10:21:53Z",
       "private": false
     },
     {
@@ -411,9 +411,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 50705,
+      "stargazers_count": 50726,
       "language": "JavaScript",
-      "updated_at": "2026-12-12T20:39:14Z",
+      "updated_at": "2026-12-13T11:17:01Z",
       "private": false
     },
     {
@@ -421,9 +421,9 @@ window.GITHUB_DATA = {
       "full_name": "webhtv/webhtv",
       "html_url": "https://github.com/webhtv/webhtv",
       "description": "WebHomeTV 基于FongMi二次开发，增强了 WebHome 自定义首页、App Native SDK、网盘链接检测 和 Nostr推荐首页。  这个项目的核心目标是让 CSP 站点首页可以变成一个真正可开发的网页应用：开发者可以用 HTML/CSS/JavaScript 定制首页，再通过 App 暴露的 Native 能力完成搜索、播放、跨域请求、资源代理、最近观看、网盘检测和状态同步。",
-      "stargazers_count": 2023,
+      "stargazers_count": 2024,
       "language": "Java",
-      "updated_at": "2026-12-12T11:14:19Z",
+      "updated_at": "2026-12-13T11:48:31Z",
       "private": false
     },
     {
@@ -431,9 +431,9 @@ window.GITHUB_DATA = {
       "full_name": "mihonapp/mihon",
       "html_url": "https://github.com/mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
-      "stargazers_count": 26139,
+      "stargazers_count": 26156,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T20:32:55Z",
+      "updated_at": "2026-12-13T11:51:11Z",
       "private": false
     },
     {
@@ -441,9 +441,9 @@ window.GITHUB_DATA = {
       "full_name": "dorianborian/sesame-robot",
       "html_url": "https://github.com/dorianborian/sesame-robot",
       "description": "An open and affordable mini quadruped robot based on ESP32.",
-      "stargazers_count": 5317,
+      "stargazers_count": 5321,
       "language": "C",
-      "updated_at": "2026-12-12T16:49:37Z",
+      "updated_at": "2026-12-13T08:22:32Z",
       "private": false
     },
     {
@@ -461,9 +461,9 @@ window.GITHUB_DATA = {
       "full_name": "imzyb/MiSub",
       "html_url": "https://github.com/imzyb/MiSub",
       "description": "测试站，密码admin123",
-      "stargazers_count": 2718,
+      "stargazers_count": 2719,
       "language": "JavaScript",
-      "updated_at": "2026-12-12T10:17:07Z",
+      "updated_at": "2026-12-13T10:34:04Z",
       "private": false
     },
     {
@@ -471,9 +471,9 @@ window.GITHUB_DATA = {
       "full_name": "home-assistant/android",
       "html_url": "https://github.com/home-assistant/android",
       "description": "Home Assistant Companion for Android",
-      "stargazers_count": 4122,
+      "stargazers_count": 4123,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T21:34:55Z",
+      "updated_at": "2026-12-13T03:13:04Z",
       "private": false
     },
     {
@@ -481,9 +481,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 66871,
+      "stargazers_count": 66923,
       "language": "Java",
-      "updated_at": "2026-12-12T21:34:49Z",
+      "updated_at": "2026-12-13T11:44:55Z",
       "private": false
     },
     {
@@ -491,9 +491,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22534,
+      "stargazers_count": 22549,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T20:40:06Z",
+      "updated_at": "2026-12-13T11:45:55Z",
       "private": false
     },
     {
@@ -501,9 +501,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 46293,
+      "stargazers_count": 46324,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T21:13:06Z",
+      "updated_at": "2026-12-13T11:11:58Z",
       "private": false
     },
     {
@@ -511,9 +511,9 @@ window.GITHUB_DATA = {
       "full_name": "sipeter/CloneTTS",
       "html_url": "https://github.com/sipeter/CloneTTS",
       "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
-      "stargazers_count": 943,
+      "stargazers_count": 947,
       "language": "",
-      "updated_at": "2026-12-12T18:08:30Z",
+      "updated_at": "2026-12-13T11:31:58Z",
       "private": false
     },
     {
@@ -521,9 +521,9 @@ window.GITHUB_DATA = {
       "full_name": "byJoey/cfnew",
       "html_url": "https://github.com/byJoey/cfnew",
       "description": "",
-      "stargazers_count": 16915,
+      "stargazers_count": 16919,
       "language": "Python",
-      "updated_at": "2026-12-12T20:08:31Z",
+      "updated_at": "2026-12-13T11:26:18Z",
       "private": false
     },
     {
@@ -591,9 +591,9 @@ window.GITHUB_DATA = {
       "full_name": "obsidianmd/obsidian-releases",
       "html_url": "https://github.com/obsidianmd/obsidian-releases",
       "description": "Community plugins list, theme list, and releases of Obsidian.",
-      "stargazers_count": 24139,
+      "stargazers_count": 24152,
       "language": "",
-      "updated_at": "2026-12-12T21:14:24Z",
+      "updated_at": "2026-12-13T11:28:54Z",
       "private": false
     },
     {
@@ -601,9 +601,9 @@ window.GITHUB_DATA = {
       "full_name": "desktop/desktop",
       "html_url": "https://github.com/desktop/desktop",
       "description": "Focus on what matters instead of fighting with Git.",
-      "stargazers_count": 22216,
+      "stargazers_count": 22222,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T17:20:13Z",
+      "updated_at": "2026-12-13T10:31:48Z",
       "private": false
     },
     {
@@ -611,9 +611,9 @@ window.GITHUB_DATA = {
       "full_name": "robotze/GithubDesktopZhTool",
       "html_url": "https://github.com/robotze/GithubDesktopZhTool",
       "description": "Github Desktop 汉化工具 支持 Windows Mac Linux",
-      "stargazers_count": 3934,
+      "stargazers_count": 3935,
       "language": "",
-      "updated_at": "2026-12-12T15:07:21Z",
+      "updated_at": "2026-12-13T04:01:54Z",
       "private": false
     },
     {
@@ -621,9 +621,9 @@ window.GITHUB_DATA = {
       "full_name": "eooce/nodejs-argo",
       "html_url": "https://github.com/eooce/nodejs-argo",
       "description": "nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏玩具平台设计。它支持多种代理协议(VLESS、VMess、Trojan)等，有直连协议(Socks5、Hysteria2、Reality)可选开启，并集成了哪吒探针功能",
-      "stargazers_count": 8520,
+      "stargazers_count": 8521,
       "language": "JavaScript",
-      "updated_at": "2026-12-12T19:28:09Z",
+      "updated_at": "2026-12-13T09:04:14Z",
       "private": false
     },
     {
@@ -631,9 +631,9 @@ window.GITHUB_DATA = {
       "full_name": "free-nodes/v2rayfree",
       "html_url": "https://github.com/free-nodes/v2rayfree",
       "description": "免费节点、免费v2ray节点、最新公益免费v2ray节点订阅地址、免费v2ray节点每日更新、免费ss/v2ray/trojan节点、freefq ",
-      "stargazers_count": 15838,
+      "stargazers_count": 15852,
       "language": "",
-      "updated_at": "2026-12-12T18:42:40Z",
+      "updated_at": "2026-12-13T11:47:00Z",
       "private": false
     },
     {
@@ -661,9 +661,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 122673,
+      "stargazers_count": 122707,
       "language": "C#",
-      "updated_at": "2026-12-12T19:11:34Z",
+      "updated_at": "2026-12-13T11:49:05Z",
       "private": false
     },
     {
@@ -671,9 +671,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayNG",
       "html_url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stargazers_count": 67620,
+      "stargazers_count": 67651,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T20:12:50Z",
+      "updated_at": "2026-12-13T11:22:36Z",
       "private": false
     },
     {
@@ -681,9 +681,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 210955,
+      "stargazers_count": 211026,
       "language": "Markdown",
-      "updated_at": "2026-12-12T21:15:36Z",
+      "updated_at": "2026-12-13T11:50:58Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11072,
+      "stargazers_count": 11084,
       "language": "Java",
-      "updated_at": "2026-12-12T15:20:00Z",
+      "updated_at": "2026-12-13T11:34:00Z",
       "private": false
     },
     {
@@ -721,9 +721,9 @@ window.GITHUB_DATA = {
       "full_name": "KaringX/karing",
       "html_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "stargazers_count": 16606,
+      "stargazers_count": 16617,
       "language": "Dart",
-      "updated_at": "2026-12-12T19:37:46Z",
+      "updated_at": "2026-12-13T11:11:57Z",
       "private": false
     },
     {
@@ -731,9 +731,9 @@ window.GITHUB_DATA = {
       "full_name": "Jsnzkpg/Jsnzkpg",
       "html_url": "https://github.com/Jsnzkpg/Jsnzkpg",
       "description": "已持续维护5年多，每天都会检测可用性，全网质量最高的免费节点订阅，魔鬼式筛选出高质量的免费节点，shadowrocket丨stash丨singbox丨clash丨karing丨hiddify丨mihomo丨clashmi丨ClashMeta丨FIClash丨Surfboard",
-      "stargazers_count": 4508,
+      "stargazers_count": 4509,
       "language": "",
-      "updated_at": "2026-12-12T13:14:13Z",
+      "updated_at": "2026-12-13T06:55:18Z",
       "private": false
     },
     {
@@ -741,9 +741,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 146583,
+      "stargazers_count": 146625,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T21:24:25Z",
+      "updated_at": "2026-12-13T11:50:00Z",
       "private": false
     },
     {
@@ -751,9 +751,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/Release",
       "html_url": "https://github.com/FongMi/Release",
       "description": "",
-      "stargazers_count": 7976,
+      "stargazers_count": 7987,
       "language": "",
-      "updated_at": "2026-12-12T21:10:39Z",
+      "updated_at": "2026-12-13T11:46:52Z",
       "private": false
     },
     {
@@ -761,9 +761,9 @@ window.GITHUB_DATA = {
       "full_name": "SagerNet/sing-box",
       "html_url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
-      "stargazers_count": 40852,
+      "stargazers_count": 40866,
       "language": "Go",
-      "updated_at": "2026-12-12T21:07:38Z",
+      "updated_at": "2026-12-13T11:51:18Z",
       "private": false
     },
     {
@@ -771,9 +771,9 @@ window.GITHUB_DATA = {
       "full_name": "MatsuriDayo/NekoBoxForAndroid",
       "html_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
-      "stargazers_count": 23700,
+      "stargazers_count": 23704,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T18:50:42Z",
+      "updated_at": "2026-12-13T10:25:41Z",
       "private": false
     },
     {
@@ -791,9 +791,9 @@ window.GITHUB_DATA = {
       "full_name": "fanmingming/live",
       "html_url": "https://github.com/fanmingming/live",
       "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
-      "stargazers_count": 29131,
+      "stargazers_count": 29135,
       "language": "JavaScript",
-      "updated_at": "2026-12-12T15:16:14Z",
+      "updated_at": "2026-12-13T08:47:37Z",
       "private": false
     },
     {
@@ -811,9 +811,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 51290,
+      "stargazers_count": 51329,
       "language": "Kotlin",
-      "updated_at": "2026-12-12T21:34:22Z",
+      "updated_at": "2026-12-13T11:37:54Z",
       "private": false
     },
     {
@@ -823,7 +823,7 @@ window.GITHUB_DATA = {
       "description": "SubsCheck 为 Windows 用户设计的 GUI 程序界面。",
       "stargazers_count": 4582,
       "language": "C#",
-      "updated_at": "2026-12-12T15:41:18Z",
+      "updated_at": "2026-12-13T06:54:38Z",
       "private": false
     },
     {
@@ -831,9 +831,9 @@ window.GITHUB_DATA = {
       "full_name": "ikarus23/MifareClassicTool",
       "html_url": "https://github.com/ikarus23/MifareClassicTool",
       "description": "An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tags.",
-      "stargazers_count": 6624,
+      "stargazers_count": 6627,
       "language": "Java",
-      "updated_at": "2026-12-12T04:56:53Z",
+      "updated_at": "2026-12-13T07:01:13Z",
       "private": false
     },
     {
@@ -841,9 +841,9 @@ window.GITHUB_DATA = {
       "full_name": "Sle2p/AniCh",
       "html_url": "https://github.com/Sle2p/AniCh",
       "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "stargazers_count": 9268,
+      "stargazers_count": 9287,
       "language": "Dart",
-      "updated_at": "2026-12-12T19:53:59Z",
+      "updated_at": "2026-12-13T11:32:36Z",
       "private": false
     },
     {
@@ -851,9 +851,9 @@ window.GITHUB_DATA = {
       "full_name": "lizongying/my-tv",
       "html_url": "https://github.com/lizongying/my-tv",
       "description": "我的电视 电视直播软件，安装即可使用",
-      "stargazers_count": 31969,
+      "stargazers_count": 31964,
       "language": "C",
-      "updated_at": "2026-12-12T14:19:48Z",
+      "updated_at": "2026-12-13T11:44:11Z",
       "private": false
     },
     {
@@ -861,9 +861,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 163970,
+      "stargazers_count": 164119,
       "language": "TypeScript",
-      "updated_at": "2026-12-12T21:16:05Z",
+      "updated_at": "2026-12-13T11:43:54Z",
       "private": false
     },
     {
@@ -1041,221 +1041,221 @@ window.GITHUB_DATA = {
       ]
     },
     "margbug01/MyDouyin": {
-      "tag_name": "v0.3.10",
-      "name": "MyDouyin v0.3.10",
-      "html_url": "https://github.com/margbug01/MyDouyin/releases/tag/v0.3.10",
+      "tag_name": "v0.3.12",
+      "name": "MyDouyin v0.3.12",
+      "html_url": "https://github.com/margbug01/MyDouyin/releases/tag/v0.3.12",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-12T17:44:02Z",
+      "published_at": "2026-12-13T11:37:08Z",
       "assets": [
         {
           "name": "companion-latest.json",
           "size": 456,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/companion-latest.json",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/companion-latest.json",
           "content_type": "application/json"
         },
         {
           "name": "install-companion.sh",
           "size": 8613,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/install-companion.sh",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/install-companion.sh",
           "content_type": "application/x-sh"
         },
         {
           "name": "install.ps1",
           "size": 6890,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/install.ps1",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/install.ps1",
           "content_type": "application/octet-stream"
         },
         {
           "name": "install.sh",
           "size": 21457,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/install.sh",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/install.sh",
           "content_type": "application/x-sh"
         },
         {
-          "name": "mydouyin-0.3.10-1.x86_64.rpm",
-          "size": 18810656,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-1.x86_64.rpm",
+          "name": "mydouyin-0.3.11-to-0.3.12-darwin-amd64.delta",
+          "size": 2754515,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.11-to-0.3.12-darwin-amd64.delta",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "name": "mydouyin-0.3.11-to-0.3.12-darwin-arm64.delta",
+          "size": 2384659,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.11-to-0.3.12-darwin-arm64.delta",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "name": "mydouyin-0.3.11-to-0.3.12-linux-amd64.delta",
+          "size": 2059389,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.11-to-0.3.12-linux-amd64.delta",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "name": "mydouyin-0.3.11-to-0.3.12-windows-amd64.delta",
+          "size": 2476927,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.11-to-0.3.12-windows-amd64.delta",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "name": "mydouyin-0.3.11-to-0.3.12-windows-arm64.delta",
+          "size": 2103489,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.11-to-0.3.12-windows-arm64.delta",
+          "content_type": "application/octet-stream"
+        },
+        {
+          "name": "mydouyin-0.3.12-1.x86_64.rpm",
+          "size": 18944030,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-1.x86_64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "mydouyin-0.3.10-amd64.dmg",
-          "size": 16417792,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-amd64.dmg",
+          "name": "mydouyin-0.3.12-amd64.dmg",
+          "size": 16451584,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-amd64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "mydouyin-0.3.10-arm64.dmg",
-          "size": 13691392,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-arm64.dmg",
+          "name": "mydouyin-0.3.12-arm64.dmg",
+          "size": 13812736,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-arm64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "mydouyin-0.3.10-darwin-amd64.tar.gz",
-          "size": 20128796,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-darwin-amd64.tar.gz",
+          "name": "mydouyin-0.3.12-darwin-amd64.tar.gz",
+          "size": 20265341,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-darwin-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.10-darwin-arm64.tar.gz",
-          "size": 18045083,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-darwin-arm64.tar.gz",
+          "name": "mydouyin-0.3.12-darwin-arm64.tar.gz",
+          "size": 18170532,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-darwin-arm64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.10-linux-amd64.tar.gz",
-          "size": 18991562,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-linux-amd64.tar.gz",
+          "name": "mydouyin-0.3.12-linux-amd64.tar.gz",
+          "size": 19124968,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-linux-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.10-windows-amd64.tar.gz",
-          "size": 19500976,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-windows-amd64.tar.gz",
+          "name": "mydouyin-0.3.12-windows-amd64.tar.gz",
+          "size": 19645346,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-windows-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.10-windows-arm64.tar.gz",
-          "size": 17419096,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.10-windows-arm64.tar.gz",
+          "name": "mydouyin-0.3.12-windows-arm64.tar.gz",
+          "size": 17554311,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-0.3.12-windows-arm64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.9-to-0.3.10-darwin-amd64.delta",
-          "size": 2944935,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.9-to-0.3.10-darwin-amd64.delta",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "mydouyin-0.3.9-to-0.3.10-darwin-arm64.delta",
-          "size": 2553140,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.9-to-0.3.10-darwin-arm64.delta",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "mydouyin-0.3.9-to-0.3.10-linux-amd64.delta",
-          "size": 2264643,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.9-to-0.3.10-linux-amd64.delta",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "mydouyin-0.3.9-to-0.3.10-windows-amd64.delta",
-          "size": 2716482,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.9-to-0.3.10-windows-amd64.delta",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "mydouyin-0.3.9-to-0.3.10-windows-arm64.delta",
-          "size": 2402963,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-0.3.9-to-0.3.10-windows-arm64.delta",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "mydouyin-companion-0.3.10-linux-amd64.tar.gz",
-          "size": 8508435,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-companion-0.3.10-linux-amd64.tar.gz",
+          "name": "mydouyin-companion-0.3.12-linux-amd64.tar.gz",
+          "size": 8512692,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-companion-0.3.12-linux-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-companion-0.3.10-linux-arm64.tar.gz",
-          "size": 7666017,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-companion-0.3.10-linux-arm64.tar.gz",
+          "name": "mydouyin-companion-0.3.12-linux-arm64.tar.gz",
+          "size": 7669735,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-companion-0.3.12-linux-arm64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-setup-0.3.10-amd64.exe",
-          "size": 14553679,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-setup-0.3.10-amd64.exe",
+          "name": "mydouyin-setup-0.3.12-amd64.exe",
+          "size": 14659926,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-setup-0.3.12-amd64.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "mydouyin-setup-0.3.10-arm64.exe",
-          "size": 12232095,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-setup-0.3.10-arm64.exe",
+          "name": "mydouyin-setup-0.3.12-arm64.exe",
+          "size": 12321427,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-setup-0.3.12-arm64.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "mydouyin-tv-0.3.10-arm64-v8a.apk",
-          "size": 13323873,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-tv-0.3.10-arm64-v8a.apk",
+          "name": "mydouyin-tv-0.3.12-arm64-v8a.apk",
+          "size": 13323344,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-tv-0.3.12-arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "mydouyin-tv-0.3.10-armeabi-v7a.apk",
-          "size": 13938327,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-tv-0.3.10-armeabi-v7a.apk",
+          "name": "mydouyin-tv-0.3.12-armeabi-v7a.apk",
+          "size": 13938917,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-tv-0.3.12-armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "mydouyin-tv-0.3.10-universal.apk",
-          "size": 23839504,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-tv-0.3.10-universal.apk",
+          "name": "mydouyin-tv-0.3.12-universal.apk",
+          "size": 23806514,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-tv-0.3.12-universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "mydouyin-tv-api22-0.3.10-arm64-v8a.apk",
-          "size": 13462701,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-tv-api22-0.3.10-arm64-v8a.apk",
+          "name": "mydouyin-tv-api22-0.3.12-arm64-v8a.apk",
+          "size": 13466883,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-tv-api22-0.3.12-arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "mydouyin-tv-api22-0.3.10-armeabi-v7a.apk",
-          "size": 14018900,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-tv-api22-0.3.10-armeabi-v7a.apk",
+          "name": "mydouyin-tv-api22-0.3.12-armeabi-v7a.apk",
+          "size": 14019471,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-tv-api22-0.3.12-armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "mydouyin-tv-api22-0.3.10-universal.apk",
-          "size": 24114548,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-tv-api22-0.3.10-universal.apk",
+          "name": "mydouyin-tv-api22-0.3.12-universal.apk",
+          "size": 24084786,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin-tv-api22-0.3.12-universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "MyDouyin.exe",
-          "size": 47024128,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/MyDouyin.exe",
+          "size": 47367168,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/MyDouyin.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "mydouyin_0.3.10_amd64.deb",
-          "size": 18809286,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin_0.3.10_amd64.deb",
+          "name": "mydouyin_0.3.12_amd64.deb",
+          "size": 18943196,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/mydouyin_0.3.12_amd64.deb",
           "content_type": "application/x-debian-package"
         },
         {
           "name": "SHA256SUMS",
-          "size": 2400,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/SHA256SUMS",
+          "size": 2405,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/SHA256SUMS",
           "content_type": "application/octet-stream"
         },
         {
           "name": "update-darwin-amd64.json",
-          "size": 67809,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/update-darwin-amd64.json",
+          "size": 65719,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/update-darwin-amd64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-darwin-arm64.json",
-          "size": 67809,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/update-darwin-arm64.json",
+          "size": 65719,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/update-darwin-arm64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-linux-amd64.json",
-          "size": 67807,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/update-linux-amd64.json",
+          "size": 65717,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/update-linux-amd64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-windows-amd64.json",
-          "size": 67811,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/update-windows-amd64.json",
+          "size": 65721,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/update-windows-amd64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-windows-arm64.json",
-          "size": 67811,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/update-windows-arm64.json",
+          "size": 65721,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.12/update-windows-arm64.json",
           "content_type": "application/json"
         }
       ]
@@ -1271,95 +1271,95 @@ window.GITHUB_DATA = {
       "assets": []
     },
     "Minireel/HGhub": {
-      "tag_name": "v0.0.9",
-      "name": "HGhub v0.0.9",
-      "html_url": "https://github.com/Minireel/HGhub/releases/tag/v0.0.9",
+      "tag_name": "v0.0.10",
+      "name": "HGhub v0.0.10",
+      "html_url": "https://github.com/Minireel/HGhub/releases/tag/v0.0.10",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-11T03:16:54Z",
+      "published_at": "2026-12-13T02:33:10Z",
       "assets": [
         {
-          "name": "HGhub_0.0.9_amd64.AppImage",
+          "name": "HGhub_0.0.10_amd64.AppImage",
           "size": 152111608,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_amd64.AppImage",
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_amd64.AppImage",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "HGhub_0.0.9_amd64.deb",
-          "size": 5565034,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_amd64.deb",
+          "name": "HGhub_0.0.10_amd64.deb",
+          "size": 5565386,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_amd64.deb",
           "content_type": "application/x-debian-package"
         },
         {
-          "name": "HGhub_0.0.9_arm.apk",
-          "size": 10740431,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_arm.apk",
+          "name": "HGhub_0.0.10_arm.apk",
+          "size": 10748623,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_arm.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "HGhub_0.0.9_arm64.apk",
-          "size": 14537421,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_arm64.apk",
+          "name": "HGhub_0.0.10_arm64.apk",
+          "size": 14557901,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_arm64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "HGhub_0.0.9_arm64.app.tar.gz",
-          "size": 4659002,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_arm64.app.tar.gz",
+          "name": "HGhub_0.0.10_arm64.app.tar.gz",
+          "size": 4659516,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_arm64.app.tar.gz",
           "content_type": "application/gzip"
         },
         {
-          "name": "HGhub_0.0.9_arm64.dmg",
-          "size": 4706871,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_arm64.dmg",
+          "name": "HGhub_0.0.10_arm64.dmg",
+          "size": 4707139,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_arm64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "HGhub_0.0.9_ios.ipa",
-          "size": 5917863,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_ios.ipa",
+          "name": "HGhub_0.0.10_ios.ipa",
+          "size": 5920154,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "HGhub_0.0.9_universal.app.tar.gz",
-          "size": 9706862,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_universal.app.tar.gz",
+          "name": "HGhub_0.0.10_universal.app.tar.gz",
+          "size": 9707569,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_universal.app.tar.gz",
           "content_type": "application/gzip"
         },
         {
-          "name": "HGhub_0.0.9_universal.dmg",
-          "size": 9743003,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_universal.dmg",
+          "name": "HGhub_0.0.10_universal.dmg",
+          "size": 9743884,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_universal.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "HGhub_0.0.9_x64-setup.exe",
-          "size": 3880149,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_x64-setup.exe",
+          "name": "HGhub_0.0.10_x64-setup.exe",
+          "size": 3881828,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_x64-setup.exe",
           "content_type": "application/x-msdos-program"
         },
         {
-          "name": "HGhub_0.0.9_x64.app.tar.gz",
-          "size": 5096775,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_x64.app.tar.gz",
+          "name": "HGhub_0.0.10_x64.app.tar.gz",
+          "size": 5097125,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_x64.app.tar.gz",
           "content_type": "application/gzip"
         },
         {
-          "name": "HGhub_0.0.9_x64.dmg",
-          "size": 5135297,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_x64.dmg",
+          "name": "HGhub_0.0.10_x64.dmg",
+          "size": 5136373,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_x64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "HGhub_0.0.9_x64_portable.zip",
-          "size": 4925825,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_x64_portable.zip",
+          "name": "HGhub_0.0.10_x64_portable.zip",
+          "size": 4926931,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_x64_portable.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "HGhub_0.0.9_x86_64.apk",
-          "size": 15848138,
-          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_x86_64.apk",
+          "name": "HGhub_0.0.10_x86_64.apk",
+          "size": 15868618,
+          "browser_download_url": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         }
       ]
@@ -1583,51 +1583,57 @@ window.GITHUB_DATA = {
       ]
     },
     "Three-Freezen/DeskOrder": {
-      "tag_name": "v1.2.6",
-      "name": "v1.2.6",
-      "html_url": "https://github.com/Three-Freezen/DeskOrder/releases/tag/v1.2.6",
+      "tag_name": "v1.2.7",
+      "name": "v1.2.7",
+      "html_url": "https://github.com/Three-Freezen/DeskOrder/releases/tag/v1.2.7",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-05T15:31:44Z",
+      "published_at": "2026-12-13T04:20:16Z",
       "assets": [
         {
           "name": "DeskOrder-win-MSIX.msix",
-          "size": 73677909,
-          "browser_download_url": "https://github.com/Three-Freezen/DeskOrder/releases/download/v1.2.6/DeskOrder-win-MSIX.msix",
+          "size": 73710598,
+          "browser_download_url": "https://github.com/Three-Freezen/DeskOrder/releases/download/v1.2.7/DeskOrder-win-MSIX.msix",
           "content_type": "application/octet-stream"
         },
         {
           "name": "DeskOrder-win-Portable.zip",
-          "size": 75381668,
-          "browser_download_url": "https://github.com/Three-Freezen/DeskOrder/releases/download/v1.2.6/DeskOrder-win-Portable.zip",
+          "size": 75417484,
+          "browser_download_url": "https://github.com/Three-Freezen/DeskOrder/releases/download/v1.2.7/DeskOrder-win-Portable.zip",
           "content_type": "application/zip"
         },
         {
           "name": "DeskOrder-win-Setup.exe",
-          "size": 52989950,
-          "browser_download_url": "https://github.com/Three-Freezen/DeskOrder/releases/download/v1.2.6/DeskOrder-win-Setup.exe",
+          "size": 53024744,
+          "browser_download_url": "https://github.com/Three-Freezen/DeskOrder/releases/download/v1.2.7/DeskOrder-win-Setup.exe",
           "content_type": "application/x-msdownload"
         }
       ]
     },
     "mizepeng/partita": {
-      "tag_name": "v1.19.0",
-      "name": "v1.19.0",
-      "html_url": "https://github.com/mizepeng/partita/releases/tag/v1.19.0",
+      "tag_name": "v1.21.0",
+      "name": "v1.21.0",
+      "html_url": "https://github.com/mizepeng/partita/releases/tag/v1.21.0",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-11T15:56:24Z",
+      "published_at": "2026-12-13T09:54:04Z",
       "assets": [
         {
-          "name": "MyDesktop-Setup-1.19.0.exe",
-          "size": 2784952,
-          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.19.0/MyDesktop-Setup-1.19.0.exe",
+          "name": "MyDesktop-Setup-1.21.0.exe",
+          "size": 2789360,
+          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.21.0/MyDesktop-Setup-1.21.0.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "Partita-Setup-1.19.0.exe",
-          "size": 2784952,
-          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.19.0/Partita-Setup-1.19.0.exe",
+          "name": "Partita-Offline-1.21.0.exe",
+          "size": 62841800,
+          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.21.0/Partita-Offline-1.21.0.exe",
+          "content_type": "application/x-msdownload"
+        },
+        {
+          "name": "Partita-Setup-1.21.0.exe",
+          "size": 2789360,
+          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.21.0/Partita-Setup-1.21.0.exe",
           "content_type": "application/x-msdownload"
         }
       ]
@@ -1730,101 +1736,101 @@ window.GITHUB_DATA = {
     },
     "EbookFoundation/free-programming-books": null,
     "HG-ha/MTools": {
-      "tag_name": "v0.2.24",
-      "name": "MTools v0.2.24",
-      "html_url": "https://github.com/HG-ha/MTools/releases/tag/v0.2.24",
+      "tag_name": "v0.2.25",
+      "name": "MTools v0.2.25",
+      "html_url": "https://github.com/HG-ha/MTools/releases/tag/v0.2.25",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-12T20:03:21Z",
+      "published_at": "2026-12-13T04:01:23Z",
       "assets": [
         {
           "name": "MTools_Darwin_arm64.tar.gz",
-          "size": 208137210,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Darwin_arm64.tar.gz",
+          "size": 208194785,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Darwin_arm64.tar.gz",
           "content_type": "application/gzip"
         },
         {
           "name": "MTools_Linux_amd64.tar.gz",
-          "size": 229546673,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Linux_amd64.tar.gz",
+          "size": 229616055,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Linux_amd64.tar.gz",
           "content_type": "application/gzip"
         },
         {
           "name": "MTools_Linux_amd64_CUDA.tar.gz",
-          "size": 477550435,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Linux_amd64_CUDA.tar.gz",
+          "size": 477609980,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Linux_amd64_CUDA.tar.gz",
           "content_type": "application/gzip"
         },
         {
           "name": "MTools_Linux_amd64_CUDA_FULL.tar.xz",
-          "size": 1473854936,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Linux_amd64_CUDA_FULL.tar.xz",
+          "size": 1474095340,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Linux_amd64_CUDA_FULL.tar.xz",
           "content_type": "application/x-xz"
         },
         {
           "name": "MTools_Patch_Darwin_arm64.mpatch",
-          "size": 5702655,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Darwin_arm64.mpatch",
+          "size": 5763578,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Darwin_arm64.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_Patch_Linux_amd64.mpatch",
-          "size": 5686657,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Linux_amd64.mpatch",
+          "size": 5747603,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Linux_amd64.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_Patch_Linux_amd64_CUDA.mpatch",
-          "size": 5686509,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Linux_amd64_CUDA.mpatch",
+          "size": 5747533,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Linux_amd64_CUDA.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_Patch_Linux_amd64_CUDA_FULL.mpatch",
-          "size": 5686646,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Linux_amd64_CUDA_FULL.mpatch",
+          "size": 5747710,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Linux_amd64_CUDA_FULL.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_Patch_Windows_amd64.mpatch",
-          "size": 5698387,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Windows_amd64.mpatch",
+          "size": 5759181,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Windows_amd64.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_Patch_Windows_amd64_CUDA.mpatch",
-          "size": 5698461,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Windows_amd64_CUDA.mpatch",
+          "size": 5759266,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Windows_amd64_CUDA.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_Patch_Windows_amd64_CUDA_FULL.mpatch",
-          "size": 5698726,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Patch_Windows_amd64_CUDA_FULL.mpatch",
+          "size": 5759390,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Patch_Windows_amd64_CUDA_FULL.mpatch",
           "content_type": "application/octet-stream"
         },
         {
           "name": "MTools_update_manifest.json",
           "size": 4618,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_update_manifest.json",
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_update_manifest.json",
           "content_type": "application/json"
         },
         {
           "name": "MTools_Windows_amd64.zip",
-          "size": 223270979,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Windows_amd64.zip",
+          "size": 223331063,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Windows_amd64.zip",
           "content_type": "application/zip"
         },
         {
           "name": "MTools_Windows_amd64_CUDA.zip",
-          "size": 412293081,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Windows_amd64_CUDA.zip",
+          "size": 412347847,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Windows_amd64_CUDA.zip",
           "content_type": "application/zip"
         },
         {
           "name": "MTools_Windows_amd64_CUDA_FULL.zip",
-          "size": 2008884450,
-          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.24/MTools_Windows_amd64_CUDA_FULL.zip",
+          "size": 2008940203,
+          "browser_download_url": "https://github.com/HG-ha/MTools/releases/download/v0.2.25/MTools_Windows_amd64_CUDA_FULL.zip",
           "content_type": "application/zip"
         }
       ]
@@ -2947,597 +2953,525 @@ window.GITHUB_DATA = {
     "cmliu/CF-Workers-BPSUB": null,
     "eooce/Auto-login-netlib": null,
     "2dust/v2rayN": {
-      "tag_name": "8.0.4",
+      "tag_name": "8.0.5",
       "name": "",
-      "html_url": "https://github.com/2dust/v2rayN/releases/tag/8.0.4",
+      "html_url": "https://github.com/2dust/v2rayN/releases/tag/8.0.5",
       "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-11T07:41:37Z",
+      "published_at": "2026-12-13T06:33:16Z",
       "assets": [
         {
           "name": "v2rayN-linux-64-aot.zip",
-          "size": 119327018,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-aot.zip",
+          "size": 120004702,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI-update.zip",
-          "size": 50041496,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI-update.zip",
+          "size": 50076903,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI.zip",
-          "size": 131524137,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI.zip",
+          "size": 131559544,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI.zip.sig",
+          "content_type": "binary/octet-stream"
+        },
+        {
+          "name": "v2rayN-linux-64.deb",
+          "size": 88520748,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.deb",
+          "content_type": "binary/octet-stream"
+        },
+        {
+          "name": "v2rayN-linux-64.deb.sig",
+          "size": 297,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.deb.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64.zip",
-          "size": 144661612,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64.zip",
+          "size": 145391375,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-aot.zip",
-          "size": 111448000,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-aot.zip",
+          "size": 112163490,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI-update.zip",
-          "size": 47870233,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI-update.zip",
+          "size": 47905172,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI.zip",
-          "size": 123479473,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI.zip",
+          "size": 123514412,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI.zip.sig",
+          "content_type": "binary/octet-stream"
+        },
+        {
+          "name": "v2rayN-linux-arm64.deb",
+          "size": 80024180,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.deb",
+          "content_type": "binary/octet-stream"
+        },
+        {
+          "name": "v2rayN-linux-arm64.deb.sig",
+          "size": 297,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.deb.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64.zip",
-          "size": 136145746,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64.zip",
+          "size": 136907261,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayN-linux-loong64-WebAPI-update.zip",
-          "size": 44154064,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI-update.zip",
+          "name": "v2rayN-linux-rhel-64.rpm",
+          "size": 98441456,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-64.rpm",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayN-linux-loong64-WebAPI-update.zip.sig",
+          "name": "v2rayN-linux-rhel-64.rpm.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-64.rpm.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayN-linux-loong64-WebAPI.zip",
-          "size": 119033121,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI.zip",
+          "name": "v2rayN-linux-rhel-arm64.rpm",
+          "size": 92319514,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-arm64.rpm",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayN-linux-loong64-WebAPI.zip.sig",
+          "name": "v2rayN-linux-rhel-arm64.rpm.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-linux-riscv64-WebAPI-update.zip",
-          "size": 135136599,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI-update.zip",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-linux-riscv64-WebAPI-update.zip.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI-update.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-linux-riscv64-WebAPI.zip",
-          "size": 208555796,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI.zip",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-linux-riscv64-WebAPI.zip.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-arm64.rpm.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64-aot.zip",
-          "size": 119620544,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64-aot.zip",
+          "size": 120583031,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.dmg",
-          "size": 144905632,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.dmg",
+          "size": 145902000,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.dmg",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.dmg.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.dmg.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.dmg.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.zip",
-          "size": 147208339,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.zip",
+          "size": 148219495,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64-aot.zip",
-          "size": 112729195,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64-aot.zip",
+          "size": 113694771,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.dmg",
-          "size": 137719231,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.dmg",
+          "size": 138692679,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.dmg",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.dmg.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.dmg.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.dmg.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.zip",
-          "size": 139728674,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.zip",
+          "size": 140739895,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-public-key.asc",
           "size": 547,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-public-key.asc",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-public-key.asc",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop-aot.zip",
-          "size": 119325147,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop-aot.zip",
+          "size": 120312315,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop-aot.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-64-desktop.exe",
-          "size": 129055033,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.exe",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-64-desktop.exe.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.exe.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop.zip",
-          "size": 146871587,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.zip",
+          "size": 147902262,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI-update.zip",
-          "size": 57419135,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI-update.zip",
+          "size": 58213814,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI.zip",
-          "size": 140872375,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI.zip",
+          "size": 166587702,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-64.exe",
-          "size": 128000489,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.exe",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-64.exe.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.exe.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64.zip",
-          "size": 170038994,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.zip",
+          "size": 170824260,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-86-desktop.exe",
-          "size": 119394301,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.exe",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-86-desktop.exe.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.exe.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86-desktop.zip",
-          "size": 147351741,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.zip",
+          "size": 155204821,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86-desktop.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86-desktop.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-86.exe",
-          "size": 117620357,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.exe",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-86.exe.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.exe.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86-desktop.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86.zip",
-          "size": 142266351,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.zip",
+          "size": 168675690,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop-aot.zip",
-          "size": 110143532,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop-aot.zip",
+          "size": 110988002,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop-aot.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-arm64-desktop.exe",
-          "size": 121270853,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.exe",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-arm64-desktop.exe.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.exe.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop.zip",
-          "size": 137173029,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.zip",
+          "size": 138058167,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI-update.zip",
-          "size": 54957947,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI-update.zip",
+          "size": 55530766,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI.zip",
-          "size": 131297154,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI.zip",
+          "size": 155402837,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI.zip.sig",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-arm64.exe",
-          "size": 116279951,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.exe",
-          "content_type": "binary/octet-stream"
-        },
-        {
-          "name": "v2rayN-windows-arm64.exe.sig",
-          "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.exe.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64.zip",
-          "size": 157296713,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.zip",
+          "size": 157854138,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "WebAPI-update.json",
-          "size": 1723,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/WebAPI-update.json",
+          "size": 1182,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/WebAPI-update.json",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "WebAPI-update.json.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/WebAPI-update.json.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/WebAPI-update.json.sig",
           "content_type": "binary/octet-stream"
         }
       ]
     },
     "2dust/v2rayNG": {
-      "tag_name": "2.4.5",
+      "tag_name": "2.4.6",
       "name": "",
-      "html_url": "https://github.com/2dust/v2rayNG/releases/tag/2.4.5",
+      "html_url": "https://github.com/2dust/v2rayNG/releases/tag/2.4.6",
       "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-05T10:32:15Z",
+      "published_at": "2026-12-13T07:33:26Z",
       "assets": [
         {
           "name": "v2rayN-public-key.asc",
           "size": 547,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayN-public-key.asc",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayN-public-key.asc",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_arm64-v8a.apk",
-          "size": 34529361,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_arm64-v8a.apk",
+          "name": "v2rayNG_2.4.6-fdroid_arm64-v8a.apk",
+          "size": 34785563,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_arm64-v8a.apk.sig",
+          "name": "v2rayNG_2.4.6-fdroid_arm64-v8a.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_arm64-v8a.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_arm64-v8a.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_armeabi-v7a.apk",
-          "size": 35112615,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_armeabi-v7a.apk",
+          "name": "v2rayNG_2.4.6-fdroid_armeabi-v7a.apk",
+          "size": 35369773,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_armeabi-v7a.apk.sig",
+          "name": "v2rayNG_2.4.6-fdroid_armeabi-v7a.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_armeabi-v7a.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_armeabi-v7a.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_universal.apk",
-          "size": 75258010,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_universal.apk",
+          "name": "v2rayNG_2.4.6-fdroid_universal.apk",
+          "size": 75524288,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_universal.apk.sig",
+          "name": "v2rayNG_2.4.6-fdroid_universal.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_universal.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_universal.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_x86.apk",
-          "size": 36169015,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_x86.apk",
+          "name": "v2rayNG_2.4.6-fdroid_x86.apk",
+          "size": 36427817,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_x86.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_x86.apk.sig",
+          "name": "v2rayNG_2.4.6-fdroid_x86.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_x86.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_x86.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_x86_64.apk",
-          "size": 35624116,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_x86_64.apk",
+          "name": "v2rayNG_2.4.6-fdroid_x86_64.apk",
+          "size": 35881526,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5-fdroid_x86_64.apk.sig",
+          "name": "v2rayNG_2.4.6-fdroid_x86_64.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5-fdroid_x86_64.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6-fdroid_x86_64.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5_arm64-v8a.apk",
-          "size": 34529073,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_arm64-v8a.apk",
+          "name": "v2rayNG_2.4.6_arm64-v8a.apk",
+          "size": 34785463,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5_arm64-v8a.apk.sig",
+          "name": "v2rayNG_2.4.6_arm64-v8a.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_arm64-v8a.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_arm64-v8a.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5_armeabi-v7a.apk",
-          "size": 35112327,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_armeabi-v7a.apk",
+          "name": "v2rayNG_2.4.6_armeabi-v7a.apk",
+          "size": 35369669,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5_armeabi-v7a.apk.sig",
+          "name": "v2rayNG_2.4.6_armeabi-v7a.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_armeabi-v7a.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_armeabi-v7a.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5_universal.apk",
-          "size": 75257718,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_universal.apk",
+          "name": "v2rayNG_2.4.6_universal.apk",
+          "size": 75524188,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5_universal.apk.sig",
+          "name": "v2rayNG_2.4.6_universal.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_universal.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_universal.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5_x86.apk",
-          "size": 36168723,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_x86.apk",
+          "name": "v2rayNG_2.4.6_x86.apk",
+          "size": 36427717,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_x86.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5_x86.apk.sig",
+          "name": "v2rayNG_2.4.6_x86.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_x86.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_x86.apk.sig",
           "content_type": "binary/octet-stream"
         },
         {
-          "name": "v2rayNG_2.4.5_x86_64.apk",
-          "size": 35623828,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_x86_64.apk",
+          "name": "v2rayNG_2.4.6_x86_64.apk",
+          "size": 35881422,
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "v2rayNG_2.4.5_x86_64.apk.sig",
+          "name": "v2rayNG_2.4.6_x86_64.apk.sig",
           "size": 171,
-          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_x86_64.apk.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayNG/releases/download/2.4.6/v2rayNG_2.4.6_x86_64.apk.sig",
           "content_type": "binary/octet-stream"
         }
       ]
@@ -3555,71 +3489,71 @@ window.GITHUB_DATA = {
     },
     "FongMi/TV": null,
     "KaringX/karing": {
-      "tag_name": "v1.2.27.3013",
-      "name": "v1.2.27.3013",
-      "html_url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3013",
+      "tag_name": "v1.2.28.3100",
+      "name": "v1.2.28.3100",
+      "html_url": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-12T03:26:50Z",
+      "published_at": "2026-12-13T10:06:37Z",
       "assets": [
         {
-          "name": "karing_1.2.27.3013_android_arm.apk",
-          "size": 108221006,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm.apk",
+          "name": "karing_1.2.28.3100_android_arm.apk",
+          "size": 108211178,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "karing_1.2.27.3013_android_arm64-v8a.apk",
-          "size": 61655386,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm64-v8a.apk",
+          "name": "karing_1.2.28.3100_android_arm64-v8a.apk",
+          "size": 61647250,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "karing_1.2.27.3013_android_armeabi-v7a.apk",
-          "size": 62085564,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_armeabi-v7a.apk",
+          "name": "karing_1.2.28.3100_android_armeabi-v7a.apk",
+          "size": 62081736,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "karing_1.2.27.3013_linux_amd64.AppImage",
-          "size": 73685496,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.AppImage",
+          "name": "karing_1.2.28.3100_linux_amd64.AppImage",
+          "size": 73677304,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.AppImage",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "karing_1.2.27.3013_linux_amd64.deb",
-          "size": 50926314,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.deb",
+          "name": "karing_1.2.28.3100_linux_amd64.deb",
+          "size": 50923412,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.deb",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "karing_1.2.27.3013_linux_amd64.rpm",
-          "size": 62919771,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.rpm",
+          "name": "karing_1.2.28.3100_linux_amd64.rpm",
+          "size": 62916993,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.rpm",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "karing_1.2.27.3013_macos_universal.dmg",
-          "size": 121490968,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_macos_universal.dmg",
+          "name": "karing_1.2.28.3100_macos_universal.dmg",
+          "size": 121489913,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.dmg",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "karing_1.2.27.3013_macos_universal.pkg",
-          "size": 124636148,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_macos_universal.pkg",
+          "name": "karing_1.2.28.3100_macos_universal.pkg",
+          "size": 122280816,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.pkg",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "karing_1.2.27.3013_windows_x64.exe",
-          "size": 52406669,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_windows_x64.exe",
+          "name": "karing_1.2.28.3100_windows_x64.exe",
+          "size": 52417846,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "karing_1.2.27.3013_windows_x64.zip",
-          "size": 75626190,
-          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_windows_x64.zip",
+          "name": "karing_1.2.28.3100_windows_x64.zip",
+          "size": 75623047,
+          "browser_download_url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.zip",
           "content_type": "application/x-zip-compressed"
         }
       ]
