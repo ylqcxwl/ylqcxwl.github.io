@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-17T12:27:13.652416+00:00",
+  "generatedAt": "2026-12-17T21:48:53.343754+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 25181,
+      "stargazers_count": 25245,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T12:25:33Z",
+      "updated_at": "2026-12-17T21:39:54Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 1311,
+      "stargazers_count": 1324,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T11:24:19Z",
+      "updated_at": "2026-12-17T19:22:54Z",
       "private": false
     },
     {
@@ -191,9 +191,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 5025,
+      "stargazers_count": 5069,
       "language": "Go",
-      "updated_at": "2026-12-17T12:25:13Z",
+      "updated_at": "2026-12-17T21:32:30Z",
       "private": false
     },
     {
@@ -211,9 +211,9 @@ window.GITHUB_DATA = {
       "full_name": "linjiejim/ohmwork",
       "html_url": "https://github.com/linjiejim/ohmwork",
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "stargazers_count": 1738,
+      "stargazers_count": 1742,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T10:43:55Z",
+      "updated_at": "2026-12-17T19:16:41Z",
       "private": false
     },
     {
@@ -221,9 +221,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 14312,
+      "stargazers_count": 14327,
       "language": "Rust",
-      "updated_at": "2026-12-17T11:54:54Z",
+      "updated_at": "2026-12-17T21:47:18Z",
       "private": false
     },
     {
@@ -231,9 +231,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 7164,
+      "stargazers_count": 7184,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T12:12:51Z",
+      "updated_at": "2026-12-17T21:46:34Z",
       "private": false
     },
     {
@@ -251,9 +251,9 @@ window.GITHUB_DATA = {
       "full_name": "chadyi/StudyOnTV",
       "html_url": "https://github.com/chadyi/StudyOnTV",
       "description": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
-      "stargazers_count": 2004,
+      "stargazers_count": 2005,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T09:22:05Z",
+      "updated_at": "2026-12-17T18:14:08Z",
       "private": false
     },
     {
@@ -261,9 +261,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 10039,
+      "stargazers_count": 10060,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T11:58:58Z",
+      "updated_at": "2026-12-17T21:00:38Z",
       "private": false
     },
     {
@@ -271,9 +271,9 @@ window.GITHUB_DATA = {
       "full_name": "Liset999/ZenDesktop",
       "html_url": "https://github.com/Liset999/ZenDesktop",
       "description": "A ultra-lightweight, high-performance Windows desktop and taskbar enhancement utility with a native C++ Windhawk mod and a standalone tray daemon.",
-      "stargazers_count": 1013,
+      "stargazers_count": 1014,
       "language": "C++",
-      "updated_at": "2026-12-17T09:10:50Z",
+      "updated_at": "2026-12-17T18:32:55Z",
       "private": false
     },
     {
@@ -301,9 +301,9 @@ window.GITHUB_DATA = {
       "full_name": "JosefNemec/Playnite",
       "html_url": "https://github.com/JosefNemec/Playnite",
       "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
-      "stargazers_count": 14762,
+      "stargazers_count": 14767,
       "language": "C#",
-      "updated_at": "2026-12-17T10:48:46Z",
+      "updated_at": "2026-12-17T21:24:43Z",
       "private": false
     },
     {
@@ -311,9 +311,9 @@ window.GITHUB_DATA = {
       "full_name": "roxycon-dev/Ciallo-Reader",
       "html_url": "https://github.com/roxycon-dev/Ciallo-Reader",
       "description": "Android 小说、漫画与电子书阅读器；支持 TXT、EPUB、CBZ、本地书架、多源搜索、下载与离线阅读。 Android novel, manga & ebook reader.",
-      "stargazers_count": 654,
+      "stargazers_count": 657,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T08:55:31Z",
+      "updated_at": "2026-12-17T19:33:39Z",
       "private": false
     },
     {
@@ -321,9 +321,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 25050,
+      "stargazers_count": 25078,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T11:59:35Z",
+      "updated_at": "2026-12-17T21:39:59Z",
       "private": false
     },
     {
@@ -331,9 +331,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 403915,
+      "stargazers_count": 403941,
       "language": "Python",
-      "updated_at": "2026-12-17T11:41:22Z",
+      "updated_at": "2026-12-17T21:42:25Z",
       "private": false
     },
     {
@@ -351,9 +351,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 41186,
+      "stargazers_count": 41240,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T12:21:50Z",
+      "updated_at": "2026-12-17T21:15:57Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 15240,
+      "stargazers_count": 15272,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T12:11:33Z",
+      "updated_at": "2026-12-17T21:46:19Z",
       "private": false
     },
     {
@@ -371,9 +371,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 11038,
+      "stargazers_count": 11055,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T12:03:52Z",
+      "updated_at": "2026-12-17T21:27:26Z",
       "private": false
     },
     {
@@ -383,7 +383,7 @@ window.GITHUB_DATA = {
       "description": "Codex Dream Skin",
       "stargazers_count": 15588,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T09:37:20Z",
+      "updated_at": "2026-12-17T15:18:47Z",
       "private": false
     },
     {
@@ -391,9 +391,9 @@ window.GITHUB_DATA = {
       "full_name": "PDFCraftTool/pdfcraft",
       "html_url": "https://github.com/PDFCraftTool/pdfcraft",
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
-      "stargazers_count": 10011,
+      "stargazers_count": 10012,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T10:40:41Z",
+      "updated_at": "2026-12-17T20:27:14Z",
       "private": false
     },
     {
@@ -401,9 +401,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3391,
+      "stargazers_count": 3393,
       "language": "Dart",
-      "updated_at": "2026-12-17T10:45:49Z",
+      "updated_at": "2026-12-17T17:31:50Z",
       "private": false
     },
     {
@@ -411,9 +411,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 50900,
+      "stargazers_count": 50919,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T12:00:02Z",
+      "updated_at": "2026-12-17T19:49:42Z",
       "private": false
     },
     {
@@ -431,9 +431,9 @@ window.GITHUB_DATA = {
       "full_name": "mihonapp/mihon",
       "html_url": "https://github.com/mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
-      "stargazers_count": 26271,
+      "stargazers_count": 26280,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T12:18:19Z",
+      "updated_at": "2026-12-17T20:06:09Z",
       "private": false
     },
     {
@@ -441,9 +441,9 @@ window.GITHUB_DATA = {
       "full_name": "dorianborian/sesame-robot",
       "html_url": "https://github.com/dorianborian/sesame-robot",
       "description": "An open and affordable mini quadruped robot based on ESP32.",
-      "stargazers_count": 5354,
+      "stargazers_count": 5355,
       "language": "C",
-      "updated_at": "2026-12-17T11:57:29Z",
+      "updated_at": "2026-12-17T19:35:50Z",
       "private": false
     },
     {
@@ -461,9 +461,9 @@ window.GITHUB_DATA = {
       "full_name": "imzyb/MiSub",
       "html_url": "https://github.com/imzyb/MiSub",
       "description": "测试站，密码admin123",
-      "stargazers_count": 2729,
+      "stargazers_count": 2730,
       "language": "JavaScript",
-      "updated_at": "2026-12-16T19:36:48Z",
+      "updated_at": "2026-12-17T12:32:45Z",
       "private": false
     },
     {
@@ -481,9 +481,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 67246,
+      "stargazers_count": 67279,
       "language": "Java",
-      "updated_at": "2026-12-17T12:06:26Z",
+      "updated_at": "2026-12-17T21:22:15Z",
       "private": false
     },
     {
@@ -491,9 +491,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22633,
+      "stargazers_count": 22644,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T11:41:26Z",
+      "updated_at": "2026-12-17T17:47:06Z",
       "private": false
     },
     {
@@ -501,9 +501,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 46507,
+      "stargazers_count": 46522,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T12:22:20Z",
+      "updated_at": "2026-12-17T20:03:27Z",
       "private": false
     },
     {
@@ -511,9 +511,9 @@ window.GITHUB_DATA = {
       "full_name": "sipeter/CloneTTS",
       "html_url": "https://github.com/sipeter/CloneTTS",
       "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
-      "stargazers_count": 952,
+      "stargazers_count": 953,
       "language": "",
-      "updated_at": "2026-12-17T09:01:28Z",
+      "updated_at": "2026-12-17T17:28:14Z",
       "private": false
     },
     {
@@ -521,9 +521,9 @@ window.GITHUB_DATA = {
       "full_name": "byJoey/cfnew",
       "html_url": "https://github.com/byJoey/cfnew",
       "description": "",
-      "stargazers_count": 16937,
+      "stargazers_count": 16936,
       "language": "Python",
-      "updated_at": "2026-12-17T09:53:14Z",
+      "updated_at": "2026-12-17T13:10:04Z",
       "private": false
     },
     {
@@ -591,9 +591,9 @@ window.GITHUB_DATA = {
       "full_name": "obsidianmd/obsidian-releases",
       "html_url": "https://github.com/obsidianmd/obsidian-releases",
       "description": "Community plugins list, theme list, and releases of Obsidian.",
-      "stargazers_count": 24263,
+      "stargazers_count": 24266,
       "language": "",
-      "updated_at": "2026-12-17T11:58:46Z",
+      "updated_at": "2026-12-17T20:59:33Z",
       "private": false
     },
     {
@@ -601,9 +601,9 @@ window.GITHUB_DATA = {
       "full_name": "desktop/desktop",
       "html_url": "https://github.com/desktop/desktop",
       "description": "Focus on what matters instead of fighting with Git.",
-      "stargazers_count": 22244,
+      "stargazers_count": 22249,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T11:10:04Z",
+      "updated_at": "2026-12-17T19:48:18Z",
       "private": false
     },
     {
@@ -631,9 +631,9 @@ window.GITHUB_DATA = {
       "full_name": "free-nodes/v2rayfree",
       "html_url": "https://github.com/free-nodes/v2rayfree",
       "description": "免费节点、免费v2ray节点、最新公益免费v2ray节点订阅地址、免费v2ray节点每日更新、免费ss/v2ray/trojan节点、freefq ",
-      "stargazers_count": 15936,
+      "stargazers_count": 15941,
       "language": "",
-      "updated_at": "2026-12-17T12:06:49Z",
+      "updated_at": "2026-12-17T19:11:48Z",
       "private": false
     },
     {
@@ -641,9 +641,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/CF-Workers-BPSUB",
       "html_url": "https://github.com/cmliu/CF-Workers-BPSUB",
       "description": "Snipaste 节点订阅生成器",
-      "stargazers_count": 514,
+      "stargazers_count": 515,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T08:39:50Z",
+      "updated_at": "2026-12-17T14:40:39Z",
       "private": false
     },
     {
@@ -661,9 +661,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 123034,
+      "stargazers_count": 123065,
       "language": "C#",
-      "updated_at": "2026-12-17T12:18:15Z",
+      "updated_at": "2026-12-17T21:39:28Z",
       "private": false
     },
     {
@@ -671,9 +671,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayNG",
       "html_url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stargazers_count": 67914,
+      "stargazers_count": 67943,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T12:22:40Z",
+      "updated_at": "2026-12-17T21:39:27Z",
       "private": false
     },
     {
@@ -681,9 +681,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 211482,
+      "stargazers_count": 211505,
       "language": "Markdown",
-      "updated_at": "2026-12-17T12:03:35Z",
+      "updated_at": "2026-12-17T21:25:06Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11135,
+      "stargazers_count": 11138,
       "language": "Java",
-      "updated_at": "2026-12-17T12:20:35Z",
+      "updated_at": "2026-12-17T18:12:58Z",
       "private": false
     },
     {
@@ -721,9 +721,9 @@ window.GITHUB_DATA = {
       "full_name": "KaringX/karing",
       "html_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "stargazers_count": 16665,
+      "stargazers_count": 16679,
       "language": "Dart",
-      "updated_at": "2026-12-17T10:13:56Z",
+      "updated_at": "2026-12-17T20:23:42Z",
       "private": false
     },
     {
@@ -731,9 +731,9 @@ window.GITHUB_DATA = {
       "full_name": "Jsnzkpg/Jsnzkpg",
       "html_url": "https://github.com/Jsnzkpg/Jsnzkpg",
       "description": "已持续维护5年多，每天都会检测可用性，全网质量最高的免费节点订阅，魔鬼式筛选出高质量的免费节点，shadowrocket丨stash丨singbox丨clash丨karing丨hiddify丨mihomo丨clashmi丨ClashMeta丨FIClash丨Surfboard",
-      "stargazers_count": 4521,
+      "stargazers_count": 4526,
       "language": "",
-      "updated_at": "2026-12-17T11:59:20Z",
+      "updated_at": "2026-12-17T19:48:58Z",
       "private": false
     },
     {
@@ -741,9 +741,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 146979,
+      "stargazers_count": 147038,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T11:45:19Z",
+      "updated_at": "2026-12-17T21:46:52Z",
       "private": false
     },
     {
@@ -751,9 +751,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/Release",
       "html_url": "https://github.com/FongMi/Release",
       "description": "",
-      "stargazers_count": 8029,
+      "stargazers_count": 8035,
       "language": "",
-      "updated_at": "2026-12-17T10:36:50Z",
+      "updated_at": "2026-12-17T17:31:56Z",
       "private": false
     },
     {
@@ -761,9 +761,9 @@ window.GITHUB_DATA = {
       "full_name": "SagerNet/sing-box",
       "html_url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
-      "stargazers_count": 41006,
+      "stargazers_count": 41013,
       "language": "Go",
-      "updated_at": "2026-12-17T12:07:11Z",
+      "updated_at": "2026-12-17T19:25:15Z",
       "private": false
     },
     {
@@ -773,7 +773,7 @@ window.GITHUB_DATA = {
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
       "stargazers_count": 23729,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T12:18:18Z",
+      "updated_at": "2026-12-17T16:32:56Z",
       "private": false
     },
     {
@@ -791,9 +791,9 @@ window.GITHUB_DATA = {
       "full_name": "fanmingming/live",
       "html_url": "https://github.com/fanmingming/live",
       "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
-      "stargazers_count": 29168,
+      "stargazers_count": 29173,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T10:12:02Z",
+      "updated_at": "2026-12-17T17:55:54Z",
       "private": false
     },
     {
@@ -811,9 +811,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 51611,
+      "stargazers_count": 51637,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T11:57:42Z",
+      "updated_at": "2026-12-17T19:25:56Z",
       "private": false
     },
     {
@@ -841,9 +841,9 @@ window.GITHUB_DATA = {
       "full_name": "Sle2p/AniCh",
       "html_url": "https://github.com/Sle2p/AniCh",
       "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "stargazers_count": 9409,
+      "stargazers_count": 9417,
       "language": "Dart",
-      "updated_at": "2026-12-17T12:23:12Z",
+      "updated_at": "2026-12-17T17:47:21Z",
       "private": false
     },
     {
@@ -851,9 +851,9 @@ window.GITHUB_DATA = {
       "full_name": "lizongying/my-tv",
       "html_url": "https://github.com/lizongying/my-tv",
       "description": "我的电视 电视直播软件，安装即可使用",
-      "stargazers_count": 31954,
+      "stargazers_count": 31953,
       "language": "C",
-      "updated_at": "2026-12-17T08:31:42Z",
+      "updated_at": "2026-12-17T17:12:55Z",
       "private": false
     },
     {
@@ -861,9 +861,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 165354,
+      "stargazers_count": 165437,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T12:25:13Z",
+      "updated_at": "2026-12-17T20:03:11Z",
       "private": false
     },
     {
@@ -871,9 +871,9 @@ window.GITHUB_DATA = {
       "full_name": "suxuang/myIPTV",
       "html_url": "https://github.com/suxuang/myIPTV",
       "description": "【典藏版】高清直播源涵盖几乎所有卫视节目，内置完美台标加节目预告",
-      "stargazers_count": 5169,
+      "stargazers_count": 5170,
       "language": "",
-      "updated_at": "2026-12-17T09:21:19Z",
+      "updated_at": "2026-12-17T20:10:40Z",
       "private": false
     },
     {
@@ -1041,185 +1041,185 @@ window.GITHUB_DATA = {
       ]
     },
     "margbug01/MyDouyin": {
-      "tag_name": "v0.3.21",
-      "name": "MyDouyin v0.3.21",
-      "html_url": "https://github.com/margbug01/MyDouyin/releases/tag/v0.3.21",
+      "tag_name": "v0.3.22",
+      "name": "MyDouyin v0.3.22",
+      "html_url": "https://github.com/margbug01/MyDouyin/releases/tag/v0.3.22",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-17T04:17:13Z",
+      "published_at": "2026-12-17T13:44:56Z",
       "assets": [
         {
           "name": "companion-latest.json",
           "size": 456,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/companion-latest.json",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/companion-latest.json",
           "content_type": "application/json"
         },
         {
           "name": "install-companion.sh",
           "size": 8613,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/install-companion.sh",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/install-companion.sh",
           "content_type": "application/x-sh"
         },
         {
           "name": "install.ps1",
           "size": 6890,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/install.ps1",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/install.ps1",
           "content_type": "application/octet-stream"
         },
         {
           "name": "install.sh",
           "size": 21457,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/install.sh",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/install.sh",
           "content_type": "application/x-sh"
         },
         {
-          "name": "mydouyin-0.3.20-to-0.3.21-darwin-amd64.delta",
-          "size": 3617824,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.20-to-0.3.21-darwin-amd64.delta",
+          "name": "mydouyin-0.3.21-to-0.3.22-darwin-amd64.delta",
+          "size": 3464015,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.21-to-0.3.22-darwin-amd64.delta",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "mydouyin-0.3.20-to-0.3.21-darwin-arm64.delta",
-          "size": 3102217,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.20-to-0.3.21-darwin-arm64.delta",
+          "name": "mydouyin-0.3.21-to-0.3.22-darwin-arm64.delta",
+          "size": 3122561,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.21-to-0.3.22-darwin-arm64.delta",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "mydouyin-0.3.20-to-0.3.21-linux-amd64.delta",
-          "size": 2888551,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.20-to-0.3.21-linux-amd64.delta",
+          "name": "mydouyin-0.3.21-to-0.3.22-linux-amd64.delta",
+          "size": 2856548,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.21-to-0.3.22-linux-amd64.delta",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "mydouyin-0.3.20-to-0.3.21-windows-amd64.delta",
-          "size": 3249762,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.20-to-0.3.21-windows-amd64.delta",
+          "name": "mydouyin-0.3.21-to-0.3.22-windows-amd64.delta",
+          "size": 3078627,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.21-to-0.3.22-windows-amd64.delta",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "mydouyin-0.3.20-to-0.3.21-windows-arm64.delta",
-          "size": 2827226,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.20-to-0.3.21-windows-arm64.delta",
+          "name": "mydouyin-0.3.21-to-0.3.22-windows-arm64.delta",
+          "size": 2703433,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.21-to-0.3.22-windows-arm64.delta",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "mydouyin-0.3.21-1.x86_64.rpm",
-          "size": 20370118,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-1.x86_64.rpm",
+          "name": "mydouyin-0.3.22-1.x86_64.rpm",
+          "size": 20480773,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-1.x86_64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "mydouyin-0.3.21-amd64.dmg",
-          "size": 17570304,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-amd64.dmg",
+          "name": "mydouyin-0.3.22-amd64.dmg",
+          "size": 17811968,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-amd64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "mydouyin-0.3.21-arm64.dmg",
-          "size": 14829056,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-arm64.dmg",
+          "name": "mydouyin-0.3.22-arm64.dmg",
+          "size": 15073280,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-arm64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "mydouyin-0.3.21-darwin-amd64.tar.gz",
-          "size": 21766977,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-darwin-amd64.tar.gz",
+          "name": "mydouyin-0.3.22-darwin-amd64.tar.gz",
+          "size": 21876091,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-darwin-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.21-darwin-arm64.tar.gz",
-          "size": 19532633,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-darwin-arm64.tar.gz",
+          "name": "mydouyin-0.3.22-darwin-arm64.tar.gz",
+          "size": 19636961,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-darwin-arm64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.21-linux-amd64.tar.gz",
-          "size": 20551197,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-linux-amd64.tar.gz",
+          "name": "mydouyin-0.3.22-linux-amd64.tar.gz",
+          "size": 20661858,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-linux-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.21-windows-amd64.tar.gz",
-          "size": 21064817,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-windows-amd64.tar.gz",
+          "name": "mydouyin-0.3.22-windows-amd64.tar.gz",
+          "size": 21192253,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-windows-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-0.3.21-windows-arm64.tar.gz",
-          "size": 18828796,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-0.3.21-windows-arm64.tar.gz",
+          "name": "mydouyin-0.3.22-windows-arm64.tar.gz",
+          "size": 18934104,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-0.3.22-windows-arm64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-companion-0.3.21-linux-amd64.tar.gz",
-          "size": 8945730,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-companion-0.3.21-linux-amd64.tar.gz",
+          "name": "mydouyin-companion-0.3.22-linux-amd64.tar.gz",
+          "size": 8962502,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-companion-0.3.22-linux-amd64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-companion-0.3.21-linux-arm64.tar.gz",
-          "size": 8070136,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-companion-0.3.21-linux-arm64.tar.gz",
+          "name": "mydouyin-companion-0.3.22-linux-arm64.tar.gz",
+          "size": 8091834,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-companion-0.3.22-linux-arm64.tar.gz",
           "content_type": "application/x-gtar"
         },
         {
-          "name": "mydouyin-setup-0.3.21-amd64.exe",
-          "size": 15706592,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-setup-0.3.21-amd64.exe",
+          "name": "mydouyin-setup-0.3.22-amd64.exe",
+          "size": 15792286,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-setup-0.3.22-amd64.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "mydouyin-setup-0.3.21-arm64.exe",
-          "size": 13201299,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin-setup-0.3.21-arm64.exe",
+          "name": "mydouyin-setup-0.3.22-arm64.exe",
+          "size": 13275512,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin-setup-0.3.22-arm64.exe",
           "content_type": "application/x-msdownload"
         },
         {
           "name": "MyDouyin.exe",
-          "size": 50758144,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/MyDouyin.exe",
+          "size": 51048448,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/MyDouyin.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "mydouyin_0.3.21_amd64.deb",
-          "size": 20368932,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/mydouyin_0.3.21_amd64.deb",
+          "name": "mydouyin_0.3.22_amd64.deb",
+          "size": 20479540,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/mydouyin_0.3.22_amd64.deb",
           "content_type": "application/x-debian-package"
         },
         {
           "name": "SHA256SUMS",
           "size": 1789,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/SHA256SUMS",
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/SHA256SUMS",
           "content_type": "application/octet-stream"
         },
         {
           "name": "update-darwin-amd64.json",
-          "size": 69155,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/update-darwin-amd64.json",
+          "size": 68409,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/update-darwin-amd64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-darwin-arm64.json",
-          "size": 69155,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/update-darwin-arm64.json",
+          "size": 68409,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/update-darwin-arm64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-linux-amd64.json",
-          "size": 69153,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/update-linux-amd64.json",
+          "size": 68407,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/update-linux-amd64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-windows-amd64.json",
-          "size": 69157,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/update-windows-amd64.json",
+          "size": 68411,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/update-windows-amd64.json",
           "content_type": "application/json"
         },
         {
           "name": "update-windows-arm64.json",
-          "size": 69157,
-          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.21/update-windows-arm64.json",
+          "size": 68411,
+          "browser_download_url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.22/update-windows-arm64.json",
           "content_type": "application/json"
         }
       ]
@@ -1575,29 +1575,29 @@ window.GITHUB_DATA = {
       ]
     },
     "mizepeng/partita": {
-      "tag_name": "v1.22.0",
-      "name": "v1.22.0",
-      "html_url": "https://github.com/mizepeng/partita/releases/tag/v1.22.0",
+      "tag_name": "v1.23.0",
+      "name": "v1.23.0",
+      "html_url": "https://github.com/mizepeng/partita/releases/tag/v1.23.0",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-16T23:38:53Z",
+      "published_at": "2026-12-17T16:32:49Z",
       "assets": [
         {
-          "name": "MyDesktop-Setup-1.22.0.exe",
-          "size": 6654024,
-          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.22.0/MyDesktop-Setup-1.22.0.exe",
+          "name": "MyDesktop-Setup-1.23.0.exe",
+          "size": 8347888,
+          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.23.0/MyDesktop-Setup-1.23.0.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "Partita-Offline-1.22.0.exe",
-          "size": 66709104,
-          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.22.0/Partita-Offline-1.22.0.exe",
+          "name": "Partita-Offline-1.23.0.exe",
+          "size": 68399800,
+          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.23.0/Partita-Offline-1.23.0.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "Partita-Setup-1.22.0.exe",
-          "size": 6654024,
-          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.22.0/Partita-Setup-1.22.0.exe",
+          "name": "Partita-Setup-1.23.0.exe",
+          "size": 8347888,
+          "browser_download_url": "https://github.com/mizepeng/partita/releases/download/v1.23.0/Partita-Setup-1.23.0.exe",
           "content_type": "application/x-msdownload"
         }
       ]
@@ -1801,59 +1801,59 @@ window.GITHUB_DATA = {
     },
     "maboloshi/github-chinese": null,
     "genspark-ai/genoffice": {
-      "tag_name": "v0.14.953",
-      "name": "GenOffice v0.14.953",
-      "html_url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.14.953",
+      "tag_name": "v0.14.1121",
+      "name": "GenOffice v0.14.1121",
+      "html_url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.14.1121",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-15T14:57:44Z",
+      "published_at": "2026-12-17T15:15:41Z",
       "assets": [
         {
-          "name": "GenOffice-0.14.953-arm64.dmg",
-          "size": 213861166,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953-arm64.dmg",
+          "name": "GenOffice-0.14.1121-arm64.dmg",
+          "size": 214088849,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121-arm64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "GenOffice-0.14.953.AppImage",
-          "size": 204194858,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953.AppImage",
+          "name": "GenOffice-0.14.1121.AppImage",
+          "size": 204395774,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121.AppImage",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "GenOffice-0.14.953.AppImage.zsync",
-          "size": 349197,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953.AppImage.zsync",
+          "name": "GenOffice-0.14.1121.AppImage.zsync",
+          "size": 349542,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121.AppImage.zsync",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "GenOffice-0.14.953.dmg",
-          "size": 219769080,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOffice-0.14.953.dmg",
+          "name": "GenOffice-0.14.1121.dmg",
+          "size": 220012923,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOffice-0.14.1121.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "genoffice-0.14.953.x86_64.rpm",
-          "size": 139021825,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/genoffice-0.14.953.x86_64.rpm",
+          "name": "genoffice-0.14.1121.x86_64.rpm",
+          "size": 139149361,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/genoffice-0.14.1121.x86_64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "GenOfficeSetup-v0.14.953-arm64.exe",
-          "size": 175461440,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOfficeSetup-v0.14.953-arm64.exe",
+          "name": "GenOfficeSetup-v0.14.1121-arm64.exe",
+          "size": 175597632,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOfficeSetup-v0.14.1121-arm64.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "GenOfficeSetup-v0.14.953-x64.exe",
-          "size": 171485016,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/GenOfficeSetup-v0.14.953-x64.exe",
+          "name": "GenOfficeSetup-v0.14.1121-x64.exe",
+          "size": 171621288,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/GenOfficeSetup-v0.14.1121-x64.exe",
           "content_type": "application/x-msdownload"
         },
         {
-          "name": "genoffice_0.14.953_amd64.deb",
-          "size": 169391000,
-          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.953/genoffice_0.14.953_amd64.deb",
+          "name": "genoffice_0.14.1121_amd64.deb",
+          "size": 169953860,
+          "browser_download_url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.1121/genoffice_0.14.1121_amd64.deb",
           "content_type": "application/x-debian-package"
         }
       ]
@@ -2851,53 +2851,77 @@ window.GITHUB_DATA = {
       ]
     },
     "desktop/desktop": {
-      "tag_name": "release-4.0.1",
-      "name": "GitHub Desktop 4.0.1",
-      "html_url": "https://github.com/desktop/desktop/releases/tag/release-4.0.1",
-      "prerelease": false,
+      "tag_name": "release-4.0.2-beta1",
+      "name": "GitHub Desktop 4.0.2-beta1",
+      "html_url": "https://github.com/desktop/desktop/releases/tag/release-4.0.2-beta1",
+      "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-17T09:22:05Z",
+      "published_at": "2026-12-17T14:46:55Z",
       "assets": [
         {
-          "name": "GitHub.Desktop-4.0.1-checksums.txt",
-          "size": 1880,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-4.0.1-checksums.txt",
+          "name": "GitHub.Desktop-4.0.2-beta1-checksums.txt",
+          "size": 1710,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHub.Desktop-4.0.2-beta1-checksums.txt",
           "content_type": "text/plain"
         },
         {
           "name": "GitHub.Desktop-arm64.zip",
-          "size": 556370063,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-arm64.zip",
+          "size": 282614852,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHub.Desktop-arm64.zip",
           "content_type": "application/zip"
         },
         {
           "name": "GitHub.Desktop-x64.zip",
-          "size": 605233661,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-x64.zip",
+          "size": 308437027,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHub.Desktop-x64.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "GitHubDesktop-4.0.1-x64-delta.nupkg",
-          "size": 1443031,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktop-4.0.1-x64-delta.nupkg",
+          "name": "GitHubDesktop-4.0.2-beta1-arm64-delta.nupkg",
+          "size": 5489499,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-arm64-delta.nupkg",
           "content_type": "application/zip"
         },
         {
-          "name": "GitHubDesktop-4.0.1-x64-full.nupkg",
-          "size": 288893584,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktop-4.0.1-x64-full.nupkg",
+          "name": "GitHubDesktop-4.0.2-beta1-arm64-full.nupkg",
+          "size": 285655683,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-arm64-full.nupkg",
           "content_type": "application/zip"
+        },
+        {
+          "name": "GitHubDesktop-4.0.2-beta1-x64-delta.nupkg",
+          "size": 5534114,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-x64-delta.nupkg",
+          "content_type": "application/zip"
+        },
+        {
+          "name": "GitHubDesktop-4.0.2-beta1-x64-full.nupkg",
+          "size": 286036652,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktop-4.0.2-beta1-x64-full.nupkg",
+          "content_type": "application/zip"
+        },
+        {
+          "name": "GitHubDesktopSetup-arm64.exe",
+          "size": 286048544,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-arm64.exe",
+          "content_type": "application/x-msdownload"
+        },
+        {
+          "name": "GitHubDesktopSetup-arm64.msi",
+          "size": 285986816,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-arm64.msi",
+          "content_type": "application/x-msi"
         },
         {
           "name": "GitHubDesktopSetup-x64.exe",
-          "size": 289211168,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.exe",
+          "size": 286376224,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-x64.exe",
           "content_type": "application/x-msdownload"
         },
         {
           "name": "GitHubDesktopSetup-x64.msi",
-          "size": 289157120,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.msi",
+          "size": 286322688,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.2-beta1/GitHubDesktopSetup-x64.msi",
           "content_type": "application/x-msi"
         }
       ]
@@ -3564,35 +3588,35 @@ window.GITHUB_DATA = {
     },
     "iptv-org/iptv": null,
     "FongMi/Release": {
-      "tag_name": "5.9.3",
-      "name": "5.9.3",
-      "html_url": "https://github.com/FongMi/Release/releases/tag/5.9.3",
+      "tag_name": "5.9.4",
+      "name": "5.9.4",
+      "html_url": "https://github.com/FongMi/Release/releases/tag/5.9.4",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-06T04:44:52Z",
+      "published_at": "2026-12-17T13:40:37Z",
       "assets": [
         {
           "name": "leanback-arm64_v8a.apk",
-          "size": 58427329,
-          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.3/leanback-arm64_v8a.apk",
+          "size": 58013334,
+          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.4/leanback-arm64_v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "leanback-armeabi_v7a.apk",
-          "size": 49653395,
-          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.3/leanback-armeabi_v7a.apk",
+          "size": 49223016,
+          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.4/leanback-armeabi_v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "mobile-arm64_v8a.apk",
-          "size": 58337862,
-          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.3/mobile-arm64_v8a.apk",
+          "size": 57924455,
+          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.4/mobile-arm64_v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "mobile-armeabi_v7a.apk",
-          "size": 49563928,
-          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.3/mobile-armeabi_v7a.apk",
+          "size": 49134137,
+          "browser_download_url": "https://github.com/FongMi/Release/releases/download/5.9.4/mobile-armeabi_v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         }
       ]
