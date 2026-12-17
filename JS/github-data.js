@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-17T04:46:50.720859+00:00",
+  "generatedAt": "2026-12-17T12:27:13.652416+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 25136,
+      "stargazers_count": 25181,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:46:04Z",
+      "updated_at": "2026-12-17T12:25:33Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 1295,
+      "stargazers_count": 1311,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:44:02Z",
+      "updated_at": "2026-12-17T11:24:19Z",
       "private": false
     },
     {
@@ -191,9 +191,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 4957,
+      "stargazers_count": 5025,
       "language": "Go",
-      "updated_at": "2026-12-17T04:40:13Z",
+      "updated_at": "2026-12-17T12:25:13Z",
       "private": false
     },
     {
@@ -211,9 +211,9 @@ window.GITHUB_DATA = {
       "full_name": "linjiejim/ohmwork",
       "html_url": "https://github.com/linjiejim/ohmwork",
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "stargazers_count": 1734,
+      "stargazers_count": 1738,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T03:34:06Z",
+      "updated_at": "2026-12-17T10:43:55Z",
       "private": false
     },
     {
@@ -221,9 +221,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 14289,
+      "stargazers_count": 14312,
       "language": "Rust",
-      "updated_at": "2026-12-17T04:01:32Z",
+      "updated_at": "2026-12-17T11:54:54Z",
       "private": false
     },
     {
@@ -231,9 +231,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 7144,
+      "stargazers_count": 7164,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T04:36:23Z",
+      "updated_at": "2026-12-17T12:12:51Z",
       "private": false
     },
     {
@@ -251,9 +251,9 @@ window.GITHUB_DATA = {
       "full_name": "chadyi/StudyOnTV",
       "html_url": "https://github.com/chadyi/StudyOnTV",
       "description": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
-      "stargazers_count": 2000,
+      "stargazers_count": 2004,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T01:54:57Z",
+      "updated_at": "2026-12-17T09:22:05Z",
       "private": false
     },
     {
@@ -261,9 +261,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 10000,
+      "stargazers_count": 10039,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:35:05Z",
+      "updated_at": "2026-12-17T11:58:58Z",
       "private": false
     },
     {
@@ -273,7 +273,7 @@ window.GITHUB_DATA = {
       "description": "A ultra-lightweight, high-performance Windows desktop and taskbar enhancement utility with a native C++ Windhawk mod and a standalone tray daemon.",
       "stargazers_count": 1013,
       "language": "C++",
-      "updated_at": "2026-12-16T15:06:00Z",
+      "updated_at": "2026-12-17T09:10:50Z",
       "private": false
     },
     {
@@ -291,9 +291,9 @@ window.GITHUB_DATA = {
       "full_name": "mizepeng/partita",
       "html_url": "https://github.com/mizepeng/partita",
       "description": "",
-      "stargazers_count": 127,
+      "stargazers_count": 128,
       "language": "C#",
-      "updated_at": "2026-12-16T14:45:39Z",
+      "updated_at": "2026-12-17T08:53:44Z",
       "private": false
     },
     {
@@ -301,9 +301,9 @@ window.GITHUB_DATA = {
       "full_name": "JosefNemec/Playnite",
       "html_url": "https://github.com/JosefNemec/Playnite",
       "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
-      "stargazers_count": 14759,
+      "stargazers_count": 14762,
       "language": "C#",
-      "updated_at": "2026-12-17T02:05:47Z",
+      "updated_at": "2026-12-17T10:48:46Z",
       "private": false
     },
     {
@@ -311,9 +311,9 @@ window.GITHUB_DATA = {
       "full_name": "roxycon-dev/Ciallo-Reader",
       "html_url": "https://github.com/roxycon-dev/Ciallo-Reader",
       "description": "Android 小说、漫画与电子书阅读器；支持 TXT、EPUB、CBZ、本地书架、多源搜索、下载与离线阅读。 Android novel, manga & ebook reader.",
-      "stargazers_count": 650,
+      "stargazers_count": 654,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T02:46:15Z",
+      "updated_at": "2026-12-17T08:55:31Z",
       "private": false
     },
     {
@@ -321,9 +321,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 25024,
+      "stargazers_count": 25050,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:41:32Z",
+      "updated_at": "2026-12-17T11:59:35Z",
       "private": false
     },
     {
@@ -331,9 +331,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 403905,
+      "stargazers_count": 403915,
       "language": "Python",
-      "updated_at": "2026-12-17T04:39:34Z",
+      "updated_at": "2026-12-17T11:41:22Z",
       "private": false
     },
     {
@@ -351,9 +351,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 41108,
+      "stargazers_count": 41186,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T04:38:25Z",
+      "updated_at": "2026-12-17T12:21:50Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 15172,
+      "stargazers_count": 15240,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T04:39:32Z",
+      "updated_at": "2026-12-17T12:11:33Z",
       "private": false
     },
     {
@@ -371,9 +371,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 11008,
+      "stargazers_count": 11038,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:15:06Z",
+      "updated_at": "2026-12-17T12:03:52Z",
       "private": false
     },
     {
@@ -381,9 +381,9 @@ window.GITHUB_DATA = {
       "full_name": "Fei-Away/Codex-Dream-Skin",
       "html_url": "https://github.com/Fei-Away/Codex-Dream-Skin",
       "description": "Codex Dream Skin",
-      "stargazers_count": 15584,
+      "stargazers_count": 15588,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T04:26:55Z",
+      "updated_at": "2026-12-17T09:37:20Z",
       "private": false
     },
     {
@@ -391,9 +391,9 @@ window.GITHUB_DATA = {
       "full_name": "PDFCraftTool/pdfcraft",
       "html_url": "https://github.com/PDFCraftTool/pdfcraft",
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
-      "stargazers_count": 10007,
+      "stargazers_count": 10011,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T00:52:00Z",
+      "updated_at": "2026-12-17T10:40:41Z",
       "private": false
     },
     {
@@ -401,9 +401,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3388,
+      "stargazers_count": 3391,
       "language": "Dart",
-      "updated_at": "2026-12-17T04:22:22Z",
+      "updated_at": "2026-12-17T10:45:49Z",
       "private": false
     },
     {
@@ -411,9 +411,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 50887,
+      "stargazers_count": 50900,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T04:33:53Z",
+      "updated_at": "2026-12-17T12:00:02Z",
       "private": false
     },
     {
@@ -421,9 +421,9 @@ window.GITHUB_DATA = {
       "full_name": "webhtv/webhtv",
       "html_url": "https://github.com/webhtv/webhtv",
       "description": "WebHomeTV 基于FongMi二次开发，增强了 WebHome 自定义首页、App Native SDK、网盘链接检测 和 Nostr推荐首页。  这个项目的核心目标是让 CSP 站点首页可以变成一个真正可开发的网页应用：开发者可以用 HTML/CSS/JavaScript 定制首页，再通过 App 暴露的 Native 能力完成搜索、播放、跨域请求、资源代理、最近观看、网盘检测和状态同步。",
-      "stargazers_count": 2034,
+      "stargazers_count": 2035,
       "language": "Java",
-      "updated_at": "2026-12-17T01:32:38Z",
+      "updated_at": "2026-12-17T07:25:00Z",
       "private": false
     },
     {
@@ -431,9 +431,9 @@ window.GITHUB_DATA = {
       "full_name": "mihonapp/mihon",
       "html_url": "https://github.com/mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
-      "stargazers_count": 26256,
+      "stargazers_count": 26271,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T02:45:54Z",
+      "updated_at": "2026-12-17T12:18:19Z",
       "private": false
     },
     {
@@ -441,9 +441,9 @@ window.GITHUB_DATA = {
       "full_name": "dorianborian/sesame-robot",
       "html_url": "https://github.com/dorianborian/sesame-robot",
       "description": "An open and affordable mini quadruped robot based on ESP32.",
-      "stargazers_count": 5352,
+      "stargazers_count": 5354,
       "language": "C",
-      "updated_at": "2026-12-17T02:21:06Z",
+      "updated_at": "2026-12-17T11:57:29Z",
       "private": false
     },
     {
@@ -453,7 +453,7 @@ window.GITHUB_DATA = {
       "description": "🔧  Electron based open source toolbox, free integration of rich plug-ins. 基于 electron 的开源工具箱，自由集成丰富插件。",
       "stargazers_count": 10066,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T01:03:57Z",
+      "updated_at": "2026-12-17T05:40:02Z",
       "private": false
     },
     {
@@ -471,9 +471,9 @@ window.GITHUB_DATA = {
       "full_name": "home-assistant/android",
       "html_url": "https://github.com/home-assistant/android",
       "description": "Home Assistant Companion for Android",
-      "stargazers_count": 4126,
+      "stargazers_count": 4127,
       "language": "Kotlin",
-      "updated_at": "2026-12-16T17:18:10Z",
+      "updated_at": "2026-12-17T06:43:08Z",
       "private": false
     },
     {
@@ -481,9 +481,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 67222,
+      "stargazers_count": 67246,
       "language": "Java",
-      "updated_at": "2026-12-17T04:37:05Z",
+      "updated_at": "2026-12-17T12:06:26Z",
       "private": false
     },
     {
@@ -491,9 +491,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22625,
+      "stargazers_count": 22633,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:23:36Z",
+      "updated_at": "2026-12-17T11:41:26Z",
       "private": false
     },
     {
@@ -501,9 +501,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 46489,
+      "stargazers_count": 46507,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:32:15Z",
+      "updated_at": "2026-12-17T12:22:20Z",
       "private": false
     },
     {
@@ -511,9 +511,9 @@ window.GITHUB_DATA = {
       "full_name": "sipeter/CloneTTS",
       "html_url": "https://github.com/sipeter/CloneTTS",
       "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
-      "stargazers_count": 951,
+      "stargazers_count": 952,
       "language": "",
-      "updated_at": "2026-12-16T17:37:08Z",
+      "updated_at": "2026-12-17T09:01:28Z",
       "private": false
     },
     {
@@ -521,9 +521,9 @@ window.GITHUB_DATA = {
       "full_name": "byJoey/cfnew",
       "html_url": "https://github.com/byJoey/cfnew",
       "description": "",
-      "stargazers_count": 16936,
+      "stargazers_count": 16937,
       "language": "Python",
-      "updated_at": "2026-12-17T03:11:52Z",
+      "updated_at": "2026-12-17T09:53:14Z",
       "private": false
     },
     {
@@ -591,9 +591,9 @@ window.GITHUB_DATA = {
       "full_name": "obsidianmd/obsidian-releases",
       "html_url": "https://github.com/obsidianmd/obsidian-releases",
       "description": "Community plugins list, theme list, and releases of Obsidian.",
-      "stargazers_count": 24248,
+      "stargazers_count": 24263,
       "language": "",
-      "updated_at": "2026-12-17T04:39:01Z",
+      "updated_at": "2026-12-17T11:58:46Z",
       "private": false
     },
     {
@@ -601,9 +601,9 @@ window.GITHUB_DATA = {
       "full_name": "desktop/desktop",
       "html_url": "https://github.com/desktop/desktop",
       "description": "Focus on what matters instead of fighting with Git.",
-      "stargazers_count": 22243,
+      "stargazers_count": 22244,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T04:00:36Z",
+      "updated_at": "2026-12-17T11:10:04Z",
       "private": false
     },
     {
@@ -611,9 +611,9 @@ window.GITHUB_DATA = {
       "full_name": "robotze/GithubDesktopZhTool",
       "html_url": "https://github.com/robotze/GithubDesktopZhTool",
       "description": "Github Desktop 汉化工具 支持 Windows Mac Linux",
-      "stargazers_count": 3941,
+      "stargazers_count": 3940,
       "language": "",
-      "updated_at": "2026-12-17T00:04:17Z",
+      "updated_at": "2026-12-17T10:41:25Z",
       "private": false
     },
     {
@@ -621,9 +621,9 @@ window.GITHUB_DATA = {
       "full_name": "eooce/nodejs-argo",
       "html_url": "https://github.com/eooce/nodejs-argo",
       "description": "nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏玩具平台设计。它支持多种代理协议(VLESS、VMess、Trojan)等，有直连协议(Socks5、Hysteria2、Reality)可选开启，并集成了哪吒探针功能",
-      "stargazers_count": 8523,
+      "stargazers_count": 8524,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T00:05:44Z",
+      "updated_at": "2026-12-17T07:07:27Z",
       "private": false
     },
     {
@@ -631,9 +631,9 @@ window.GITHUB_DATA = {
       "full_name": "free-nodes/v2rayfree",
       "html_url": "https://github.com/free-nodes/v2rayfree",
       "description": "免费节点、免费v2ray节点、最新公益免费v2ray节点订阅地址、免费v2ray节点每日更新、免费ss/v2ray/trojan节点、freefq ",
-      "stargazers_count": 15925,
+      "stargazers_count": 15936,
       "language": "",
-      "updated_at": "2026-12-17T03:11:59Z",
+      "updated_at": "2026-12-17T12:06:49Z",
       "private": false
     },
     {
@@ -641,9 +641,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/CF-Workers-BPSUB",
       "html_url": "https://github.com/cmliu/CF-Workers-BPSUB",
       "description": "Snipaste 节点订阅生成器",
-      "stargazers_count": 513,
+      "stargazers_count": 514,
       "language": "JavaScript",
-      "updated_at": "2026-12-13T13:37:59Z",
+      "updated_at": "2026-12-17T08:39:50Z",
       "private": false
     },
     {
@@ -661,9 +661,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 122994,
+      "stargazers_count": 123034,
       "language": "C#",
-      "updated_at": "2026-12-17T04:40:29Z",
+      "updated_at": "2026-12-17T12:18:15Z",
       "private": false
     },
     {
@@ -671,9 +671,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayNG",
       "html_url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stargazers_count": 67889,
+      "stargazers_count": 67914,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:45:53Z",
+      "updated_at": "2026-12-17T12:22:40Z",
       "private": false
     },
     {
@@ -681,9 +681,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 211431,
+      "stargazers_count": 211482,
       "language": "Markdown",
-      "updated_at": "2026-12-17T04:29:21Z",
+      "updated_at": "2026-12-17T12:03:35Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11128,
+      "stargazers_count": 11135,
       "language": "Java",
-      "updated_at": "2026-12-17T03:08:52Z",
+      "updated_at": "2026-12-17T12:20:35Z",
       "private": false
     },
     {
@@ -721,9 +721,9 @@ window.GITHUB_DATA = {
       "full_name": "KaringX/karing",
       "html_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "stargazers_count": 16664,
+      "stargazers_count": 16665,
       "language": "Dart",
-      "updated_at": "2026-12-17T03:28:01Z",
+      "updated_at": "2026-12-17T10:13:56Z",
       "private": false
     },
     {
@@ -731,9 +731,9 @@ window.GITHUB_DATA = {
       "full_name": "Jsnzkpg/Jsnzkpg",
       "html_url": "https://github.com/Jsnzkpg/Jsnzkpg",
       "description": "已持续维护5年多，每天都会检测可用性，全网质量最高的免费节点订阅，魔鬼式筛选出高质量的免费节点，shadowrocket丨stash丨singbox丨clash丨karing丨hiddify丨mihomo丨clashmi丨ClashMeta丨FIClash丨Surfboard",
-      "stargazers_count": 4518,
+      "stargazers_count": 4521,
       "language": "",
-      "updated_at": "2026-12-16T08:45:04Z",
+      "updated_at": "2026-12-17T11:59:20Z",
       "private": false
     },
     {
@@ -741,9 +741,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 146964,
+      "stargazers_count": 146979,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T04:40:53Z",
+      "updated_at": "2026-12-17T11:45:19Z",
       "private": false
     },
     {
@@ -751,9 +751,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/Release",
       "html_url": "https://github.com/FongMi/Release",
       "description": "",
-      "stargazers_count": 8025,
+      "stargazers_count": 8029,
       "language": "",
-      "updated_at": "2026-12-17T03:56:19Z",
+      "updated_at": "2026-12-17T10:36:50Z",
       "private": false
     },
     {
@@ -761,9 +761,9 @@ window.GITHUB_DATA = {
       "full_name": "SagerNet/sing-box",
       "html_url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
-      "stargazers_count": 40992,
+      "stargazers_count": 41006,
       "language": "Go",
-      "updated_at": "2026-12-17T03:37:21Z",
+      "updated_at": "2026-12-17T12:07:11Z",
       "private": false
     },
     {
@@ -771,9 +771,9 @@ window.GITHUB_DATA = {
       "full_name": "MatsuriDayo/NekoBoxForAndroid",
       "html_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
-      "stargazers_count": 23727,
+      "stargazers_count": 23729,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:38:20Z",
+      "updated_at": "2026-12-17T12:18:18Z",
       "private": false
     },
     {
@@ -791,9 +791,9 @@ window.GITHUB_DATA = {
       "full_name": "fanmingming/live",
       "html_url": "https://github.com/fanmingming/live",
       "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
-      "stargazers_count": 29167,
+      "stargazers_count": 29168,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T04:39:20Z",
+      "updated_at": "2026-12-17T10:12:02Z",
       "private": false
     },
     {
@@ -811,9 +811,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 51578,
+      "stargazers_count": 51611,
       "language": "Kotlin",
-      "updated_at": "2026-12-17T04:25:37Z",
+      "updated_at": "2026-12-17T11:57:42Z",
       "private": false
     },
     {
@@ -831,9 +831,9 @@ window.GITHUB_DATA = {
       "full_name": "ikarus23/MifareClassicTool",
       "html_url": "https://github.com/ikarus23/MifareClassicTool",
       "description": "An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tags.",
-      "stargazers_count": 6643,
+      "stargazers_count": 6646,
       "language": "Java",
-      "updated_at": "2026-12-17T04:46:37Z",
+      "updated_at": "2026-12-17T11:31:51Z",
       "private": false
     },
     {
@@ -841,9 +841,9 @@ window.GITHUB_DATA = {
       "full_name": "Sle2p/AniCh",
       "html_url": "https://github.com/Sle2p/AniCh",
       "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "stargazers_count": 9399,
+      "stargazers_count": 9409,
       "language": "Dart",
-      "updated_at": "2026-12-17T03:41:52Z",
+      "updated_at": "2026-12-17T12:23:12Z",
       "private": false
     },
     {
@@ -851,9 +851,9 @@ window.GITHUB_DATA = {
       "full_name": "lizongying/my-tv",
       "html_url": "https://github.com/lizongying/my-tv",
       "description": "我的电视 电视直播软件，安装即可使用",
-      "stargazers_count": 31955,
+      "stargazers_count": 31954,
       "language": "C",
-      "updated_at": "2026-12-17T04:05:25Z",
+      "updated_at": "2026-12-17T08:31:42Z",
       "private": false
     },
     {
@@ -861,9 +861,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 165211,
+      "stargazers_count": 165354,
       "language": "TypeScript",
-      "updated_at": "2026-12-17T04:40:10Z",
+      "updated_at": "2026-12-17T12:25:13Z",
       "private": false
     },
     {
@@ -871,9 +871,9 @@ window.GITHUB_DATA = {
       "full_name": "suxuang/myIPTV",
       "html_url": "https://github.com/suxuang/myIPTV",
       "description": "【典藏版】高清直播源涵盖几乎所有卫视节目，内置完美台标加节目预告",
-      "stargazers_count": 5170,
+      "stargazers_count": 5169,
       "language": "",
-      "updated_at": "2026-12-17T02:56:29Z",
+      "updated_at": "2026-12-17T09:21:19Z",
       "private": false
     },
     {
@@ -1637,23 +1637,23 @@ window.GITHUB_DATA = {
       ]
     },
     "roxycon-dev/Ciallo-Reader": {
-      "tag_name": "v1.7.9.1",
-      "name": "Ciallo Reader 1.7.9.1",
-      "html_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/tag/v1.7.9.1",
+      "tag_name": "v1.7.9.3",
+      "name": "Ciallo Reader 1.7.9.3",
+      "html_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/tag/v1.7.9.3",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-17T04:39:21Z",
+      "published_at": "2026-12-17T06:50:58Z",
       "assets": [
         {
-          "name": "Ciallo-Reader-v1.7.9.1.apk",
-          "size": 35523485,
-          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v1.7.9.1/Ciallo-Reader-v1.7.9.1.apk",
+          "name": "Ciallo-Reader-v1.7.9.3.apk",
+          "size": 35556301,
+          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v1.7.9.3/Ciallo-Reader-v1.7.9.3.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 93,
-          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v1.7.9.1/SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v1.7.9.3/SHA256SUMS.txt",
           "content_type": "text/plain"
         }
       ]
@@ -1875,29 +1875,29 @@ window.GITHUB_DATA = {
       ]
     },
     "Fei-Away/Codex-Dream-Skin": {
-      "tag_name": "v1.6.0-beta.2",
-      "name": "Codex Dream Skin v1.6.0-beta.2",
-      "html_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/tag/v1.6.0-beta.2",
+      "tag_name": "v1.6.0-beta.3",
+      "name": "Codex Dream Skin v1.6.0-beta.3",
+      "html_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/tag/v1.6.0-beta.3",
       "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-11T16:49:13Z",
+      "published_at": "2026-12-17T07:40:16Z",
       "assets": [
         {
-          "name": "CodexDreamSkin-Setup-v1.6.0-beta.2.exe",
-          "size": 71502529,
-          "browser_download_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/download/v1.6.0-beta.2/CodexDreamSkin-Setup-v1.6.0-beta.2.exe",
+          "name": "CodexDreamSkin-Setup-v1.6.0-beta.3.exe",
+          "size": 75228699,
+          "browser_download_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/download/v1.6.0-beta.3/CodexDreamSkin-Setup-v1.6.0-beta.3.exe",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "CodexDreamSkin-v1.6.0-beta.2.dmg",
-          "size": 5369983,
-          "browser_download_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/download/v1.6.0-beta.2/CodexDreamSkin-v1.6.0-beta.2.dmg",
+          "name": "CodexDreamSkin-v1.6.0-beta.3.dmg",
+          "size": 5369976,
+          "browser_download_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/download/v1.6.0-beta.3/CodexDreamSkin-v1.6.0-beta.3.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 204,
-          "browser_download_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/download/v1.6.0-beta.2/SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/Fei-Away/Codex-Dream-Skin/releases/download/v1.6.0-beta.3/SHA256SUMS.txt",
           "content_type": "text/plain; charset=utf-8"
         }
       ]
@@ -2851,53 +2851,53 @@ window.GITHUB_DATA = {
       ]
     },
     "desktop/desktop": {
-      "tag_name": "release-4.0.0",
-      "name": "GitHub Desktop 4.0.0",
-      "html_url": "https://github.com/desktop/desktop/releases/tag/release-4.0.0",
+      "tag_name": "release-4.0.1",
+      "name": "GitHub Desktop 4.0.1",
+      "html_url": "https://github.com/desktop/desktop/releases/tag/release-4.0.1",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-11T10:19:03Z",
+      "published_at": "2026-12-17T09:22:05Z",
       "assets": [
         {
-          "name": "GitHub.Desktop-4.0.0-checksums.txt",
+          "name": "GitHub.Desktop-4.0.1-checksums.txt",
           "size": 1880,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHub.Desktop-4.0.0-checksums.txt",
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-4.0.1-checksums.txt",
           "content_type": "text/plain"
         },
         {
           "name": "GitHub.Desktop-arm64.zip",
-          "size": 556360718,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHub.Desktop-arm64.zip",
+          "size": 556370063,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-arm64.zip",
           "content_type": "application/zip"
         },
         {
           "name": "GitHub.Desktop-x64.zip",
-          "size": 605228485,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHub.Desktop-x64.zip",
+          "size": 605233661,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHub.Desktop-x64.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "GitHubDesktop-4.0.0-x64-delta.nupkg",
-          "size": 1838181,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktop-4.0.0-x64-delta.nupkg",
+          "name": "GitHubDesktop-4.0.1-x64-delta.nupkg",
+          "size": 1443031,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktop-4.0.1-x64-delta.nupkg",
           "content_type": "application/zip"
         },
         {
-          "name": "GitHubDesktop-4.0.0-x64-full.nupkg",
-          "size": 288883625,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktop-4.0.0-x64-full.nupkg",
+          "name": "GitHubDesktop-4.0.1-x64-full.nupkg",
+          "size": 288893584,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktop-4.0.1-x64-full.nupkg",
           "content_type": "application/zip"
         },
         {
           "name": "GitHubDesktopSetup-x64.exe",
-          "size": 289201952,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktopSetup-x64.exe",
+          "size": 289211168,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.exe",
           "content_type": "application/x-msdownload"
         },
         {
           "name": "GitHubDesktopSetup-x64.msi",
-          "size": 289144832,
-          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktopSetup-x64.msi",
+          "size": 289157120,
+          "browser_download_url": "https://github.com/desktop/desktop/releases/download/release-4.0.1/GitHubDesktopSetup-x64.msi",
           "content_type": "application/x-msi"
         }
       ]
@@ -2923,389 +2923,389 @@ window.GITHUB_DATA = {
     "cmliu/CF-Workers-BPSUB": null,
     "eooce/Auto-login-netlib": null,
     "2dust/v2rayN": {
-      "tag_name": "8.0.5",
+      "tag_name": "8.0.6",
       "name": "",
-      "html_url": "https://github.com/2dust/v2rayN/releases/tag/8.0.5",
+      "html_url": "https://github.com/2dust/v2rayN/releases/tag/8.0.6",
       "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-13T06:33:16Z",
+      "published_at": "2026-12-17T11:08:24Z",
       "assets": [
         {
           "name": "v2rayN-linux-64-aot.zip",
-          "size": 120004702,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-aot.zip",
+          "size": 120205980,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI-update.zip",
-          "size": 50076903,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI-update.zip",
+          "size": 50102286,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI.zip",
-          "size": 131559544,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI.zip",
+          "size": 131659115,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64-WebAPI.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64.deb",
-          "size": 88520748,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.deb",
+          "size": 89232308,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64.deb",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64.deb.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.deb.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64.deb.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64.zip",
-          "size": 145391375,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.zip",
+          "size": 145539045,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-aot.zip",
-          "size": 112163490,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-aot.zip",
+          "size": 112359988,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI-update.zip",
-          "size": 47905172,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI-update.zip",
+          "size": 47925134,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI.zip",
-          "size": 123514412,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI.zip",
+          "size": 123608562,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64-WebAPI.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64.deb",
-          "size": 80024180,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.deb",
+          "size": 80201828,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64.deb",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64.deb.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.deb.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64.deb.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64.zip",
-          "size": 136907261,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.zip",
+          "size": 137059204,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-arm64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-arm64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-arm64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-rhel-64.rpm",
-          "size": 98441456,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-64.rpm",
+          "size": 98565392,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-rhel-64.rpm",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-rhel-64.rpm.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-64.rpm.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-rhel-64.rpm.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-rhel-arm64.rpm",
-          "size": 92319514,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-arm64.rpm",
+          "size": 92456143,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-rhel-arm64.rpm",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-linux-rhel-arm64.rpm.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-linux-rhel-arm64.rpm.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-linux-rhel-arm64.rpm.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64-aot.zip",
-          "size": 120583031,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64-aot.zip",
+          "size": 120773343,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.dmg",
-          "size": 145902000,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.dmg",
+          "size": 146058216,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-64.dmg",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.dmg.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.dmg.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-64.dmg.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.zip",
-          "size": 148219495,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.zip",
+          "size": 148384381,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64-aot.zip",
-          "size": 113694771,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64-aot.zip",
+          "size": 113873685,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-arm64-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-arm64-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.dmg",
-          "size": 138692679,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.dmg",
+          "size": 138864801,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-arm64.dmg",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.dmg.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.dmg.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-arm64.dmg.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.zip",
-          "size": 140739895,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.zip",
+          "size": 140898607,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-arm64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-macos-arm64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-macos-arm64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-macos-arm64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-public-key.asc",
           "size": 547,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-public-key.asc",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-public-key.asc",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop-aot.zip",
-          "size": 120312315,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop-aot.zip",
+          "size": 120493657,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-desktop-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-desktop-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop.zip",
-          "size": 147902262,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop.zip",
+          "size": 148062689,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-desktop.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-desktop.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-desktop.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-desktop.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI-update.zip",
-          "size": 58213814,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI-update.zip",
+          "size": 58252799,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI.zip",
-          "size": 166587702,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI.zip",
+          "size": 166707064,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64-WebAPI.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64.zip",
-          "size": 170824260,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64.zip",
+          "size": 170939950,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86-desktop.zip",
-          "size": 155204821,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86-desktop.zip",
+          "size": 155366630,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-86-desktop.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86-desktop.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86-desktop.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-86-desktop.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86.zip",
-          "size": 168675690,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86.zip",
+          "size": 168787258,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-86.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-86.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-86.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-86.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop-aot.zip",
-          "size": 110988002,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop-aot.zip",
+          "size": 111147525,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-desktop-aot.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop-aot.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop-aot.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-desktop-aot.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop.zip",
-          "size": 138058167,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop.zip",
+          "size": 138192456,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-desktop.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-desktop.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-desktop.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-desktop.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI-update.zip",
-          "size": 55530766,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI-update.zip",
+          "size": 55547533,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-WebAPI-update.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI-update.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI-update.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-WebAPI-update.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI.zip",
-          "size": 155402837,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI.zip",
+          "size": 155499981,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-WebAPI.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64-WebAPI.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64-WebAPI.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64-WebAPI.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64.zip",
-          "size": 157854138,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64.zip",
+          "size": 157952105,
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64.zip",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "v2rayN-windows-arm64.zip.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/v2rayN-windows-arm64.zip.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/v2rayN-windows-arm64.zip.sig",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "WebAPI-update.json",
           "size": 1182,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/WebAPI-update.json",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/WebAPI-update.json",
           "content_type": "binary/octet-stream"
         },
         {
           "name": "WebAPI-update.json.sig",
           "size": 297,
-          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.5/WebAPI-update.json.sig",
+          "browser_download_url": "https://github.com/2dust/v2rayN/releases/download/8.0.6/WebAPI-update.json.sig",
           "content_type": "binary/octet-stream"
         }
       ]
