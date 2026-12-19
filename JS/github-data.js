@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-19T11:32:11.706456+00:00",
+  "generatedAt": "2026-12-19T16:34:12.191370+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 25514,
+      "stargazers_count": 25567,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T11:31:43Z",
+      "updated_at": "2026-12-19T16:19:59Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 1432,
+      "stargazers_count": 1451,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T11:04:05Z",
+      "updated_at": "2026-12-19T16:16:45Z",
       "private": false
     },
     {
@@ -191,9 +191,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 5325,
+      "stargazers_count": 5382,
       "language": "Go",
-      "updated_at": "2026-12-19T11:24:28Z",
+      "updated_at": "2026-12-19T16:23:15Z",
       "private": false
     },
     {
@@ -211,9 +211,9 @@ window.GITHUB_DATA = {
       "full_name": "linjiejim/ohmwork",
       "html_url": "https://github.com/linjiejim/ohmwork",
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "stargazers_count": 1752,
+      "stargazers_count": 1753,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T08:48:05Z",
+      "updated_at": "2026-12-19T14:32:35Z",
       "private": false
     },
     {
@@ -221,9 +221,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 14992,
+      "stargazers_count": 15036,
       "language": "Rust",
-      "updated_at": "2026-12-19T11:20:50Z",
+      "updated_at": "2026-12-19T16:17:29Z",
       "private": false
     },
     {
@@ -231,9 +231,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 7264,
+      "stargazers_count": 7276,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T11:20:24Z",
+      "updated_at": "2026-12-19T15:57:49Z",
       "private": false
     },
     {
@@ -261,9 +261,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 10170,
+      "stargazers_count": 10198,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T10:59:00Z",
+      "updated_at": "2026-12-19T16:20:42Z",
       "private": false
     },
     {
@@ -301,9 +301,9 @@ window.GITHUB_DATA = {
       "full_name": "JosefNemec/Playnite",
       "html_url": "https://github.com/JosefNemec/Playnite",
       "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
-      "stargazers_count": 14779,
+      "stargazers_count": 14781,
       "language": "C#",
-      "updated_at": "2026-12-19T09:46:28Z",
+      "updated_at": "2026-12-19T14:35:47Z",
       "private": false
     },
     {
@@ -313,7 +313,7 @@ window.GITHUB_DATA = {
       "description": "Android 小说、漫画与电子书阅读器；支持 TXT、EPUB、CBZ、本地书架、多源搜索、下载与离线阅读。 Android novel, manga & ebook reader.",
       "stargazers_count": 663,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T10:57:50Z",
+      "updated_at": "2026-12-19T12:24:08Z",
       "private": false
     },
     {
@@ -321,9 +321,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 25238,
+      "stargazers_count": 25260,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T11:30:41Z",
+      "updated_at": "2026-12-19T16:27:02Z",
       "private": false
     },
     {
@@ -331,9 +331,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 403973,
+      "stargazers_count": 403983,
       "language": "Python",
-      "updated_at": "2026-12-19T11:24:21Z",
+      "updated_at": "2026-12-19T15:51:24Z",
       "private": false
     },
     {
@@ -351,9 +351,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 41489,
+      "stargazers_count": 41536,
       "language": "JavaScript",
-      "updated_at": "2026-12-19T11:25:36Z",
+      "updated_at": "2026-12-19T16:34:06Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 15399,
+      "stargazers_count": 15420,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T11:03:38Z",
+      "updated_at": "2026-12-19T16:31:04Z",
       "private": false
     },
     {
@@ -371,9 +371,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 11152,
+      "stargazers_count": 11184,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T11:30:48Z",
+      "updated_at": "2026-12-19T16:18:37Z",
       "private": false
     },
     {
@@ -381,9 +381,9 @@ window.GITHUB_DATA = {
       "full_name": "Fei-Away/Codex-Dream-Skin",
       "html_url": "https://github.com/Fei-Away/Codex-Dream-Skin",
       "description": "Codex Dream Skin",
-      "stargazers_count": 15597,
+      "stargazers_count": 15601,
       "language": "JavaScript",
-      "updated_at": "2026-12-19T09:23:29Z",
+      "updated_at": "2026-12-19T15:28:04Z",
       "private": false
     },
     {
@@ -391,9 +391,9 @@ window.GITHUB_DATA = {
       "full_name": "PDFCraftTool/pdfcraft",
       "html_url": "https://github.com/PDFCraftTool/pdfcraft",
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
-      "stargazers_count": 10022,
+      "stargazers_count": 10023,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T00:16:21Z",
+      "updated_at": "2026-12-19T15:01:59Z",
       "private": false
     },
     {
@@ -401,9 +401,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3411,
+      "stargazers_count": 3412,
       "language": "Dart",
-      "updated_at": "2026-12-19T10:41:43Z",
+      "updated_at": "2026-12-19T15:59:12Z",
       "private": false
     },
     {
@@ -411,9 +411,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 50980,
+      "stargazers_count": 50996,
       "language": "JavaScript",
-      "updated_at": "2026-12-19T10:40:33Z",
+      "updated_at": "2026-12-19T16:28:28Z",
       "private": false
     },
     {
@@ -431,9 +431,9 @@ window.GITHUB_DATA = {
       "full_name": "mihonapp/mihon",
       "html_url": "https://github.com/mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
-      "stargazers_count": 26326,
+      "stargazers_count": 26334,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T11:23:32Z",
+      "updated_at": "2026-12-19T16:31:25Z",
       "private": false
     },
     {
@@ -441,9 +441,9 @@ window.GITHUB_DATA = {
       "full_name": "dorianborian/sesame-robot",
       "html_url": "https://github.com/dorianborian/sesame-robot",
       "description": "An open and affordable mini quadruped robot based on ESP32.",
-      "stargazers_count": 5366,
+      "stargazers_count": 5367,
       "language": "C",
-      "updated_at": "2026-12-19T10:14:26Z",
+      "updated_at": "2026-12-19T16:30:32Z",
       "private": false
     },
     {
@@ -461,9 +461,9 @@ window.GITHUB_DATA = {
       "full_name": "imzyb/MiSub",
       "html_url": "https://github.com/imzyb/MiSub",
       "description": "测试站，密码admin123",
-      "stargazers_count": 2730,
+      "stargazers_count": 2733,
       "language": "JavaScript",
-      "updated_at": "2026-12-17T12:32:45Z",
+      "updated_at": "2026-12-19T16:12:59Z",
       "private": false
     },
     {
@@ -481,9 +481,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 67389,
+      "stargazers_count": 67417,
       "language": "Java",
-      "updated_at": "2026-12-19T11:12:12Z",
+      "updated_at": "2026-12-19T16:28:38Z",
       "private": false
     },
     {
@@ -491,9 +491,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22674,
+      "stargazers_count": 22682,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T10:01:40Z",
+      "updated_at": "2026-12-19T16:28:29Z",
       "private": false
     },
     {
@@ -501,9 +501,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 46588,
+      "stargazers_count": 46595,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T10:58:49Z",
+      "updated_at": "2026-12-19T16:33:31Z",
       "private": false
     },
     {
@@ -511,9 +511,9 @@ window.GITHUB_DATA = {
       "full_name": "sipeter/CloneTTS",
       "html_url": "https://github.com/sipeter/CloneTTS",
       "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
-      "stargazers_count": 953,
+      "stargazers_count": 954,
       "language": "",
-      "updated_at": "2026-12-18T04:30:20Z",
+      "updated_at": "2026-12-19T12:08:00Z",
       "private": false
     },
     {
@@ -521,9 +521,9 @@ window.GITHUB_DATA = {
       "full_name": "byJoey/cfnew",
       "html_url": "https://github.com/byJoey/cfnew",
       "description": "",
-      "stargazers_count": 16942,
+      "stargazers_count": 16943,
       "language": "Python",
-      "updated_at": "2026-12-19T08:44:56Z",
+      "updated_at": "2026-12-19T16:19:35Z",
       "private": false
     },
     {
@@ -591,9 +591,9 @@ window.GITHUB_DATA = {
       "full_name": "obsidianmd/obsidian-releases",
       "html_url": "https://github.com/obsidianmd/obsidian-releases",
       "description": "Community plugins list, theme list, and releases of Obsidian.",
-      "stargazers_count": 24303,
+      "stargazers_count": 24307,
       "language": "",
-      "updated_at": "2026-12-19T08:44:56Z",
+      "updated_at": "2026-12-19T16:06:18Z",
       "private": false
     },
     {
@@ -601,9 +601,9 @@ window.GITHUB_DATA = {
       "full_name": "desktop/desktop",
       "html_url": "https://github.com/desktop/desktop",
       "description": "Focus on what matters instead of fighting with Git.",
-      "stargazers_count": 22255,
+      "stargazers_count": 22254,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T10:12:00Z",
+      "updated_at": "2026-12-19T14:51:38Z",
       "private": false
     },
     {
@@ -611,9 +611,9 @@ window.GITHUB_DATA = {
       "full_name": "robotze/GithubDesktopZhTool",
       "html_url": "https://github.com/robotze/GithubDesktopZhTool",
       "description": "Github Desktop 汉化工具 支持 Windows Mac Linux",
-      "stargazers_count": 3942,
+      "stargazers_count": 3944,
       "language": "",
-      "updated_at": "2026-12-18T21:13:43Z",
+      "updated_at": "2026-12-19T16:28:18Z",
       "private": false
     },
     {
@@ -621,9 +621,9 @@ window.GITHUB_DATA = {
       "full_name": "eooce/nodejs-argo",
       "html_url": "https://github.com/eooce/nodejs-argo",
       "description": "nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏玩具平台设计。它支持多种代理协议(VLESS、VMess、Trojan)等，有直连协议(Socks5、Hysteria2、Reality)可选开启，并集成了哪吒探针功能",
-      "stargazers_count": 8527,
+      "stargazers_count": 8528,
       "language": "JavaScript",
-      "updated_at": "2026-12-19T11:04:43Z",
+      "updated_at": "2026-12-19T16:29:34Z",
       "private": false
     },
     {
@@ -631,9 +631,9 @@ window.GITHUB_DATA = {
       "full_name": "free-nodes/v2rayfree",
       "html_url": "https://github.com/free-nodes/v2rayfree",
       "description": "免费节点、免费v2ray节点、最新公益免费v2ray节点订阅地址、免费v2ray节点每日更新、免费ss/v2ray/trojan节点、freefq ",
-      "stargazers_count": 15976,
+      "stargazers_count": 15985,
       "language": "",
-      "updated_at": "2026-12-19T11:15:26Z",
+      "updated_at": "2026-12-19T16:30:23Z",
       "private": false
     },
     {
@@ -661,9 +661,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 123189,
+      "stargazers_count": 123221,
       "language": "C#",
-      "updated_at": "2026-12-19T11:30:16Z",
+      "updated_at": "2026-12-19T16:32:03Z",
       "private": false
     },
     {
@@ -671,9 +671,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayNG",
       "html_url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stargazers_count": 68041,
+      "stargazers_count": 68065,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T11:31:45Z",
+      "updated_at": "2026-12-19T16:21:11Z",
       "private": false
     },
     {
@@ -681,9 +681,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 211699,
+      "stargazers_count": 211723,
       "language": "Markdown",
-      "updated_at": "2026-12-19T11:30:14Z",
+      "updated_at": "2026-12-19T16:30:06Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11163,
+      "stargazers_count": 11167,
       "language": "Java",
-      "updated_at": "2026-12-19T11:16:04Z",
+      "updated_at": "2026-12-19T14:59:52Z",
       "private": false
     },
     {
@@ -721,9 +721,9 @@ window.GITHUB_DATA = {
       "full_name": "KaringX/karing",
       "html_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "stargazers_count": 16696,
+      "stargazers_count": 16698,
       "language": "Dart",
-      "updated_at": "2026-12-19T11:03:05Z",
+      "updated_at": "2026-12-19T14:33:13Z",
       "private": false
     },
     {
@@ -741,9 +741,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 147129,
+      "stargazers_count": 147161,
       "language": "TypeScript",
-      "updated_at": "2026-12-19T11:25:27Z",
+      "updated_at": "2026-12-19T16:34:00Z",
       "private": false
     },
     {
@@ -751,9 +751,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/Release",
       "html_url": "https://github.com/FongMi/Release",
       "description": "",
-      "stargazers_count": 8060,
+      "stargazers_count": 8067,
       "language": "",
-      "updated_at": "2026-12-19T10:38:34Z",
+      "updated_at": "2026-12-19T15:38:51Z",
       "private": false
     },
     {
@@ -761,9 +761,9 @@ window.GITHUB_DATA = {
       "full_name": "SagerNet/sing-box",
       "html_url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
-      "stargazers_count": 41065,
+      "stargazers_count": 41086,
       "language": "Go",
-      "updated_at": "2026-12-19T11:08:49Z",
+      "updated_at": "2026-12-19T16:02:19Z",
       "private": false
     },
     {
@@ -771,9 +771,9 @@ window.GITHUB_DATA = {
       "full_name": "MatsuriDayo/NekoBoxForAndroid",
       "html_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
-      "stargazers_count": 23735,
+      "stargazers_count": 23737,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T10:04:35Z",
+      "updated_at": "2026-12-19T16:30:55Z",
       "private": false
     },
     {
@@ -791,9 +791,9 @@ window.GITHUB_DATA = {
       "full_name": "fanmingming/live",
       "html_url": "https://github.com/fanmingming/live",
       "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
-      "stargazers_count": 29180,
+      "stargazers_count": 29183,
       "language": "JavaScript",
-      "updated_at": "2026-12-19T11:26:06Z",
+      "updated_at": "2026-12-19T15:28:36Z",
       "private": false
     },
     {
@@ -811,9 +811,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 51760,
+      "stargazers_count": 51787,
       "language": "Kotlin",
-      "updated_at": "2026-12-19T10:54:21Z",
+      "updated_at": "2026-12-19T16:09:08Z",
       "private": false
     },
     {
@@ -831,9 +831,9 @@ window.GITHUB_DATA = {
       "full_name": "ikarus23/MifareClassicTool",
       "html_url": "https://github.com/ikarus23/MifareClassicTool",
       "description": "An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tags.",
-      "stargazers_count": 6651,
+      "stargazers_count": 6650,
       "language": "Java",
-      "updated_at": "2026-12-18T23:24:58Z",
+      "updated_at": "2026-12-19T15:01:42Z",
       "private": false
     },
     {
@@ -841,9 +841,9 @@ window.GITHUB_DATA = {
       "full_name": "Sle2p/AniCh",
       "html_url": "https://github.com/Sle2p/AniCh",
       "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "stargazers_count": 9465,
+      "stargazers_count": 9474,
       "language": "Dart",
-      "updated_at": "2026-12-19T11:24:34Z",
+      "updated_at": "2026-12-19T15:53:41Z",
       "private": false
     },
     {
@@ -851,9 +851,9 @@ window.GITHUB_DATA = {
       "full_name": "lizongying/my-tv",
       "html_url": "https://github.com/lizongying/my-tv",
       "description": "我的电视 电视直播软件，安装即可使用",
-      "stargazers_count": 31952,
+      "stargazers_count": 31951,
       "language": "C",
-      "updated_at": "2026-12-19T09:37:20Z",
+      "updated_at": "2026-12-19T14:17:48Z",
       "private": false
     },
     {
@@ -861,9 +861,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 165860,
+      "stargazers_count": 165954,
       "language": "Rust",
-      "updated_at": "2026-12-19T11:23:23Z",
+      "updated_at": "2026-12-19T16:31:14Z",
       "private": false
     },
     {
@@ -871,9 +871,9 @@ window.GITHUB_DATA = {
       "full_name": "suxuang/myIPTV",
       "html_url": "https://github.com/suxuang/myIPTV",
       "description": "【典藏版】高清直播源涵盖几乎所有卫视节目，内置完美台标加节目预告",
-      "stargazers_count": 5177,
+      "stargazers_count": 5176,
       "language": "",
-      "updated_at": "2026-12-19T11:07:19Z",
+      "updated_at": "2026-12-19T14:26:51Z",
       "private": false
     },
     {
@@ -1513,35 +1513,35 @@ window.GITHUB_DATA = {
       ]
     },
     "Liset999/ZenDesktop": {
-      "tag_name": "v5.2.6",
-      "name": "ZenDesktop v5.2.6",
-      "html_url": "https://github.com/Liset999/ZenDesktop/releases/tag/v5.2.6",
+      "tag_name": "v5.3.0",
+      "name": "ZenDesktop v5.3.0",
+      "html_url": "https://github.com/Liset999/ZenDesktop/releases/tag/v5.3.0",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-11-16T14:36:05Z",
+      "published_at": "2026-12-19T15:02:28Z",
       "assets": [
         {
           "name": "zen-status.exe",
           "size": 11264,
-          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.2.6/zen-status.exe",
+          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.3.0/zen-status.exe",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "ZenDesktop_OneKeyDeploy_v5.2.6.zip",
-          "size": 13902888,
-          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.2.6/ZenDesktop_OneKeyDeploy_v5.2.6.zip",
+          "name": "ZenDesktop_OneKeyDeploy_v5.3.0.zip",
+          "size": 14004805,
+          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.3.0/ZenDesktop_OneKeyDeploy_v5.3.0.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "ZenDesktop_OneKeyDeploy_v5.2.6_Offline.zip",
-          "size": 151291620,
-          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.2.6/ZenDesktop_OneKeyDeploy_v5.2.6_Offline.zip",
+          "name": "ZenDesktop_OneKeyDeploy_v5.3.0_Offline.zip",
+          "size": 151393537,
+          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.3.0/ZenDesktop_OneKeyDeploy_v5.3.0_Offline.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "ZenDesktop_OneKeyDeploy_v5.2.6_Online.zip",
-          "size": 2387320,
-          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.2.6/ZenDesktop_OneKeyDeploy_v5.2.6_Online.zip",
+          "name": "ZenDesktop_OneKeyDeploy_v5.3.0_Online.zip",
+          "size": 2489237,
+          "browser_download_url": "https://github.com/Liset999/ZenDesktop/releases/download/v5.3.0/ZenDesktop_OneKeyDeploy_v5.3.0_Online.zip",
           "content_type": "application/zip"
         }
       ]
@@ -3616,995 +3616,1007 @@ window.GITHUB_DATA = {
       ]
     },
     "SagerNet/sing-box": {
-      "tag_name": "v1.15.0-beta.3",
-      "name": "1.15.0-beta.3",
-      "html_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.3",
+      "tag_name": "v1.15.0-beta.4",
+      "name": "1.15.0-beta.4",
+      "html_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.4",
       "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-19T04:42:40Z",
+      "published_at": "2026-12-19T15:55:27Z",
       "assets": [
         {
-          "name": "SFA-1.15.0-beta.3-arm64-v8a.apk",
-          "size": 38247692,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-arm64-v8a.apk",
+          "name": "SFA-1.15.0-beta.4-arm64-v8a.apk",
+          "size": 38278228,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-armeabi-v7a.apk",
-          "size": 38479626,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-armeabi-v7a.apk",
+          "name": "SFA-1.15.0-beta.4-armeabi-v7a.apk",
+          "size": 38510566,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-legacy-android-5-arm64-v8a.apk",
-          "size": 33336606,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-legacy-android-5-arm64-v8a.apk",
+          "name": "SFA-1.15.0-beta.4-legacy-android-5-arm64-v8a.apk",
+          "size": 33366248,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-legacy-android-5-arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-legacy-android-5-armeabi-v7a.apk",
-          "size": 34085715,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-legacy-android-5-armeabi-v7a.apk",
+          "name": "SFA-1.15.0-beta.4-legacy-android-5-armeabi-v7a.apk",
+          "size": 34118105,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-legacy-android-5-armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-legacy-android-5-universal.apk",
-          "size": 111066584,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-legacy-android-5-universal.apk",
+          "name": "SFA-1.15.0-beta.4-legacy-android-5-universal.apk",
+          "size": 111199084,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-legacy-android-5-universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-legacy-android-5-x86.apk",
-          "size": 36084283,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-legacy-android-5-x86.apk",
+          "name": "SFA-1.15.0-beta.4-legacy-android-5-x86.apk",
+          "size": 36119340,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-legacy-android-5-x86.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-legacy-android-5-x86_64.apk",
-          "size": 35337683,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-legacy-android-5-x86_64.apk",
+          "name": "SFA-1.15.0-beta.4-legacy-android-5-x86_64.apk",
+          "size": 35373138,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-legacy-android-5-x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-universal.apk",
-          "size": 130133513,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-universal.apk",
+          "name": "SFA-1.15.0-beta.4-universal.apk",
+          "size": 130261557,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-x86.apk",
-          "size": 41607730,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-x86.apk",
+          "name": "SFA-1.15.0-beta.4-x86.apk",
+          "size": 41641290,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-x86.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SFA-1.15.0-beta.3-x86_64.apk",
-          "size": 40401299,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-1.15.0-beta.3-x86_64.apk",
+          "name": "SFA-1.15.0-beta.4-x86_64.apk",
+          "size": 40434319,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-1.15.0-beta.4-x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "SFA-version-metadata.json",
           "size": 61,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFA-version-metadata.json",
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFA-version-metadata.json",
           "content_type": "application/json"
         },
         {
-          "name": "SFI-1.15.0-beta.3-iphoneos-arm64.deb",
-          "size": 29388924,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFI-1.15.0-beta.3-iphoneos-arm64.deb",
+          "name": "SFI-1.15.0-beta.4-iphoneos-arm64.deb",
+          "size": 29402128,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFI-1.15.0-beta.4-iphoneos-arm64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "SFI-1.15.0-beta.3-iphoneos-arm64e.deb",
-          "size": 29393952,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFI-1.15.0-beta.3-iphoneos-arm64e.deb",
+          "name": "SFI-1.15.0-beta.4-iphoneos-arm64e.deb",
+          "size": 29416784,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFI-1.15.0-beta.4-iphoneos-arm64e.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "SFL-1.15.0-beta.3-aarch64.pkg.tar.zst",
-          "size": 126903750,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFL-1.15.0-beta.3-aarch64.pkg.tar.zst",
+          "name": "SFL-1.15.0-beta.4-aarch64.pkg.tar.zst",
+          "size": 126953953,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFL-1.15.0-beta.4-aarch64.pkg.tar.zst",
           "content_type": "application/zstd"
         },
         {
-          "name": "SFL-1.15.0-beta.3-aarch64.rpm",
-          "size": 111396117,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFL-1.15.0-beta.3-aarch64.rpm",
+          "name": "SFL-1.15.0-beta.4-aarch64.rpm",
+          "size": 111438837,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFL-1.15.0-beta.4-aarch64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "SFL-1.15.0-beta.3-amd64.deb",
-          "size": 119772658,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFL-1.15.0-beta.3-amd64.deb",
+          "name": "SFL-1.15.0-beta.4-amd64.deb",
+          "size": 119813750,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFL-1.15.0-beta.4-amd64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "SFL-1.15.0-beta.3-arm64.deb",
-          "size": 111400358,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFL-1.15.0-beta.3-arm64.deb",
+          "name": "SFL-1.15.0-beta.4-arm64.deb",
+          "size": 111419554,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFL-1.15.0-beta.4-arm64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "SFL-1.15.0-beta.3-x64.pkg.tar.zst",
-          "size": 129607386,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFL-1.15.0-beta.3-x64.pkg.tar.zst",
+          "name": "SFL-1.15.0-beta.4-x64.pkg.tar.zst",
+          "size": 129628782,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFL-1.15.0-beta.4-x64.pkg.tar.zst",
           "content_type": "application/zstd"
         },
         {
-          "name": "SFL-1.15.0-beta.3-x86_64.rpm",
-          "size": 119779941,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFL-1.15.0-beta.3-x86_64.rpm",
+          "name": "SFL-1.15.0-beta.4-x86_64.rpm",
+          "size": 119817261,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFL-1.15.0-beta.4-x86_64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "SFM-1.15.0-beta.3-Apple.pkg",
-          "size": 46590728,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFM-1.15.0-beta.3-Apple.pkg",
+          "name": "SFM-1.15.0-beta.4-Apple.pkg",
+          "size": 46635446,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFM-1.15.0-beta.4-Apple.pkg",
           "content_type": "application/x-xar"
         },
         {
-          "name": "SFM-1.15.0-beta.3-Intel.pkg",
-          "size": 54996046,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFM-1.15.0-beta.3-Intel.pkg",
+          "name": "SFM-1.15.0-beta.4-Intel.pkg",
+          "size": 55042660,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFM-1.15.0-beta.4-Intel.pkg",
           "content_type": "application/x-xar"
         },
         {
-          "name": "SFM-1.15.0-beta.3-Universal.pkg",
-          "size": 98741823,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFM-1.15.0-beta.3-Universal.pkg",
+          "name": "SFM-1.15.0-beta.4-Universal.pkg",
+          "size": 98838177,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFM-1.15.0-beta.4-Universal.pkg",
           "content_type": "application/x-xar"
         },
         {
-          "name": "SFM-1.15.0-beta.3.dSYMs.zip",
-          "size": 30403429,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFM-1.15.0-beta.3.dSYMs.zip",
+          "name": "SFM-1.15.0-beta.4.dSYMs.zip",
+          "size": 30408859,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFM-1.15.0-beta.4.dSYMs.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "SFW-1.15.0-beta.3-arm64.exe",
-          "size": 40392080,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFW-1.15.0-beta.3-arm64.exe",
+          "name": "SFW-1.15.0-beta.4-arm64.exe",
+          "size": 40432792,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFW-1.15.0-beta.4-arm64.exe",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "SFW-1.15.0-beta.3-x64.exe",
-          "size": 46043216,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/SFW-1.15.0-beta.3-x64.exe",
+          "name": "SFW-1.15.0-beta.4-arm64.pdb.zip",
+          "size": 18653358,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFW-1.15.0-beta.4-arm64.pdb.zip",
+          "content_type": "application/zip"
+        },
+        {
+          "name": "SFW-1.15.0-beta.4-x64.exe",
+          "size": 46085552,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFW-1.15.0-beta.4-x64.exe",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box-1.15.0-beta.3-android-386.tar.gz",
-          "size": 26992491,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-android-386.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-android-amd64.tar.gz",
-          "size": 26173956,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-android-amd64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-android-arm.tar.gz",
-          "size": 24898764,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-android-arm.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-android-arm64.tar.gz",
-          "size": 24143822,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-android-arm64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-darwin-amd64-legacy-macos-10.13.tar.gz",
-          "size": 24806366,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-darwin-amd64-legacy-macos-10.13.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-darwin-amd64.tar.gz",
-          "size": 30345345,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-darwin-amd64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-darwin-arm64.tar.gz",
-          "size": 27882789,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-darwin-arm64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-386-glibc.tar.gz",
-          "size": 30219899,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-386-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-386-musl.tar.gz",
-          "size": 30230310,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-386-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-386-softfloat.tar.gz",
-          "size": 24630773,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-386-softfloat.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-386.tar.gz",
-          "size": 24623927,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-386.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-amd64-glibc.tar.gz",
-          "size": 31429378,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-amd64-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-amd64-musl.tar.gz",
-          "size": 31458753,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-amd64-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-amd64.tar.gz",
-          "size": 30605355,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-amd64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-arm64-glibc.tar.gz",
-          "size": 28575157,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-arm64-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-arm64-musl.tar.gz",
-          "size": 28611329,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-arm64-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-arm64.tar.gz",
-          "size": 27980726,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-arm64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-armv5.tar.gz",
-          "size": 24238255,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-armv5.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-armv6.tar.gz",
-          "size": 24226872,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-armv6.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-armv7-glibc.tar.gz",
-          "size": 28931531,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-armv7-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-armv7-musl.tar.gz",
-          "size": 28961278,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-armv7-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-armv7.tar.gz",
-          "size": 24200489,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-armv7.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-loong64-glibc.tar.gz",
-          "size": 30153075,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-loong64-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-loong64-musl.tar.gz",
-          "size": 30181963,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-loong64-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-loong64.tar.gz",
-          "size": 24810420,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-loong64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mips-softfloat.tar.gz",
-          "size": 23542071,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mips-softfloat.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mips64-softfloat.tar.gz",
-          "size": 22835662,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mips64-softfloat.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mips64le-glibc.tar.gz",
-          "size": 28178627,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mips64le-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mips64le-softfloat.tar.gz",
-          "size": 22354205,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mips64le-softfloat.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mips64le.tar.gz",
-          "size": 22340923,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mips64le.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mipsle-glibc.tar.gz",
-          "size": 29370287,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mipsle-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mipsle-softfloat-musl.tar.gz",
-          "size": 29384016,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mipsle-softfloat-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mipsle-softfloat.tar.gz",
-          "size": 23091554,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mipsle-softfloat.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-mipsle.tar.gz",
-          "size": 23098234,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-mipsle.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-ppc64le.tar.gz",
-          "size": 23654206,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-ppc64le.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-riscv64-glibc.tar.gz",
-          "size": 29429692,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-riscv64-glibc.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-riscv64-musl.tar.gz",
-          "size": 29461753,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-riscv64-musl.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-riscv64.tar.gz",
-          "size": 24517793,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-riscv64.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-linux-s390x.tar.gz",
-          "size": 25484149,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-linux-s390x.tar.gz",
-          "content_type": "application/gzip"
-        },
-        {
-          "name": "sing-box-1.15.0-beta.3-windows-386-legacy-windows-7.zip",
-          "size": 24713157,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-windows-386-legacy-windows-7.zip",
+          "name": "SFW-1.15.0-beta.4-x64.pdb.zip",
+          "size": 18938469,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/SFW-1.15.0-beta.4-x64.pdb.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "sing-box-1.15.0-beta.3-windows-386.zip",
-          "size": 25372362,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-windows-386.zip",
+          "name": "sing-box-1.15.0-beta.4-android-386.tar.gz",
+          "size": 27023540,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-android-386.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-android-amd64.tar.gz",
+          "size": 26207078,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-android-amd64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-android-arm.tar.gz",
+          "size": 24928867,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-android-arm.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-android-arm64.tar.gz",
+          "size": 24177804,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-android-arm64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-darwin-amd64-legacy-macos-10.13.tar.gz",
+          "size": 24836735,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-darwin-amd64-legacy-macos-10.13.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-darwin-amd64.tar.gz",
+          "size": 30376745,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-darwin-amd64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-darwin-arm64.tar.gz",
+          "size": 27921268,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-darwin-arm64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-386-glibc.tar.gz",
+          "size": 30249465,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-386-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-386-musl.tar.gz",
+          "size": 30265860,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-386-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-386-softfloat.tar.gz",
+          "size": 24659610,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-386-softfloat.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-386.tar.gz",
+          "size": 24654061,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-386.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-amd64-glibc.tar.gz",
+          "size": 31463464,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-amd64-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-amd64-musl.tar.gz",
+          "size": 31491703,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-amd64-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-amd64.tar.gz",
+          "size": 30640242,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-amd64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-arm64-glibc.tar.gz",
+          "size": 28607499,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-arm64-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-arm64-musl.tar.gz",
+          "size": 28642178,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-arm64-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-arm64.tar.gz",
+          "size": 28015270,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-arm64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-armv5.tar.gz",
+          "size": 24266341,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-armv5.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-armv6.tar.gz",
+          "size": 24255252,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-armv6.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-armv7-glibc.tar.gz",
+          "size": 28965645,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-armv7-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-armv7-musl.tar.gz",
+          "size": 28990097,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-armv7-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-armv7.tar.gz",
+          "size": 24229258,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-armv7.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-loong64-glibc.tar.gz",
+          "size": 30186386,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-loong64-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-loong64-musl.tar.gz",
+          "size": 30219691,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-loong64-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-loong64.tar.gz",
+          "size": 24846651,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-loong64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mips-softfloat.tar.gz",
+          "size": 23568472,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mips-softfloat.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mips64-softfloat.tar.gz",
+          "size": 22872510,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mips64-softfloat.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mips64le-glibc.tar.gz",
+          "size": 28204206,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mips64le-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mips64le-softfloat.tar.gz",
+          "size": 22383010,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mips64le-softfloat.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mips64le.tar.gz",
+          "size": 22372568,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mips64le.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mipsle-glibc.tar.gz",
+          "size": 29405275,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mipsle-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mipsle-softfloat-musl.tar.gz",
+          "size": 29416060,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mipsle-softfloat-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mipsle-softfloat.tar.gz",
+          "size": 23121037,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mipsle-softfloat.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-mipsle.tar.gz",
+          "size": 23124986,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-mipsle.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-ppc64le.tar.gz",
+          "size": 23683523,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-ppc64le.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-riscv64-glibc.tar.gz",
+          "size": 29461697,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-riscv64-glibc.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-riscv64-musl.tar.gz",
+          "size": 29499749,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-riscv64-musl.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-riscv64.tar.gz",
+          "size": 24554466,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-riscv64.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-linux-s390x.tar.gz",
+          "size": 25523114,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-linux-s390x.tar.gz",
+          "content_type": "application/gzip"
+        },
+        {
+          "name": "sing-box-1.15.0-beta.4-windows-386-legacy-windows-7.zip",
+          "size": 24746863,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-386-legacy-windows-7.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "sing-box-1.15.0-beta.3-windows-amd64-legacy-windows-7.zip",
-          "size": 25642093,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-windows-amd64-legacy-windows-7.zip",
+          "name": "sing-box-1.15.0-beta.4-windows-386.zip",
+          "size": 25398742,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-386.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "sing-box-1.15.0-beta.3-windows-amd64.zip",
-          "size": 31663289,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-windows-amd64.zip",
+          "name": "sing-box-1.15.0-beta.4-windows-amd64-legacy-windows-7.zip",
+          "size": 25676484,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-amd64-legacy-windows-7.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "sing-box-1.15.0-beta.3-windows-arm64.zip",
-          "size": 28205153,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box-1.15.0-beta.3-windows-arm64.zip",
+          "name": "sing-box-1.15.0-beta.4-windows-amd64.zip",
+          "size": 31695961,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-amd64.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_aarch64.apk",
-          "size": 28451655,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_aarch64.apk",
+          "name": "sing-box-1.15.0-beta.4-windows-arm64.zip",
+          "size": 28241640,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box-1.15.0-beta.4-windows-arm64.zip",
+          "content_type": "application/zip"
+        },
+        {
+          "name": "sing-box_1.15.0-beta.4_linux_aarch64.apk",
+          "size": 28485423,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_aarch64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_aarch64.pkg.tar.zst",
-          "size": 27742843,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_aarch64.pkg.tar.zst",
+          "name": "sing-box_1.15.0-beta.4_linux_aarch64.pkg.tar.zst",
+          "size": 27775263,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_aarch64.pkg.tar.zst",
           "content_type": "application/zstd"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_aarch64.rpm",
-          "size": 28456301,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_aarch64.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_aarch64.rpm",
+          "size": 28491421,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_aarch64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_amd64.deb",
-          "size": 31268330,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_amd64.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_amd64.deb",
+          "size": 31304690,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_amd64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_arm64.deb",
-          "size": 28482822,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_arm64.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_arm64.deb",
+          "size": 28515328,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_arm64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_armel.deb",
-          "size": 24055860,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_armel.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_armel.deb",
+          "size": 24085782,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_armel.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_armhf.deb",
-          "size": 28782834,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_armhf.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_armhf.deb",
+          "size": 28809830,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_armhf.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_armv6hl.rpm",
-          "size": 23997372,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_armv6hl.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_armv6hl.rpm",
+          "size": 24028979,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_armv6hl.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_armv7.apk",
-          "size": 28716028,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_armv7.apk",
+          "name": "sing-box_1.15.0-beta.4_linux_armv7.apk",
+          "size": 28749343,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_armv7.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_armv7hl.pkg.tar.zst",
-          "size": 28121606,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_armv7hl.pkg.tar.zst",
+          "name": "sing-box_1.15.0-beta.4_linux_armv7hl.pkg.tar.zst",
+          "size": 28156685,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_armv7hl.pkg.tar.zst",
           "content_type": "application/zstd"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_armv7hl.rpm",
-          "size": 28724461,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_armv7hl.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_armv7hl.rpm",
+          "size": 28755491,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_armv7hl.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_i386.deb",
-          "size": 30038952,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_i386.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_i386.deb",
+          "size": 30070874,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_i386.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_i386.rpm",
-          "size": 29964817,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_i386.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_i386.rpm",
+          "size": 29997264,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_i386.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_loongarch64.apk",
-          "size": 29963296,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_loongarch64.apk",
+          "name": "sing-box_1.15.0-beta.4_linux_loongarch64.apk",
+          "size": 29997238,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_loongarch64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_loongarch64.deb",
-          "size": 30024168,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_loongarch64.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_loongarch64.deb",
+          "size": 30057890,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_loongarch64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_loongarch64.rpm",
-          "size": 29970065,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_loongarch64.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_loongarch64.rpm",
+          "size": 30003893,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_loongarch64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_mips64el.deb",
-          "size": 27971064,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_mips64el.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_mips64el.deb",
+          "size": 27996174,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_mips64el.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_mips64el.rpm",
-          "size": 27856793,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_mips64el.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_mips64el.rpm",
+          "size": 27882138,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_mips64el.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_mipsel.deb",
-          "size": 29185594,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_mipsel.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_mipsel.deb",
+          "size": 29217704,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_mipsel.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_mipsel.rpm",
-          "size": 29064492,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_mipsel.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_mipsel.rpm",
+          "size": 29095971,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_mipsel.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_ppc64el.deb",
-          "size": 23521876,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_ppc64el.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_ppc64el.deb",
+          "size": 23552694,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_ppc64el.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_ppc64le.rpm",
-          "size": 23451186,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_ppc64le.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_ppc64le.rpm",
+          "size": 23476501,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_ppc64le.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_riscv64.apk",
-          "size": 29334168,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_riscv64.apk",
+          "name": "sing-box_1.15.0-beta.4_linux_riscv64.apk",
+          "size": 29368048,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_riscv64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_riscv64.deb",
-          "size": 29350690,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_riscv64.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_riscv64.deb",
+          "size": 29382928,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_riscv64.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_riscv64.rpm",
-          "size": 29340765,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_riscv64.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_riscv64.rpm",
+          "size": 29373343,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_riscv64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_s390x.deb",
-          "size": 25095948,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_s390x.deb",
+          "name": "sing-box_1.15.0-beta.4_linux_s390x.deb",
+          "size": 25131766,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_s390x.deb",
           "content_type": "application/vnd.debian.binary-package"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_s390x.rpm",
-          "size": 25029143,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_s390x.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_s390x.rpm",
+          "size": 25062623,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_s390x.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_x86.apk",
-          "size": 29959045,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_x86.apk",
+          "name": "sing-box_1.15.0-beta.4_linux_x86.apk",
+          "size": 29990536,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_x86.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_x86_64.apk",
-          "size": 31202058,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_x86_64.apk",
+          "name": "sing-box_1.15.0-beta.4_linux_x86_64.apk",
+          "size": 31237234,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_x86_64.pkg.tar.zst",
-          "size": 30600152,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_x86_64.pkg.tar.zst",
+          "name": "sing-box_1.15.0-beta.4_linux_x86_64.pkg.tar.zst",
+          "size": 30618079,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_x86_64.pkg.tar.zst",
           "content_type": "application/zstd"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_linux_x86_64.rpm",
-          "size": 31210528,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_linux_x86_64.rpm",
+          "name": "sing-box_1.15.0-beta.4_linux_x86_64.rpm",
+          "size": 31242627,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_linux_x86_64.rpm",
           "content_type": "application/x-rpm"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a53.apk",
-          "size": 28451329,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a53.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a53.apk",
+          "size": 28485210,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a53.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a53.ipk",
-          "size": 28429199,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a53.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a53.ipk",
+          "size": 28464202,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a53.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a72.apk",
-          "size": 28451328,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a72.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a72.apk",
+          "size": 28485212,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a72.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a72.ipk",
-          "size": 28429192,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a72.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a72.ipk",
+          "size": 28464201,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a72.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a76.apk",
-          "size": 28451326,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a76.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a76.apk",
+          "size": 28485210,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a76.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a76.ipk",
-          "size": 28429195,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_cortex-a76.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a76.ipk",
+          "size": 28464202,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_cortex-a76.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_generic.apk",
-          "size": 28451336,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_generic.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_generic.apk",
+          "size": 28485185,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_generic.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_aarch64_generic.ipk",
-          "size": 28429196,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_aarch64_generic.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_aarch64_generic.ipk",
+          "size": 28464200,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_aarch64_generic.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_arm1176jzf-s_vfp.apk",
-          "size": 23992923,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_arm1176jzf-s_vfp.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_arm1176jzf-s_vfp.apk",
+          "size": 24021223,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_arm1176jzf-s_vfp.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_arm1176jzf-s_vfp.ipk",
-          "size": 24025150,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_arm1176jzf-s_vfp.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_arm1176jzf-s_vfp.ipk",
+          "size": 24054923,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_arm1176jzf-s_vfp.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_arm926ej-s.apk",
-          "size": 24004007,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_arm926ej-s.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_arm926ej-s.apk",
+          "size": 24027150,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_arm926ej-s.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_arm926ej-s.ipk",
-          "size": 24035343,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_arm926ej-s.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_arm926ej-s.ipk",
+          "size": 24064295,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_arm926ej-s.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a15_neon-vfpv4.apk",
-          "size": 28715819,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a15_neon-vfpv4.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a15_neon-vfpv4.apk",
+          "size": 28749110,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a15_neon-vfpv4.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
-          "size": 28754896,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
+          "size": 28780918,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a5_vfpv4.apk",
-          "size": 28715801,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a5_vfpv4.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a5_vfpv4.apk",
+          "size": 28749106,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a5_vfpv4.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a5_vfpv4.ipk",
-          "size": 28754860,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a5_vfpv4.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a5_vfpv4.ipk",
+          "size": 28780883,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a5_vfpv4.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7.apk",
-          "size": 24003986,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7.apk",
+          "size": 24027128,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7.ipk",
-          "size": 24035341,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7.ipk",
+          "size": 24064289,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_neon-vfpv4.apk",
-          "size": 28715812,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_neon-vfpv4.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_neon-vfpv4.apk",
+          "size": 28749106,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_neon-vfpv4.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
-          "size": 28754857,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
+          "size": 28780874,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_vfpv4.apk",
-          "size": 28715800,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_vfpv4.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_vfpv4.apk",
+          "size": 28749107,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_vfpv4.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_vfpv4.ipk",
-          "size": 28754862,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a7_vfpv4.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_vfpv4.ipk",
+          "size": 28780871,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a7_vfpv4.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a8_vfpv3.apk",
-          "size": 28715805,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a8_vfpv3.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a8_vfpv3.apk",
+          "size": 28749109,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a8_vfpv3.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a8_vfpv3.ipk",
-          "size": 28754862,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a8_vfpv3.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a8_vfpv3.ipk",
+          "size": 28780882,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a8_vfpv3.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9.apk",
-          "size": 24003988,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9.apk",
+          "size": 24027128,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9.ipk",
-          "size": 24035342,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9.ipk",
+          "size": 24064299,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_neon.apk",
-          "size": 28715819,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_neon.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_neon.apk",
+          "size": 28749109,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_neon.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_neon.ipk",
-          "size": 28754863,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_neon.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_neon.ipk",
+          "size": 28780874,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_neon.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_vfpv3-d16.apk",
-          "size": 28715813,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_vfpv3-d16.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_vfpv3-d16.apk",
+          "size": 28749105,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_vfpv3-d16.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
-          "size": 28754861,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
+          "size": 28780920,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_fa526.apk",
-          "size": 24003990,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_fa526.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_fa526.apk",
+          "size": 24027129,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_fa526.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_fa526.ipk",
-          "size": 24035350,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_fa526.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_fa526.ipk",
+          "size": 24064282,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_fa526.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_xscale.apk",
-          "size": 24003991,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_xscale.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_xscale.apk",
+          "size": 24027144,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_xscale.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_arm_xscale.ipk",
-          "size": 24035340,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_arm_xscale.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_arm_xscale.ipk",
+          "size": 24064288,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_arm_xscale.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_i386_pentium-mmx.apk",
-          "size": 24369774,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_i386_pentium-mmx.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_i386_pentium-mmx.apk",
+          "size": 24404309,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_i386_pentium-mmx.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_i386_pentium-mmx.ipk",
-          "size": 24428925,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_i386_pentium-mmx.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_i386_pentium-mmx.ipk",
+          "size": 24455800,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_i386_pentium-mmx.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_i386_pentium4.apk",
-          "size": 29958750,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_i386_pentium4.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_i386_pentium4.apk",
+          "size": 29990321,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_i386_pentium4.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_i386_pentium4.ipk",
-          "size": 30015676,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_i386_pentium4.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_i386_pentium4.ipk",
+          "size": 30047235,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_i386_pentium4.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_loongarch64_generic.apk",
-          "size": 29962989,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_loongarch64_generic.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_loongarch64_generic.apk",
+          "size": 29996944,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_loongarch64_generic.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_loongarch64_generic.ipk",
-          "size": 29908066,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_loongarch64_generic.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_loongarch64_generic.ipk",
+          "size": 29942775,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_loongarch64_generic.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips64el_mips64r2.apk",
-          "size": 22071521,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips64el_mips64r2.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips64el_mips64r2.apk",
+          "size": 22101012,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips64el_mips64r2.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips64el_mips64r2.ipk",
-          "size": 22117083,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips64el_mips64r2.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips64el_mips64r2.ipk",
+          "size": 22144963,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips64el_mips64r2.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips64_mips64r2.apk",
-          "size": 22281401,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips64_mips64r2.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips64_mips64r2.apk",
+          "size": 22307748,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips64_mips64r2.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips64_mips64r2.ipk",
-          "size": 22290683,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips64_mips64r2.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips64_mips64r2.ipk",
+          "size": 22321200,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips64_mips64r2.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips64_octeonplus.apk",
-          "size": 22281444,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips64_octeonplus.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips64_octeonplus.apk",
+          "size": 22307756,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips64_octeonplus.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips64_octeonplus.ipk",
-          "size": 22290685,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips64_octeonplus.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips64_octeonplus.ipk",
+          "size": 22321204,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips64_octeonplus.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_24kc.apk",
-          "size": 29056622,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_24kc.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_24kc.apk",
+          "size": 29088903,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_24kc.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_24kc.ipk",
-          "size": 29149718,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_24kc.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_24kc.ipk",
+          "size": 29182985,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_24kc.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_24kc_24kf.apk",
-          "size": 22833137,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_24kc_24kf.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_24kc_24kf.apk",
+          "size": 22858570,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_24kc_24kf.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_24kc_24kf.ipk",
-          "size": 22898254,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_24kc_24kf.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_24kc_24kf.ipk",
+          "size": 22922290,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_24kc_24kf.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_74kc.apk",
-          "size": 29056623,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_74kc.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_74kc.apk",
+          "size": 29088904,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_74kc.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_74kc.ipk",
-          "size": 29149723,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_74kc.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_74kc.ipk",
+          "size": 29182984,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_74kc.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_mips32.apk",
-          "size": 29056622,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_mips32.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_mips32.apk",
+          "size": 29088905,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_mips32.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mipsel_mips32.ipk",
-          "size": 29149720,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mipsel_mips32.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mipsel_mips32.ipk",
+          "size": 29182985,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mipsel_mips32.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips_24kc.apk",
-          "size": 23020947,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips_24kc.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips_24kc.apk",
+          "size": 23051435,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips_24kc.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips_24kc.ipk",
-          "size": 23068508,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips_24kc.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips_24kc.ipk",
+          "size": 23098883,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips_24kc.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips_4kec.apk",
-          "size": 23020946,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips_4kec.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips_4kec.apk",
+          "size": 23051433,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips_4kec.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips_4kec.ipk",
-          "size": 23068508,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips_4kec.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips_4kec.ipk",
+          "size": 23098882,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips_4kec.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips_mips32.apk",
-          "size": 23020920,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips_mips32.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips_mips32.apk",
+          "size": 23051434,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips_mips32.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_mips_mips32.ipk",
-          "size": 23068506,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_mips_mips32.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_mips_mips32.ipk",
+          "size": 23098884,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_mips_mips32.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_riscv64_generic.apk",
-          "size": 29333979,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_riscv64_generic.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_riscv64_generic.apk",
+          "size": 29367841,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_riscv64_generic.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_riscv64_generic.ipk",
-          "size": 29273343,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_riscv64_generic.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_riscv64_generic.ipk",
+          "size": 29304733,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_riscv64_generic.ipk",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_x86_64.apk",
-          "size": 31201841,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_x86_64.apk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_x86_64.apk",
+          "size": 31236869,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "sing-box_1.15.0-beta.3_openwrt_x86_64.ipk",
-          "size": 31220956,
-          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.3/sing-box_1.15.0-beta.3_openwrt_x86_64.ipk",
+          "name": "sing-box_1.15.0-beta.4_openwrt_x86_64.ipk",
+          "size": 31256917,
+          "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.4/sing-box_1.15.0-beta.4_openwrt_x86_64.ipk",
           "content_type": "application/octet-stream"
         }
       ]
@@ -4755,83 +4767,83 @@ window.GITHUB_DATA = {
       ]
     },
     "Sle2p/AniCh": {
-      "tag_name": "1.5.31",
-      "name": "1.5.31",
-      "html_url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.31",
+      "tag_name": "1.5.32",
+      "name": "1.5.32",
+      "html_url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.32",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-16T05:56:05Z",
+      "published_at": "2026-12-19T13:42:45Z",
       "assets": [
         {
-          "name": "anich-android-arm64-v8a-1.5.31.apk",
-          "size": 26930000,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-android-arm64-v8a-1.5.31.apk",
+          "name": "anich-android-arm64-v8a-1.5.32.apk",
+          "size": 26967895,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-android-arm64-v8a-1.5.32.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "anich-android-armeabi-v7a-1.5.31.apk",
-          "size": 25376504,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-android-armeabi-v7a-1.5.31.apk",
+          "name": "anich-android-armeabi-v7a-1.5.32.apk",
+          "size": 25424416,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-android-armeabi-v7a-1.5.32.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "anich-android-universal-1.5.31.apk",
-          "size": 76447349,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-android-universal-1.5.31.apk",
+          "name": "anich-android-universal-1.5.32.apk",
+          "size": 76565460,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-android-universal-1.5.32.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "anich-android-x86_64-1.5.31.apk",
-          "size": 27334498,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-android-x86_64-1.5.31.apk",
+          "name": "anich-android-x86_64-1.5.32.apk",
+          "size": 27378316,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-android-x86_64-1.5.32.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "anich-ios-no_sign-1.5.31.ipa",
-          "size": 41666992,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "name": "anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "anich-linux-1.5.31.deb",
-          "size": 22703122,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-linux-1.5.31.deb",
+          "name": "anich-linux-1.5.32.deb",
+          "size": 22742292,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-linux-1.5.32.deb",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "anich-linux-1.5.31.zip",
-          "size": 30647684,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-linux-1.5.31.zip",
+          "name": "anich-linux-1.5.32.zip",
+          "size": 30702363,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-linux-1.5.32.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "anich-macos-1.5.31.dmg",
-          "size": 56827122,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-macos-1.5.31.dmg",
+          "name": "anich-macos-1.5.32.dmg",
+          "size": 56984124,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-macos-1.5.32.dmg",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "anich-macos-1.5.31.zip",
-          "size": 55493815,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-macos-1.5.31.zip",
+          "name": "anich-macos-1.5.32.zip",
+          "size": 55618965,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-macos-1.5.32.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "anich-ohos-unsigned-1.5.31.hap",
-          "size": 74808654,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ohos-unsigned-1.5.31.hap",
+          "name": "anich-ohos-unsigned-1.5.32.hap",
+          "size": 74924421,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ohos-unsigned-1.5.32.hap",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "anich-windows-1.5.31.zip",
-          "size": 50487103,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-windows-1.5.31.zip",
+          "name": "anich-windows-1.5.32.zip",
+          "size": 50594776,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-windows-1.5.32.zip",
           "content_type": "application/zip"
         },
         {
-          "name": "anich-windows-installer-1.5.31.exe",
-          "size": 38053536,
-          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-windows-installer-1.5.31.exe",
+          "name": "anich-windows-installer-1.5.32.exe",
+          "size": 38141766,
+          "browser_download_url": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-windows-installer-1.5.32.exe",
           "content_type": "application/octet-stream"
         }
       ]
