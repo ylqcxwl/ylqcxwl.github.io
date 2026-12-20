@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-20T16:52:50.058531+00:00",
+  "generatedAt": "2026-12-20T21:08:42.192554+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 25858,
+      "stargazers_count": 25890,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:45:32Z",
+      "updated_at": "2026-12-20T21:01:16Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
-      "stargazers_count": 1534,
+      "stargazers_count": 1537,
       "language": "TypeScript",
-      "updated_at": "2026-12-20T16:27:19Z",
+      "updated_at": "2026-12-20T18:20:55Z",
       "private": false
     },
     {
@@ -191,9 +191,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 5530,
+      "stargazers_count": 5546,
       "language": "Go",
-      "updated_at": "2026-12-20T16:51:16Z",
+      "updated_at": "2026-12-20T20:13:14Z",
       "private": false
     },
     {
@@ -221,9 +221,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 15110,
+      "stargazers_count": 15118,
       "language": "Rust",
-      "updated_at": "2026-12-20T16:47:03Z",
+      "updated_at": "2026-12-20T20:08:32Z",
       "private": false
     },
     {
@@ -231,9 +231,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 7306,
+      "stargazers_count": 7310,
       "language": "TypeScript",
-      "updated_at": "2026-12-20T16:50:05Z",
+      "updated_at": "2026-12-20T18:09:06Z",
       "private": false
     },
     {
@@ -261,9 +261,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 10272,
+      "stargazers_count": 10276,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:23:55Z",
+      "updated_at": "2026-12-20T20:10:15Z",
       "private": false
     },
     {
@@ -271,9 +271,9 @@ window.GITHUB_DATA = {
       "full_name": "Liset999/ZenDesktop",
       "html_url": "https://github.com/Liset999/ZenDesktop",
       "description": "A ultra-lightweight, high-performance Windows desktop and taskbar enhancement utility with a native C++ Windhawk mod and a standalone tray daemon.",
-      "stargazers_count": 1021,
+      "stargazers_count": 1022,
       "language": "C++",
-      "updated_at": "2026-12-20T10:21:44Z",
+      "updated_at": "2026-12-20T18:54:05Z",
       "private": false
     },
     {
@@ -301,9 +301,9 @@ window.GITHUB_DATA = {
       "full_name": "JosefNemec/Playnite",
       "html_url": "https://github.com/JosefNemec/Playnite",
       "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
-      "stargazers_count": 14793,
+      "stargazers_count": 14795,
       "language": "C#",
-      "updated_at": "2026-12-20T14:23:45Z",
+      "updated_at": "2026-12-20T20:26:09Z",
       "private": false
     },
     {
@@ -321,9 +321,9 @@ window.GITHUB_DATA = {
       "full_name": "Droid-Deck/DroidDeck",
       "html_url": "https://github.com/Droid-Deck/DroidDeck",
       "description": "DroidDeck brings the SteamOS experience to Android",
-      "stargazers_count": 25347,
+      "stargazers_count": 25357,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T15:41:08Z",
+      "updated_at": "2026-12-20T21:06:23Z",
       "private": false
     },
     {
@@ -331,9 +331,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 404024,
+      "stargazers_count": 404035,
       "language": "Python",
-      "updated_at": "2026-12-20T16:44:11Z",
+      "updated_at": "2026-12-20T21:08:19Z",
       "private": false
     },
     {
@@ -351,9 +351,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 41667,
+      "stargazers_count": 41674,
       "language": "JavaScript",
-      "updated_at": "2026-12-20T16:50:25Z",
+      "updated_at": "2026-12-20T20:15:05Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 15496,
+      "stargazers_count": 15505,
       "language": "TypeScript",
-      "updated_at": "2026-12-20T16:52:16Z",
+      "updated_at": "2026-12-20T20:57:54Z",
       "private": false
     },
     {
@@ -371,9 +371,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 11248,
+      "stargazers_count": 11252,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:49:40Z",
+      "updated_at": "2026-12-20T21:02:26Z",
       "private": false
     },
     {
@@ -391,9 +391,9 @@ window.GITHUB_DATA = {
       "full_name": "PDFCraftTool/pdfcraft",
       "html_url": "https://github.com/PDFCraftTool/pdfcraft",
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
-      "stargazers_count": 10026,
+      "stargazers_count": 10027,
       "language": "TypeScript",
-      "updated_at": "2026-12-20T15:17:17Z",
+      "updated_at": "2026-12-20T17:18:42Z",
       "private": false
     },
     {
@@ -401,9 +401,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3422,
+      "stargazers_count": 3424,
       "language": "Dart",
-      "updated_at": "2026-12-20T15:23:37Z",
+      "updated_at": "2026-12-20T21:00:11Z",
       "private": false
     },
     {
@@ -411,9 +411,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 51072,
+      "stargazers_count": 51080,
       "language": "JavaScript",
-      "updated_at": "2026-12-20T16:52:28Z",
+      "updated_at": "2026-12-20T19:26:26Z",
       "private": false
     },
     {
@@ -423,7 +423,7 @@ window.GITHUB_DATA = {
       "description": "WebHomeTV 基于FongMi二次开发，增强了 WebHome 自定义首页、App Native SDK、网盘链接检测 和 Nostr推荐首页。  这个项目的核心目标是让 CSP 站点首页可以变成一个真正可开发的网页应用：开发者可以用 HTML/CSS/JavaScript 定制首页，再通过 App 暴露的 Native 能力完成搜索、播放、跨域请求、资源代理、最近观看、网盘检测和状态同步。",
       "stargazers_count": 2049,
       "language": "Java",
-      "updated_at": "2026-12-20T15:29:28Z",
+      "updated_at": "2026-12-20T20:12:44Z",
       "private": false
     },
     {
@@ -431,9 +431,9 @@ window.GITHUB_DATA = {
       "full_name": "mihonapp/mihon",
       "html_url": "https://github.com/mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
-      "stargazers_count": 26370,
+      "stargazers_count": 26375,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:46:46Z",
+      "updated_at": "2026-12-20T20:31:49Z",
       "private": false
     },
     {
@@ -441,9 +441,9 @@ window.GITHUB_DATA = {
       "full_name": "dorianborian/sesame-robot",
       "html_url": "https://github.com/dorianborian/sesame-robot",
       "description": "An open and affordable mini quadruped robot based on ESP32.",
-      "stargazers_count": 5369,
+      "stargazers_count": 5370,
       "language": "C",
-      "updated_at": "2026-12-19T22:19:06Z",
+      "updated_at": "2026-12-20T19:31:38Z",
       "private": false
     },
     {
@@ -471,9 +471,9 @@ window.GITHUB_DATA = {
       "full_name": "home-assistant/android",
       "html_url": "https://github.com/home-assistant/android",
       "description": "Home Assistant Companion for Android",
-      "stargazers_count": 4132,
+      "stargazers_count": 4134,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:36:23Z",
+      "updated_at": "2026-12-20T20:43:22Z",
       "private": false
     },
     {
@@ -481,9 +481,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 67504,
+      "stargazers_count": 67518,
       "language": "Java",
-      "updated_at": "2026-12-20T16:19:39Z",
+      "updated_at": "2026-12-20T20:11:37Z",
       "private": false
     },
     {
@@ -491,9 +491,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22708,
+      "stargazers_count": 22709,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:39:50Z",
+      "updated_at": "2026-12-20T20:08:58Z",
       "private": false
     },
     {
@@ -501,9 +501,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 46638,
+      "stargazers_count": 46641,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T15:53:26Z",
+      "updated_at": "2026-12-20T20:30:54Z",
       "private": false
     },
     {
@@ -511,9 +511,9 @@ window.GITHUB_DATA = {
       "full_name": "sipeter/CloneTTS",
       "html_url": "https://github.com/sipeter/CloneTTS",
       "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
-      "stargazers_count": 956,
+      "stargazers_count": 955,
       "language": "",
-      "updated_at": "2026-12-20T14:13:59Z",
+      "updated_at": "2026-12-20T18:08:40Z",
       "private": false
     },
     {
@@ -523,7 +523,7 @@ window.GITHUB_DATA = {
       "description": "",
       "stargazers_count": 16951,
       "language": "Python",
-      "updated_at": "2026-12-20T16:42:34Z",
+      "updated_at": "2026-12-20T18:20:37Z",
       "private": false
     },
     {
@@ -591,9 +591,9 @@ window.GITHUB_DATA = {
       "full_name": "obsidianmd/obsidian-releases",
       "html_url": "https://github.com/obsidianmd/obsidian-releases",
       "description": "Community plugins list, theme list, and releases of Obsidian.",
-      "stargazers_count": 24339,
+      "stargazers_count": 24343,
       "language": "",
-      "updated_at": "2026-12-20T16:42:35Z",
+      "updated_at": "2026-12-20T19:43:44Z",
       "private": false
     },
     {
@@ -601,9 +601,9 @@ window.GITHUB_DATA = {
       "full_name": "desktop/desktop",
       "html_url": "https://github.com/desktop/desktop",
       "description": "Focus on what matters instead of fighting with Git.",
-      "stargazers_count": 22259,
+      "stargazers_count": 22260,
       "language": "TypeScript",
-      "updated_at": "2026-12-20T09:23:03Z",
+      "updated_at": "2026-12-20T18:44:09Z",
       "private": false
     },
     {
@@ -631,9 +631,9 @@ window.GITHUB_DATA = {
       "full_name": "free-nodes/v2rayfree",
       "html_url": "https://github.com/free-nodes/v2rayfree",
       "description": "免费节点、免费v2ray节点、最新公益免费v2ray节点订阅地址、免费v2ray节点每日更新、免费ss/v2ray/trojan节点、freefq ",
-      "stargazers_count": 16015,
+      "stargazers_count": 16016,
       "language": "",
-      "updated_at": "2026-12-20T16:39:32Z",
+      "updated_at": "2026-12-20T17:12:21Z",
       "private": false
     },
     {
@@ -661,9 +661,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 123303,
+      "stargazers_count": 123306,
       "language": "C#",
-      "updated_at": "2026-12-20T16:12:50Z",
+      "updated_at": "2026-12-20T21:00:27Z",
       "private": false
     },
     {
@@ -671,9 +671,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayNG",
       "html_url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stargazers_count": 68115,
+      "stargazers_count": 68120,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:42:36Z",
+      "updated_at": "2026-12-20T19:07:53Z",
       "private": false
     },
     {
@@ -681,9 +681,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 211858,
+      "stargazers_count": 211855,
       "language": "Markdown",
-      "updated_at": "2026-12-20T16:36:49Z",
+      "updated_at": "2026-12-20T19:43:42Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11173,
+      "stargazers_count": 11174,
       "language": "Java",
-      "updated_at": "2026-12-20T15:00:09Z",
+      "updated_at": "2026-12-20T18:35:04Z",
       "private": false
     },
     {
@@ -721,9 +721,9 @@ window.GITHUB_DATA = {
       "full_name": "KaringX/karing",
       "html_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "stargazers_count": 16721,
+      "stargazers_count": 16723,
       "language": "Dart",
-      "updated_at": "2026-12-20T16:24:24Z",
+      "updated_at": "2026-12-20T19:05:47Z",
       "private": false
     },
     {
@@ -741,9 +741,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 147233,
+      "stargazers_count": 147245,
       "language": "TypeScript",
-      "updated_at": "2026-12-20T16:00:02Z",
+      "updated_at": "2026-12-20T20:49:37Z",
       "private": false
     },
     {
@@ -753,7 +753,7 @@ window.GITHUB_DATA = {
       "description": "",
       "stargazers_count": 8084,
       "language": "",
-      "updated_at": "2026-12-20T16:18:16Z",
+      "updated_at": "2026-12-20T18:08:24Z",
       "private": false
     },
     {
@@ -761,9 +761,9 @@ window.GITHUB_DATA = {
       "full_name": "SagerNet/sing-box",
       "html_url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
-      "stargazers_count": 41125,
+      "stargazers_count": 41127,
       "language": "Go",
-      "updated_at": "2026-12-20T16:35:06Z",
+      "updated_at": "2026-12-20T20:36:25Z",
       "private": false
     },
     {
@@ -773,7 +773,7 @@ window.GITHUB_DATA = {
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
       "stargazers_count": 23749,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T15:59:57Z",
+      "updated_at": "2026-12-20T18:08:22Z",
       "private": false
     },
     {
@@ -811,9 +811,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 51838,
+      "stargazers_count": 51842,
       "language": "Kotlin",
-      "updated_at": "2026-12-20T16:07:32Z",
+      "updated_at": "2026-12-20T20:23:19Z",
       "private": false
     },
     {
@@ -841,9 +841,9 @@ window.GITHUB_DATA = {
       "full_name": "Sle2p/AniCh",
       "html_url": "https://github.com/Sle2p/AniCh",
       "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "stargazers_count": 9508,
+      "stargazers_count": 9511,
       "language": "Dart",
-      "updated_at": "2026-12-20T16:46:02Z",
+      "updated_at": "2026-12-20T19:14:03Z",
       "private": false
     },
     {
@@ -851,9 +851,9 @@ window.GITHUB_DATA = {
       "full_name": "lizongying/my-tv",
       "html_url": "https://github.com/lizongying/my-tv",
       "description": "我的电视 电视直播软件，安装即可使用",
-      "stargazers_count": 31945,
+      "stargazers_count": 31946,
       "language": "C",
-      "updated_at": "2026-12-20T16:02:52Z",
+      "updated_at": "2026-12-20T19:57:30Z",
       "private": false
     },
     {
@@ -861,9 +861,9 @@ window.GITHUB_DATA = {
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 166179,
+      "stargazers_count": 166198,
       "language": "Rust",
-      "updated_at": "2026-12-20T16:43:56Z",
+      "updated_at": "2026-12-20T21:00:16Z",
       "private": false
     },
     {
@@ -977,65 +977,65 @@ window.GITHUB_DATA = {
       ]
     },
     "7788dev/PandaTv": {
-      "tag_name": "v1.2.16",
-      "name": "Panda v1.2.16",
-      "html_url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.16",
+      "tag_name": "v1.2.17",
+      "name": "Panda v1.2.17",
+      "html_url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.17",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-20T07:39:10Z",
+      "published_at": "2026-12-20T18:19:57Z",
       "assets": [
         {
-          "name": "Panda-1.2.16-linux-amd64.deb",
-          "size": 108135868,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-1.2.16-linux-amd64.deb",
+          "name": "Panda-1.2.17-linux-amd64.deb",
+          "size": 108140216,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-1.2.17-linux-amd64.deb",
           "content_type": "application/x-debian-package"
         },
         {
-          "name": "Panda-1.2.16-linux-x86_64.AppImage",
-          "size": 132604216,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-1.2.16-linux-x86_64.AppImage",
+          "name": "Panda-1.2.17-linux-x86_64.AppImage",
+          "size": 132608473,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-1.2.17-linux-x86_64.AppImage",
           "content_type": "application/vnd.appimage"
         },
         {
-          "name": "Panda-1.2.16-mac-arm64.dmg",
-          "size": 124460593,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-1.2.16-mac-arm64.dmg",
+          "name": "Panda-1.2.17-mac-arm64.dmg",
+          "size": 124458830,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-1.2.17-mac-arm64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "Panda-1.2.16-mac-x64.dmg",
-          "size": 131507513,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-1.2.16-mac-x64.dmg",
+          "name": "Panda-1.2.17-mac-x64.dmg",
+          "size": 131526283,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-1.2.17-mac-x64.dmg",
           "content_type": "application/x-apple-diskimage"
         },
         {
-          "name": "Panda-1.2.16-Setup.exe",
-          "size": 117147220,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-1.2.16-Setup.exe",
+          "name": "Panda-1.2.17-Setup.exe",
+          "size": 117152420,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-1.2.17-Setup.exe",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "Panda-Android-1.2.15.apk",
-          "size": 4001453,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-Android-1.2.15.apk",
+          "name": "Panda-Android-1.2.16.apk",
+          "size": 4007270,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-Android-1.2.16.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "Panda-iOS-1.2.15-unsigned.ipa",
-          "size": 3821687,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-iOS-1.2.15-unsigned.ipa",
+          "name": "Panda-iOS-1.2.16-unsigned.ipa",
+          "size": 3827022,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-iOS-1.2.16-unsigned.ipa",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "Panda-TV-1.2.10.apk",
-          "size": 14804701,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/Panda-TV-1.2.10.apk",
+          "name": "Panda-TV-1.2.11.apk",
+          "size": 14808866,
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/Panda-TV-1.2.11.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 742,
-          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.16/SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/7788dev/PandaTv/releases/download/v1.2.17/SHA256SUMS.txt",
           "content_type": "text/plain; charset=utf-8"
         }
       ]
