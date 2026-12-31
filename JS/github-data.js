@@ -1,5 +1,5 @@
 window.GITHUB_DATA = {
-  "generatedAt": "2026-12-30T23:18:20.124399+00:00",
+  "generatedAt": "2026-12-31T05:09:24.691886+00:00",
   "owner": "ylqcxwl",
   "repos": [
     {
@@ -171,9 +171,9 @@ window.GITHUB_DATA = {
       "full_name": "komi-store/komi-store",
       "html_url": "https://github.com/komi-store/komi-store",
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "stargazers_count": 28532,
+      "stargazers_count": 28590,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T23:06:44Z",
+      "updated_at": "2026-12-31T05:03:05Z",
       "private": false
     },
     {
@@ -181,9 +181,9 @@ window.GITHUB_DATA = {
       "full_name": "7788dev/PandaTv",
       "html_url": "https://github.com/7788dev/PandaTv",
       "description": "【PandaTv】一款适配多端开源美观的影视程序，支持高清观影，海量弹幕，稳定多源，IPTV直播",
-      "stargazers_count": 2093,
+      "stargazers_count": 2120,
       "language": "TypeScript",
-      "updated_at": "2026-12-30T23:12:02Z",
+      "updated_at": "2026-12-31T05:01:14Z",
       "private": false
     },
     {
@@ -191,9 +191,9 @@ window.GITHUB_DATA = {
       "full_name": "margbug01/MyDouyin",
       "html_url": "https://github.com/margbug01/MyDouyin",
       "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-      "stargazers_count": 7454,
+      "stargazers_count": 7536,
       "language": "Go",
-      "updated_at": "2026-12-30T22:55:27Z",
+      "updated_at": "2026-12-31T05:07:53Z",
       "private": false
     },
     {
@@ -211,9 +211,9 @@ window.GITHUB_DATA = {
       "full_name": "linjiejim/ohmwork",
       "html_url": "https://github.com/linjiejim/ohmwork",
       "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
-      "stargazers_count": 2240,
+      "stargazers_count": 2260,
       "language": "TypeScript",
-      "updated_at": "2026-12-30T22:33:22Z",
+      "updated_at": "2026-12-31T05:03:36Z",
       "private": false
     },
     {
@@ -221,9 +221,9 @@ window.GITHUB_DATA = {
       "full_name": "Minireel/HGhub",
       "html_url": "https://github.com/Minireel/HGhub",
       "description": "Plug-in media player",
-      "stargazers_count": 15584,
+      "stargazers_count": 15593,
       "language": "Rust",
-      "updated_at": "2026-12-30T23:15:01Z",
+      "updated_at": "2026-12-31T03:52:03Z",
       "private": false
     },
     {
@@ -231,9 +231,9 @@ window.GITHUB_DATA = {
       "full_name": "zxsos/HGhubX",
       "html_url": "https://github.com/zxsos/HGhubX",
       "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "stargazers_count": 7672,
+      "stargazers_count": 7678,
       "language": "TypeScript",
-      "updated_at": "2026-12-30T23:11:41Z",
+      "updated_at": "2026-12-31T03:05:24Z",
       "private": false
     },
     {
@@ -261,9 +261,9 @@ window.GITHUB_DATA = {
       "full_name": "tidain/YunX-Desktop",
       "html_url": "https://github.com/tidain/YunX-Desktop",
       "description": "YunX（云析）的官方 windows 桌面端",
-      "stargazers_count": 10831,
+      "stargazers_count": 10850,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T20:54:30Z",
+      "updated_at": "2026-12-31T04:38:38Z",
       "private": false
     },
     {
@@ -271,9 +271,9 @@ window.GITHUB_DATA = {
       "full_name": "Liset999/ZenDesktop",
       "html_url": "https://github.com/Liset999/ZenDesktop",
       "description": "A ultra-lightweight, high-performance Windows desktop and taskbar enhancement utility with a native C++ Windhawk mod and a standalone tray daemon.",
-      "stargazers_count": 1045,
+      "stargazers_count": 1047,
       "language": "C++",
-      "updated_at": "2026-12-30T05:38:38Z",
+      "updated_at": "2026-12-31T02:44:08Z",
       "private": false
     },
     {
@@ -301,9 +301,9 @@ window.GITHUB_DATA = {
       "full_name": "JosefNemec/Playnite",
       "html_url": "https://github.com/JosefNemec/Playnite",
       "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
-      "stargazers_count": 14880,
+      "stargazers_count": 14883,
       "language": "C#",
-      "updated_at": "2026-12-30T22:34:26Z",
+      "updated_at": "2026-12-31T03:58:53Z",
       "private": false
     },
     {
@@ -313,7 +313,7 @@ window.GITHUB_DATA = {
       "description": "Android 小说、漫画与电子书阅读器；支持 TXT、EPUB、CBZ、本地书架、多源搜索、下载与离线阅读。 Android novel, manga & ebook reader.",
       "stargazers_count": 723,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T21:02:32Z",
+      "updated_at": "2026-12-31T02:56:15Z",
       "private": false
     },
     {
@@ -321,9 +321,9 @@ window.GITHUB_DATA = {
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stargazers_count": 404610,
+      "stargazers_count": 404616,
       "language": "Python",
-      "updated_at": "2026-12-30T22:59:01Z",
+      "updated_at": "2026-12-31T05:09:19Z",
       "private": false
     },
     {
@@ -341,9 +341,9 @@ window.GITHUB_DATA = {
       "full_name": "maboloshi/github-chinese",
       "html_url": "https://github.com/maboloshi/github-chinese",
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "stargazers_count": 43171,
+      "stargazers_count": 43198,
       "language": "JavaScript",
-      "updated_at": "2026-12-30T22:13:22Z",
+      "updated_at": "2026-12-31T05:00:27Z",
       "private": false
     },
     {
@@ -351,9 +351,9 @@ window.GITHUB_DATA = {
       "full_name": "genspark-ai/genoffice",
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-      "stargazers_count": 16248,
+      "stargazers_count": 16279,
       "language": "TypeScript",
-      "updated_at": "2026-12-30T23:14:16Z",
+      "updated_at": "2026-12-31T04:47:12Z",
       "private": false
     },
     {
@@ -361,9 +361,9 @@ window.GITHUB_DATA = {
       "full_name": "CYQawa/YunX",
       "html_url": "https://github.com/CYQawa/YunX",
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
-      "stargazers_count": 11823,
+      "stargazers_count": 11841,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T23:11:18Z",
+      "updated_at": "2026-12-31T04:40:10Z",
       "private": false
     },
     {
@@ -373,7 +373,7 @@ window.GITHUB_DATA = {
       "description": "Codex Dream Skin",
       "stargazers_count": 15651,
       "language": "JavaScript",
-      "updated_at": "2026-12-30T19:23:51Z",
+      "updated_at": "2026-12-31T03:21:18Z",
       "private": false
     },
     {
@@ -391,9 +391,9 @@ window.GITHUB_DATA = {
       "full_name": "breeze-project-org/Breeze",
       "html_url": "https://github.com/breeze-project-org/Breeze",
       "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-      "stargazers_count": 3524,
+      "stargazers_count": 3526,
       "language": "Dart",
-      "updated_at": "2026-12-30T20:55:23Z",
+      "updated_at": "2026-12-31T04:46:54Z",
       "private": false
     },
     {
@@ -401,9 +401,9 @@ window.GITHUB_DATA = {
       "full_name": "cmliu/edgetunnel",
       "html_url": "https://github.com/cmliu/edgetunnel",
       "description": "edgetunnel2 VLESS/Trojan/SS 多功能面板",
-      "stargazers_count": 51493,
+      "stargazers_count": 51504,
       "language": "JavaScript",
-      "updated_at": "2026-12-30T20:46:31Z",
+      "updated_at": "2026-12-31T05:07:04Z",
       "private": false
     },
     {
@@ -411,9 +411,9 @@ window.GITHUB_DATA = {
       "full_name": "webhtv/webhtv",
       "html_url": "https://github.com/webhtv/webhtv",
       "description": "WebHomeTV 基于FongMi二次开发，增强了 WebHome 自定义首页、App Native SDK、网盘链接检测 和 Nostr推荐首页。  这个项目的核心目标是让 CSP 站点首页可以变成一个真正可开发的网页应用：开发者可以用 HTML/CSS/JavaScript 定制首页，再通过 App 暴露的 Native 能力完成搜索、播放、跨域请求、资源代理、最近观看、网盘检测和状态同步。",
-      "stargazers_count": 2084,
+      "stargazers_count": 2086,
       "language": "Java",
-      "updated_at": "2026-12-30T14:38:56Z",
+      "updated_at": "2026-12-31T03:08:28Z",
       "private": false
     },
     {
@@ -421,9 +421,9 @@ window.GITHUB_DATA = {
       "full_name": "mihonapp/mihon",
       "html_url": "https://github.com/mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
-      "stargazers_count": 26667,
+      "stargazers_count": 26679,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T22:00:03Z",
+      "updated_at": "2026-12-31T04:53:28Z",
       "private": false
     },
     {
@@ -431,9 +431,9 @@ window.GITHUB_DATA = {
       "full_name": "dorianborian/sesame-robot",
       "html_url": "https://github.com/dorianborian/sesame-robot",
       "description": "An open and affordable mini quadruped robot based on ESP32.",
-      "stargazers_count": 5445,
+      "stargazers_count": 5448,
       "language": "C",
-      "updated_at": "2026-12-30T20:54:44Z",
+      "updated_at": "2026-12-31T04:52:54Z",
       "private": false
     },
     {
@@ -441,9 +441,9 @@ window.GITHUB_DATA = {
       "full_name": "rubickCenter/rubick",
       "html_url": "https://github.com/rubickCenter/rubick",
       "description": "🔧  Electron based open source toolbox, free integration of rich plug-ins. 基于 electron 的开源工具箱，自由集成丰富插件。",
-      "stargazers_count": 10050,
+      "stargazers_count": 10049,
       "language": "TypeScript",
-      "updated_at": "2026-12-30T09:58:26Z",
+      "updated_at": "2026-12-31T02:01:34Z",
       "private": false
     },
     {
@@ -471,9 +471,9 @@ window.GITHUB_DATA = {
       "full_name": "termux/termux-app",
       "html_url": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazers_count": 68256,
+      "stargazers_count": 68282,
       "language": "Java",
-      "updated_at": "2026-12-30T23:08:10Z",
+      "updated_at": "2026-12-31T05:00:26Z",
       "private": false
     },
     {
@@ -481,9 +481,9 @@ window.GITHUB_DATA = {
       "full_name": "open-ani/animeko",
       "html_url": "https://github.com/open-ani/animeko",
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
-      "stargazers_count": 22941,
+      "stargazers_count": 22946,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T22:39:42Z",
+      "updated_at": "2026-12-31T04:51:01Z",
       "private": false
     },
     {
@@ -491,9 +491,9 @@ window.GITHUB_DATA = {
       "full_name": "gkd-kit/gkd",
       "html_url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stargazers_count": 47044,
+      "stargazers_count": 47057,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T23:14:41Z",
+      "updated_at": "2026-12-31T04:52:32Z",
       "private": false
     },
     {
@@ -501,9 +501,9 @@ window.GITHUB_DATA = {
       "full_name": "sipeter/CloneTTS",
       "html_url": "https://github.com/sipeter/CloneTTS",
       "description": "A lightweight, offline Android Text-to-Speech (TTS) engine enabling seamless system-wide voice cloning and high-fidelity text reading. / 运行在安卓本地的轻量级文字转语音 (TTS) 引擎，支持离线发音人提取、零门槛音色克隆与双擎系统级全局听书。",
-      "stargazers_count": 980,
+      "stargazers_count": 982,
       "language": "",
-      "updated_at": "2026-12-30T04:06:51Z",
+      "updated_at": "2026-12-31T05:06:45Z",
       "private": false
     },
     {
@@ -581,9 +581,9 @@ window.GITHUB_DATA = {
       "full_name": "obsidianmd/obsidian-releases",
       "html_url": "https://github.com/obsidianmd/obsidian-releases",
       "description": "Community plugins list, theme list, and releases of Obsidian.",
-      "stargazers_count": 24462,
+      "stargazers_count": 24468,
       "language": "",
-      "updated_at": "2026-12-30T22:12:56Z",
+      "updated_at": "2026-12-31T05:00:27Z",
       "private": false
     },
     {
@@ -601,9 +601,9 @@ window.GITHUB_DATA = {
       "full_name": "robotze/GithubDesktopZhTool",
       "html_url": "https://github.com/robotze/GithubDesktopZhTool",
       "description": "Github Desktop 汉化工具 支持 Windows Mac Linux",
-      "stargazers_count": 3960,
+      "stargazers_count": 3959,
       "language": "",
-      "updated_at": "2026-12-30T16:09:22Z",
+      "updated_at": "2026-12-31T04:35:08Z",
       "private": false
     },
     {
@@ -621,9 +621,9 @@ window.GITHUB_DATA = {
       "full_name": "free-nodes/v2rayfree",
       "html_url": "https://github.com/free-nodes/v2rayfree",
       "description": "免费节点、免费v2ray节点、最新公益免费v2ray节点订阅地址、免费v2ray节点每日更新、免费ss/v2ray/trojan节点、freefq ",
-      "stargazers_count": 16300,
+      "stargazers_count": 16306,
       "language": "",
-      "updated_at": "2026-12-30T17:35:49Z",
+      "updated_at": "2026-12-31T05:00:18Z",
       "private": false
     },
     {
@@ -651,9 +651,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayN",
       "html_url": "https://github.com/2dust/v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-      "stargazers_count": 124157,
+      "stargazers_count": 124177,
       "language": "C#",
-      "updated_at": "2026-12-30T22:25:18Z",
+      "updated_at": "2026-12-31T05:00:59Z",
       "private": false
     },
     {
@@ -661,9 +661,9 @@ window.GITHUB_DATA = {
       "full_name": "2dust/v2rayNG",
       "html_url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "stargazers_count": 68862,
+      "stargazers_count": 68882,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T23:15:47Z",
+      "updated_at": "2026-12-31T04:57:11Z",
       "private": false
     },
     {
@@ -671,9 +671,9 @@ window.GITHUB_DATA = {
       "full_name": "DigitalPlatDev/FreeDomain",
       "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stargazers_count": 212988,
+      "stargazers_count": 213003,
       "language": "Markdown",
-      "updated_at": "2026-12-30T22:51:19Z",
+      "updated_at": "2026-12-31T05:07:20Z",
       "private": false
     },
     {
@@ -701,9 +701,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/TV",
       "html_url": "https://github.com/FongMi/TV",
       "description": "",
-      "stargazers_count": 11310,
+      "stargazers_count": 11318,
       "language": "Java",
-      "updated_at": "2026-12-30T19:56:17Z",
+      "updated_at": "2026-12-31T05:06:55Z",
       "private": false
     },
     {
@@ -711,9 +711,9 @@ window.GITHUB_DATA = {
       "full_name": "KaringX/karing",
       "html_url": "https://github.com/KaringX/karing",
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
-      "stargazers_count": 16892,
+      "stargazers_count": 16897,
       "language": "Dart",
-      "updated_at": "2026-12-30T16:22:44Z",
+      "updated_at": "2026-12-31T04:53:34Z",
       "private": false
     },
     {
@@ -721,9 +721,9 @@ window.GITHUB_DATA = {
       "full_name": "Jsnzkpg/Jsnzkpg",
       "html_url": "https://github.com/Jsnzkpg/Jsnzkpg",
       "description": "已持续维护5年多，7×24全自动实时爬虫抓取筛选，自适应订阅格式，适配任何代理工具软件，无需转换，一劳永逸！全网质量最高的免费节点订阅，专治各种不服！",
-      "stargazers_count": 4568,
+      "stargazers_count": 4570,
       "language": "",
-      "updated_at": "2026-12-30T11:04:15Z",
+      "updated_at": "2026-12-31T02:09:47Z",
       "private": false
     },
     {
@@ -731,9 +731,9 @@ window.GITHUB_DATA = {
       "full_name": "iptv-org/iptv",
       "html_url": "https://github.com/iptv-org/iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
-      "stargazers_count": 148047,
+      "stargazers_count": 148165,
       "language": "TypeScript",
-      "updated_at": "2026-12-30T23:05:34Z",
+      "updated_at": "2026-12-31T05:09:05Z",
       "private": false
     },
     {
@@ -741,9 +741,9 @@ window.GITHUB_DATA = {
       "full_name": "FongMi/Release",
       "html_url": "https://github.com/FongMi/Release",
       "description": "",
-      "stargazers_count": 8255,
+      "stargazers_count": 8259,
       "language": "",
-      "updated_at": "2026-12-30T22:43:35Z",
+      "updated_at": "2026-12-31T05:07:51Z",
       "private": false
     },
     {
@@ -751,9 +751,9 @@ window.GITHUB_DATA = {
       "full_name": "SagerNet/sing-box",
       "html_url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
-      "stargazers_count": 41470,
+      "stargazers_count": 41487,
       "language": "Go",
-      "updated_at": "2026-12-30T22:29:27Z",
+      "updated_at": "2026-12-31T04:55:13Z",
       "private": false
     },
     {
@@ -761,9 +761,9 @@ window.GITHUB_DATA = {
       "full_name": "MatsuriDayo/NekoBoxForAndroid",
       "html_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
-      "stargazers_count": 23804,
+      "stargazers_count": 23807,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T21:22:27Z",
+      "updated_at": "2026-12-31T03:16:07Z",
       "private": false
     },
     {
@@ -781,9 +781,9 @@ window.GITHUB_DATA = {
       "full_name": "fanmingming/live",
       "html_url": "https://github.com/fanmingming/live",
       "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
-      "stargazers_count": 29266,
+      "stargazers_count": 29267,
       "language": "JavaScript",
-      "updated_at": "2026-12-30T14:46:04Z",
+      "updated_at": "2026-12-31T03:45:27Z",
       "private": false
     },
     {
@@ -801,9 +801,9 @@ window.GITHUB_DATA = {
       "full_name": "MetaCubeX/ClashMetaForAndroid",
       "html_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
       "description": "A rule-based tunnel for Android.",
-      "stargazers_count": 52683,
+      "stargazers_count": 52702,
       "language": "Kotlin",
-      "updated_at": "2026-12-30T22:47:07Z",
+      "updated_at": "2026-12-31T04:52:15Z",
       "private": false
     },
     {
@@ -821,9 +821,9 @@ window.GITHUB_DATA = {
       "full_name": "ikarus23/MifareClassicTool",
       "html_url": "https://github.com/ikarus23/MifareClassicTool",
       "description": "An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tags.",
-      "stargazers_count": 6692,
+      "stargazers_count": 6693,
       "language": "Java",
-      "updated_at": "2026-12-30T21:24:05Z",
+      "updated_at": "2026-12-31T03:43:03Z",
       "private": false
     },
     {
@@ -831,9 +831,9 @@ window.GITHUB_DATA = {
       "full_name": "Sle2p/AniCh",
       "html_url": "https://github.com/Sle2p/AniCh",
       "description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "stargazers_count": 9754,
+      "stargazers_count": 9758,
       "language": "Dart",
-      "updated_at": "2026-12-30T21:00:00Z",
+      "updated_at": "2026-12-31T05:07:14Z",
       "private": false
     },
     {
@@ -841,19 +841,19 @@ window.GITHUB_DATA = {
       "full_name": "lizongying/my-tv",
       "html_url": "https://github.com/lizongying/my-tv",
       "description": "我的电视 电视直播软件，安装即可使用",
-      "stargazers_count": 31946,
+      "stargazers_count": 31945,
       "language": "C",
-      "updated_at": "2026-12-30T18:57:18Z",
+      "updated_at": "2026-12-31T03:58:10Z",
       "private": false
     },
     {
       "name": "clash-verge-rev",
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "stargazers_count": 169128,
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
+      "stargazers_count": 169201,
       "language": "Rust",
-      "updated_at": "2026-12-30T22:20:59Z",
+      "updated_at": "2026-12-31T05:08:45Z",
       "private": false
     },
     {
@@ -861,9 +861,9 @@ window.GITHUB_DATA = {
       "full_name": "suxuang/myIPTV",
       "html_url": "https://github.com/suxuang/myIPTV",
       "description": "【典藏版】高清直播源涵盖几乎所有卫视节目，内置完美台标加节目预告",
-      "stargazers_count": 5192,
+      "stargazers_count": 5193,
       "language": "",
-      "updated_at": "2026-12-30T07:31:01Z",
+      "updated_at": "2026-12-31T04:48:37Z",
       "private": false
     },
     {
@@ -1621,23 +1621,23 @@ window.GITHUB_DATA = {
       ]
     },
     "roxycon-dev/Ciallo-Reader": {
-      "tag_name": "v2.0.6",
-      "name": "Ciallo Reader v2.0.6 (334)",
-      "html_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/tag/v2.0.6",
+      "tag_name": "v2.0.8.1",
+      "name": "Ciallo Reader v2.0.8.1 (337)",
+      "html_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/tag/v2.0.8.1",
       "prerelease": false,
       "draft": false,
-      "published_at": "2026-12-30T18:23:30Z",
+      "published_at": "2026-12-31T03:18:57Z",
       "assets": [
         {
-          "name": "Ciallo-Reader-v2.0.6.apk",
-          "size": 36934775,
-          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v2.0.6/Ciallo-Reader-v2.0.6.apk",
+          "name": "Ciallo-Reader-v2.0.8.1.apk",
+          "size": 36973759,
+          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v2.0.8.1/Ciallo-Reader-v2.0.8.1.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "SHA256SUMS-v2.0.6.txt",
-          "size": 92,
-          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v2.0.6/SHA256SUMS-v2.0.6.txt",
+          "name": "SHA256SUMS-v2.0.8.1.txt",
+          "size": 93,
+          "browser_download_url": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v2.0.8.1/SHA256SUMS-v2.0.8.1.txt",
           "content_type": "text/plain; charset=utf-8"
         }
       ]
@@ -2334,275 +2334,275 @@ window.GITHUB_DATA = {
       ]
     },
     "open-ani/animeko": {
-      "tag_name": "v6.5.1",
-      "name": "6.5.1",
-      "html_url": "https://github.com/open-ani/animeko/releases/tag/v6.5.1",
-      "prerelease": false,
+      "tag_name": "v6.6.0-beta01",
+      "name": "6.6.0-beta01",
+      "html_url": "https://github.com/open-ani/animeko/releases/tag/v6.6.0-beta01",
+      "prerelease": true,
       "draft": false,
-      "published_at": "2026-12-30T00:22:07Z",
+      "published_at": "2026-12-30T23:24:33Z",
       "assets": [
         {
-          "name": "ani-6.5.1-arm64-v8a.apk",
-          "size": 35778675,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-arm64-v8a.apk",
+          "name": "ani-6.6.0-beta01-arm64-v8a.apk",
+          "size": 35872994,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "ani-6.5.1-arm64-v8a.apk.sha1",
+          "name": "ani-6.6.0-beta01-arm64-v8a.apk.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-arm64-v8a.apk.sha1",
-          "content_type": "application/octet-stream"
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-arm64-v8a.apk.sha1",
+          "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-armeabi-v7a.apk",
-          "size": 34440763,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-armeabi-v7a.apk",
+          "name": "ani-6.6.0-beta01-armeabi-v7a.apk",
+          "size": 34535082,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "ani-6.5.1-armeabi-v7a.apk.sha1",
+          "name": "ani-6.6.0-beta01-armeabi-v7a.apk.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-armeabi-v7a.apk.sha1",
-          "content_type": "application/octet-stream"
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-armeabi-v7a.apk.sha1",
+          "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-linux-x86_64.appimage",
-          "size": 350751224,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-linux-x86_64.appimage",
+          "name": "ani-6.6.0-beta01-linux-x86_64.appimage",
+          "size": 354548216,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-linux-x86_64.appimage",
           "content_type": "application/x-appimage"
         },
         {
-          "name": "ani-6.5.1-linux-x86_64.appimage.sha1",
+          "name": "ani-6.6.0-beta01-linux-x86_64.appimage.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-linux-x86_64.appimage.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-linux-x86_64.appimage.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-linux-x86_64.appimage.zsync",
-          "size": 599665,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-linux-x86_64.appimage.zsync",
+          "name": "ani-6.6.0-beta01-linux-x86_64.appimage.zsync",
+          "size": 606168,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-linux-x86_64.appimage.zsync",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "ani-6.5.1-linux-x86_64.appimage.zsync.sha1",
+          "name": "ani-6.6.0-beta01-linux-x86_64.appimage.zsync.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-linux-x86_64.appimage.zsync.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-linux-x86_64.appimage.zsync.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-macos-aarch64.dmg",
-          "size": 325085606,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.dmg",
-          "content_type": "application/x-apple-diskimage"
-        },
-        {
-          "name": "ani-6.5.1-macos-aarch64.dmg.sha1",
-          "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.dmg.sha1",
+          "name": "ani-6.6.0-beta01-macos-aarch64.dmg",
+          "size": 328966715,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.dmg",
           "content_type": "application/octet-stream"
         },
         {
-          "name": "ani-6.5.1-macos-aarch64.zip",
-          "size": 303696718,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.zip",
+          "name": "ani-6.6.0-beta01-macos-aarch64.dmg.sha1",
+          "size": 40,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.dmg.sha1",
+          "content_type": "text/plain"
+        },
+        {
+          "name": "ani-6.6.0-beta01-macos-aarch64.zip",
+          "size": 307485593,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.zip",
           "content_type": "application/x-zip"
         },
         {
-          "name": "ani-6.5.1-macos-aarch64.zip.manifest.json",
-          "size": 338774,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.zip.manifest.json",
+          "name": "ani-6.6.0-beta01-macos-aarch64.zip.manifest.json",
+          "size": 339799,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.zip.manifest.json",
           "content_type": "application/json"
         },
         {
-          "name": "ani-6.5.1-macos-aarch64.zip.manifest.json.sha1",
+          "name": "ani-6.6.0-beta01-macos-aarch64.zip.manifest.json.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.zip.manifest.json.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.zip.manifest.json.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-macos-aarch64.zip.sha1",
+          "name": "ani-6.6.0-beta01-macos-aarch64.zip.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.zip.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.zip.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-universal.apk",
-          "size": 69178519,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk",
+          "name": "ani-6.6.0-beta01-universal.apk",
+          "size": 69272838,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "ani-6.5.1-universal.apk.cloudflare.qrcode.png",
-          "size": 1613,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk.cloudflare.qrcode.png",
+          "name": "ani-6.6.0-beta01-universal.apk.cloudflare.qrcode.png",
+          "size": 1953,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk.cloudflare.qrcode.png",
           "content_type": "image/png"
         },
         {
-          "name": "ani-6.5.1-universal.apk.cloudflare.qrcode.png.sha1",
+          "name": "ani-6.6.0-beta01-universal.apk.cloudflare.qrcode.png.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk.cloudflare.qrcode.png.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk.cloudflare.qrcode.png.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-universal.apk.github.qrcode.png",
-          "size": 1970,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk.github.qrcode.png",
+          "name": "ani-6.6.0-beta01-universal.apk.github.qrcode.png",
+          "size": 2275,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk.github.qrcode.png",
           "content_type": "image/png"
         },
         {
-          "name": "ani-6.5.1-universal.apk.github.qrcode.png.sha1",
+          "name": "ani-6.6.0-beta01-universal.apk.github.qrcode.png.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk.github.qrcode.png.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk.github.qrcode.png.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-universal.apk.sha1",
+          "name": "ani-6.6.0-beta01-universal.apk.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk.sha1",
-          "content_type": "application/octet-stream"
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk.sha1",
+          "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-windows-aarch64.zip",
-          "size": 449365518,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip",
+          "name": "ani-6.6.0-beta01-windows-aarch64.zip",
+          "size": 453153584,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-aarch64.zip",
           "content_type": "application/x-zip"
         },
         {
-          "name": "ani-6.5.1-windows-aarch64.zip.manifest.json",
-          "size": 202425,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip.manifest.json",
+          "name": "ani-6.6.0-beta01-windows-aarch64.zip.manifest.json",
+          "size": 203138,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-aarch64.zip.manifest.json",
           "content_type": "application/json"
         },
         {
-          "name": "ani-6.5.1-windows-aarch64.zip.manifest.json.sha1",
+          "name": "ani-6.6.0-beta01-windows-aarch64.zip.manifest.json.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip.manifest.json.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-aarch64.zip.manifest.json.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-windows-aarch64.zip.sha1",
+          "name": "ani-6.6.0-beta01-windows-aarch64.zip.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-aarch64.zip.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-windows-x86_64.zip",
-          "size": 338120278,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip",
+          "name": "ani-6.6.0-beta01-windows-x86_64.zip",
+          "size": 341908978,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip",
           "content_type": "application/x-zip"
         },
         {
-          "name": "ani-6.5.1-windows-x86_64.zip.manifest.json",
-          "size": 224755,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip.manifest.json",
+          "name": "ani-6.6.0-beta01-windows-x86_64.zip.manifest.json",
+          "size": 225743,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip.manifest.json",
           "content_type": "application/json"
         },
         {
-          "name": "ani-6.5.1-windows-x86_64.zip.manifest.json.sha1",
+          "name": "ani-6.6.0-beta01-windows-x86_64.zip.manifest.json.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip.manifest.json.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip.manifest.json.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-windows-x86_64.zip.sha1",
+          "name": "ani-6.6.0-beta01-windows-x86_64.zip.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1-x86_64.apk",
-          "size": 37226131,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-x86_64.apk",
+          "name": "ani-6.6.0-beta01-x86_64.apk",
+          "size": 37320446,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-x86_64.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "ani-6.5.1-x86_64.apk.sha1",
+          "name": "ani-6.6.0-beta01-x86_64.apk.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-x86_64.apk.sha1",
-          "content_type": "application/octet-stream"
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-x86_64.apk.sha1",
+          "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1.ipa",
-          "size": 49913460,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
-          "content_type": "application/octet-stream"
+          "name": "ani-6.6.0-beta01.ipa",
+          "size": 50146247,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
+          "content_type": "application/x-iphone"
         },
         {
-          "name": "ani-6.5.1.ipa.cloudflare.qrcode.png",
-          "size": 1290,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa.cloudflare.qrcode.png",
+          "name": "ani-6.6.0-beta01.ipa.cloudflare.qrcode.png",
+          "size": 1627,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa.cloudflare.qrcode.png",
           "content_type": "image/png"
         },
         {
-          "name": "ani-6.5.1.ipa.cloudflare.qrcode.png.sha1",
+          "name": "ani-6.6.0-beta01.ipa.cloudflare.qrcode.png.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa.cloudflare.qrcode.png.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa.cloudflare.qrcode.png.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1.ipa.github.qrcode.png",
-          "size": 1992,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa.github.qrcode.png",
+          "name": "ani-6.6.0-beta01.ipa.github.qrcode.png",
+          "size": 2359,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa.github.qrcode.png",
           "content_type": "image/png"
         },
         {
-          "name": "ani-6.5.1.ipa.github.qrcode.png.sha1",
+          "name": "ani-6.6.0-beta01.ipa.github.qrcode.png.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa.github.qrcode.png.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa.github.qrcode.png.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-6.5.1.ipa.sha1",
+          "name": "ani-6.6.0-beta01.ipa.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-tv-6.5.1-arm64-v8a.apk",
-          "size": 32674613,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-arm64-v8a.apk",
+          "name": "ani-tv-6.6.0-beta01-arm64-v8a.apk",
+          "size": 32696868,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-arm64-v8a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "ani-tv-6.5.1-arm64-v8a.apk.sha1",
+          "name": "ani-tv-6.6.0-beta01-arm64-v8a.apk.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-arm64-v8a.apk.sha1",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "ani-tv-6.5.1-armeabi-v7a.apk",
-          "size": 31336701,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-armeabi-v7a.apk",
-          "content_type": "application/vnd.android.package-archive"
-        },
-        {
-          "name": "ani-tv-6.5.1-armeabi-v7a.apk.sha1",
-          "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-armeabi-v7a.apk.sha1",
-          "content_type": "application/octet-stream"
-        },
-        {
-          "name": "ani-tv-6.5.1-universal.apk",
-          "size": 66074457,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-universal.apk",
-          "content_type": "application/vnd.android.package-archive"
-        },
-        {
-          "name": "ani-tv-6.5.1-universal.apk.sha1",
-          "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-universal.apk.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-arm64-v8a.apk.sha1",
           "content_type": "text/plain"
         },
         {
-          "name": "ani-tv-6.5.1-x86_64.apk",
-          "size": 34122069,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-x86_64.apk",
+          "name": "ani-tv-6.6.0-beta01-armeabi-v7a.apk",
+          "size": 31358960,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-armeabi-v7a.apk",
           "content_type": "application/vnd.android.package-archive"
         },
         {
-          "name": "ani-tv-6.5.1-x86_64.apk.sha1",
+          "name": "ani-tv-6.6.0-beta01-armeabi-v7a.apk.sha1",
           "size": 40,
-          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-tv-6.5.1-x86_64.apk.sha1",
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-armeabi-v7a.apk.sha1",
+          "content_type": "text/plain"
+        },
+        {
+          "name": "ani-tv-6.6.0-beta01-universal.apk",
+          "size": 66096716,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-universal.apk",
+          "content_type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "ani-tv-6.6.0-beta01-universal.apk.sha1",
+          "size": 40,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-universal.apk.sha1",
+          "content_type": "text/plain"
+        },
+        {
+          "name": "ani-tv-6.6.0-beta01-x86_64.apk",
+          "size": 34144324,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-x86_64.apk",
+          "content_type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "ani-tv-6.6.0-beta01-x86_64.apk.sha1",
+          "size": 40,
+          "browser_download_url": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-x86_64.apk.sha1",
           "content_type": "text/plain"
         }
       ]
